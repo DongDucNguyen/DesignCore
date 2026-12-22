@@ -1,0 +1,5770 @@
+{
+  "version": 2,
+  "styles": [
+    {
+      "id": "botanical",
+      "name": "Botanical Editorial",
+      "palette": 0,
+      "scene": "botanical-canopy",
+      "desc": "Lá lớn có gân mảnh, mảng nền bất đối xứng và tiêu đề serif. Tạo cảm giác như trang tạp chí thực vật.",
+      "rule": "Một nhánh lá chính, hai lớp phụ. Chừa vùng chữ thoáng và không đặt gân lá sau câu bài học."
+    },
+    {
+      "id": "earthen",
+      "name": "Earth & Clay",
+      "palette": 2,
+      "scene": "artisan-table",
+      "desc": "Bình gốm, bát và đá được vẽ bằng đường cong mềm; bảng đất nung, cát và giấy ấm.",
+      "rule": "Dùng chênh lệch sắc độ thay cho viền đen. Các chi tiết chất liệu chỉ là minh họa, không giả định bề mặt vật lý thật."
+    },
+    {
+      "id": "coastal",
+      "name": "Coastal Flow",
+      "palette": 1,
+      "scene": "tidal-sanctuary",
+      "desc": "Các lớp nước uốn lượn, gợn sóng và xanh biển dịu. Nhịp ngang nhẹ giúp dẫn mắt qua nội dung.",
+      "rule": "Ba lớp sóng là đủ. Giữ thẻ kiến thức trên mặt phẳng sáng, không cho đường nước cắt qua chữ."
+    },
+    {
+      "id": "floral",
+      "name": "Soft Florals",
+      "palette": 5,
+      "scene": "garden-wreath",
+      "desc": "Cánh hoa không đồng đều, thân mảnh và sắc hồng đất phối xanh rêu. Cụm hoa có độ cao khác nhau.",
+      "rule": "Xếp hoa thành một cụm; lặp có thay đổi kích thước. Giảm độ bão hòa ở các lớp phía sau."
+    },
+    {
+      "id": "contour",
+      "name": "Contour Landscape",
+      "palette": 3,
+      "scene": "terra-atlas",
+      "desc": "Những đường đồng mức và mảng địa hình mềm gợi dấu vân gỗ, lớp cát và đường bờ.",
+      "rule": "Một hệ đường cong nhất quán, khoảng nét không quá sít. Đây là đồ họa trừu tượng, không phải bản đồ đo đạc."
+    },
+    {
+      "id": "collage",
+      "name": "Botanical Collage",
+      "palette": 8,
+      "scene": "living-portrait",
+      "desc": "Chân dung trừu tượng kết hợp tán lá, mảng nắng và hình mềm. Gợi ý từ mẫu collage bạn gửi, với hình vẽ mới.",
+      "rule": "Giữ một silhouette chính. Collage dùng để kể chuyện; hình người không chồng lên nội dung cần đọc."
+    }
+  ],
+  "assets": [
+    {
+      "name": "willow-leaf",
+      "palette": "sage",
+      "file": "assets/sage/willow-leaf.svg"
+    },
+    {
+      "name": "broad-leaf",
+      "palette": "sage",
+      "file": "assets/sage/broad-leaf.svg"
+    },
+    {
+      "name": "banana-leaf",
+      "palette": "sage",
+      "file": "assets/sage/banana-leaf.svg"
+    },
+    {
+      "name": "monstera",
+      "palette": "sage",
+      "file": "assets/sage/monstera.svg"
+    },
+    {
+      "name": "eucalyptus",
+      "palette": "sage",
+      "file": "assets/sage/eucalyptus.svg"
+    },
+    {
+      "name": "olive-sprig",
+      "palette": "sage",
+      "file": "assets/sage/olive-sprig.svg"
+    },
+    {
+      "name": "fern",
+      "palette": "sage",
+      "file": "assets/sage/fern.svg"
+    },
+    {
+      "name": "palm-frond",
+      "palette": "sage",
+      "file": "assets/sage/palm-frond.svg"
+    },
+    {
+      "name": "ivy",
+      "palette": "sage",
+      "file": "assets/sage/ivy.svg"
+    },
+    {
+      "name": "ginkgo",
+      "palette": "sage",
+      "file": "assets/sage/ginkgo.svg"
+    },
+    {
+      "name": "sprout",
+      "palette": "sage",
+      "file": "assets/sage/sprout.svg"
+    },
+    {
+      "name": "grass",
+      "palette": "sage",
+      "file": "assets/sage/grass.svg"
+    },
+    {
+      "name": "wheat",
+      "palette": "sage",
+      "file": "assets/sage/wheat.svg"
+    },
+    {
+      "name": "branch",
+      "palette": "sage",
+      "file": "assets/sage/branch.svg"
+    },
+    {
+      "name": "berry-sprig",
+      "palette": "sage",
+      "file": "assets/sage/berry-sprig.svg"
+    },
+    {
+      "name": "seed-pod",
+      "palette": "sage",
+      "file": "assets/sage/seed-pod.svg"
+    },
+    {
+      "name": "wildflower",
+      "palette": "sage",
+      "file": "assets/sage/wildflower.svg"
+    },
+    {
+      "name": "daisy",
+      "palette": "sage",
+      "file": "assets/sage/daisy.svg"
+    },
+    {
+      "name": "poppy",
+      "palette": "sage",
+      "file": "assets/sage/poppy.svg"
+    },
+    {
+      "name": "tulip",
+      "palette": "sage",
+      "file": "assets/sage/tulip.svg"
+    },
+    {
+      "name": "lotus",
+      "palette": "sage",
+      "file": "assets/sage/lotus.svg"
+    },
+    {
+      "name": "petal",
+      "palette": "sage",
+      "file": "assets/sage/petal.svg"
+    },
+    {
+      "name": "flower-bud",
+      "palette": "sage",
+      "file": "assets/sage/flower-bud.svg"
+    },
+    {
+      "name": "bouquet",
+      "palette": "sage",
+      "file": "assets/sage/bouquet.svg"
+    },
+    {
+      "name": "pebble",
+      "palette": "sage",
+      "file": "assets/sage/pebble.svg"
+    },
+    {
+      "name": "stone-stack",
+      "palette": "sage",
+      "file": "assets/sage/stone-stack.svg"
+    },
+    {
+      "name": "shell",
+      "palette": "sage",
+      "file": "assets/sage/shell.svg"
+    },
+    {
+      "name": "coral",
+      "palette": "sage",
+      "file": "assets/sage/coral.svg"
+    },
+    {
+      "name": "mushroom",
+      "palette": "sage",
+      "file": "assets/sage/mushroom.svg"
+    },
+    {
+      "name": "butterfly",
+      "palette": "sage",
+      "file": "assets/sage/butterfly.svg"
+    },
+    {
+      "name": "bird",
+      "palette": "sage",
+      "file": "assets/sage/bird.svg"
+    },
+    {
+      "name": "dragonfly",
+      "palette": "sage",
+      "file": "assets/sage/dragonfly.svg"
+    },
+    {
+      "name": "soft-blob",
+      "palette": "sage",
+      "file": "assets/sage/soft-blob.svg"
+    },
+    {
+      "name": "organic-ring",
+      "palette": "sage",
+      "file": "assets/sage/organic-ring.svg"
+    },
+    {
+      "name": "ribbon",
+      "palette": "sage",
+      "file": "assets/sage/ribbon.svg"
+    },
+    {
+      "name": "water-drop",
+      "palette": "sage",
+      "file": "assets/sage/water-drop.svg"
+    },
+    {
+      "name": "ripples",
+      "palette": "sage",
+      "file": "assets/sage/ripples.svg"
+    },
+    {
+      "name": "wave",
+      "palette": "sage",
+      "file": "assets/sage/wave.svg"
+    },
+    {
+      "name": "river",
+      "palette": "sage",
+      "file": "assets/sage/river.svg"
+    },
+    {
+      "name": "rolling-hills",
+      "palette": "sage",
+      "file": "assets/sage/rolling-hills.svg"
+    },
+    {
+      "name": "contours",
+      "palette": "sage",
+      "file": "assets/sage/contours.svg"
+    },
+    {
+      "name": "wood-grain",
+      "palette": "sage",
+      "file": "assets/sage/wood-grain.svg"
+    },
+    {
+      "name": "linen-lines",
+      "palette": "sage",
+      "file": "assets/sage/linen-lines.svg"
+    },
+    {
+      "name": "clay-vase",
+      "palette": "sage",
+      "file": "assets/sage/clay-vase.svg"
+    },
+    {
+      "name": "bowl",
+      "palette": "sage",
+      "file": "assets/sage/bowl.svg"
+    },
+    {
+      "name": "watering-can",
+      "palette": "sage",
+      "file": "assets/sage/watering-can.svg"
+    },
+    {
+      "name": "sun-halo",
+      "palette": "sage",
+      "file": "assets/sage/sun-halo.svg"
+    },
+    {
+      "name": "cloud",
+      "palette": "sage",
+      "file": "assets/sage/cloud.svg"
+    },
+    {
+      "name": "fan-palm",
+      "palette": "sage",
+      "file": "assets/sage/fan-palm.svg"
+    },
+    {
+      "name": "split-leaf",
+      "palette": "sage",
+      "file": "assets/sage/split-leaf.svg"
+    },
+    {
+      "name": "fern-rosette",
+      "palette": "sage",
+      "file": "assets/sage/fern-rosette.svg"
+    },
+    {
+      "name": "olive-wreath",
+      "palette": "sage",
+      "file": "assets/sage/olive-wreath.svg"
+    },
+    {
+      "name": "floral-wreath",
+      "palette": "sage",
+      "file": "assets/sage/floral-wreath.svg"
+    },
+    {
+      "name": "reed-bundle",
+      "palette": "sage",
+      "file": "assets/sage/reed-bundle.svg"
+    },
+    {
+      "name": "citrus-branch",
+      "palette": "sage",
+      "file": "assets/sage/citrus-branch.svg"
+    },
+    {
+      "name": "acorn-branch",
+      "palette": "sage",
+      "file": "assets/sage/acorn-branch.svg"
+    },
+    {
+      "name": "hydrangea",
+      "palette": "sage",
+      "file": "assets/sage/hydrangea.svg"
+    },
+    {
+      "name": "anemone",
+      "palette": "sage",
+      "file": "assets/sage/anemone.svg"
+    },
+    {
+      "name": "dandelion",
+      "palette": "sage",
+      "file": "assets/sage/dandelion.svg"
+    },
+    {
+      "name": "pampas",
+      "palette": "sage",
+      "file": "assets/sage/pampas.svg"
+    },
+    {
+      "name": "succulent",
+      "palette": "sage",
+      "file": "assets/sage/succulent.svg"
+    },
+    {
+      "name": "cactus",
+      "palette": "sage",
+      "file": "assets/sage/cactus.svg"
+    },
+    {
+      "name": "moth",
+      "palette": "sage",
+      "file": "assets/sage/moth.svg"
+    },
+    {
+      "name": "dragonfly-study",
+      "palette": "sage",
+      "file": "assets/sage/dragonfly-study.svg"
+    },
+    {
+      "name": "amphora",
+      "palette": "sage",
+      "file": "assets/sage/amphora.svg"
+    },
+    {
+      "name": "woven-basket",
+      "palette": "sage",
+      "file": "assets/sage/woven-basket.svg"
+    },
+    {
+      "name": "ceramic-jug",
+      "palette": "sage",
+      "file": "assets/sage/ceramic-jug.svg"
+    },
+    {
+      "name": "linen-swatch",
+      "palette": "sage",
+      "file": "assets/sage/linen-swatch.svg"
+    },
+    {
+      "name": "wood-slice",
+      "palette": "sage",
+      "file": "assets/sage/wood-slice.svg"
+    },
+    {
+      "name": "shell-spiral",
+      "palette": "sage",
+      "file": "assets/sage/shell-spiral.svg"
+    },
+    {
+      "name": "torn-paper",
+      "palette": "sage",
+      "file": "assets/sage/torn-paper.svg"
+    },
+    {
+      "name": "pressed-frame",
+      "palette": "sage",
+      "file": "assets/sage/pressed-frame.svg"
+    },
+    {
+      "name": "willow-leaf",
+      "palette": "coast",
+      "file": "assets/coast/willow-leaf.svg"
+    },
+    {
+      "name": "broad-leaf",
+      "palette": "coast",
+      "file": "assets/coast/broad-leaf.svg"
+    },
+    {
+      "name": "banana-leaf",
+      "palette": "coast",
+      "file": "assets/coast/banana-leaf.svg"
+    },
+    {
+      "name": "monstera",
+      "palette": "coast",
+      "file": "assets/coast/monstera.svg"
+    },
+    {
+      "name": "eucalyptus",
+      "palette": "coast",
+      "file": "assets/coast/eucalyptus.svg"
+    },
+    {
+      "name": "olive-sprig",
+      "palette": "coast",
+      "file": "assets/coast/olive-sprig.svg"
+    },
+    {
+      "name": "fern",
+      "palette": "coast",
+      "file": "assets/coast/fern.svg"
+    },
+    {
+      "name": "palm-frond",
+      "palette": "coast",
+      "file": "assets/coast/palm-frond.svg"
+    },
+    {
+      "name": "ivy",
+      "palette": "coast",
+      "file": "assets/coast/ivy.svg"
+    },
+    {
+      "name": "ginkgo",
+      "palette": "coast",
+      "file": "assets/coast/ginkgo.svg"
+    },
+    {
+      "name": "sprout",
+      "palette": "coast",
+      "file": "assets/coast/sprout.svg"
+    },
+    {
+      "name": "grass",
+      "palette": "coast",
+      "file": "assets/coast/grass.svg"
+    },
+    {
+      "name": "wheat",
+      "palette": "coast",
+      "file": "assets/coast/wheat.svg"
+    },
+    {
+      "name": "branch",
+      "palette": "coast",
+      "file": "assets/coast/branch.svg"
+    },
+    {
+      "name": "berry-sprig",
+      "palette": "coast",
+      "file": "assets/coast/berry-sprig.svg"
+    },
+    {
+      "name": "seed-pod",
+      "palette": "coast",
+      "file": "assets/coast/seed-pod.svg"
+    },
+    {
+      "name": "wildflower",
+      "palette": "coast",
+      "file": "assets/coast/wildflower.svg"
+    },
+    {
+      "name": "daisy",
+      "palette": "coast",
+      "file": "assets/coast/daisy.svg"
+    },
+    {
+      "name": "poppy",
+      "palette": "coast",
+      "file": "assets/coast/poppy.svg"
+    },
+    {
+      "name": "tulip",
+      "palette": "coast",
+      "file": "assets/coast/tulip.svg"
+    },
+    {
+      "name": "lotus",
+      "palette": "coast",
+      "file": "assets/coast/lotus.svg"
+    },
+    {
+      "name": "petal",
+      "palette": "coast",
+      "file": "assets/coast/petal.svg"
+    },
+    {
+      "name": "flower-bud",
+      "palette": "coast",
+      "file": "assets/coast/flower-bud.svg"
+    },
+    {
+      "name": "bouquet",
+      "palette": "coast",
+      "file": "assets/coast/bouquet.svg"
+    },
+    {
+      "name": "pebble",
+      "palette": "coast",
+      "file": "assets/coast/pebble.svg"
+    },
+    {
+      "name": "stone-stack",
+      "palette": "coast",
+      "file": "assets/coast/stone-stack.svg"
+    },
+    {
+      "name": "shell",
+      "palette": "coast",
+      "file": "assets/coast/shell.svg"
+    },
+    {
+      "name": "coral",
+      "palette": "coast",
+      "file": "assets/coast/coral.svg"
+    },
+    {
+      "name": "mushroom",
+      "palette": "coast",
+      "file": "assets/coast/mushroom.svg"
+    },
+    {
+      "name": "butterfly",
+      "palette": "coast",
+      "file": "assets/coast/butterfly.svg"
+    },
+    {
+      "name": "bird",
+      "palette": "coast",
+      "file": "assets/coast/bird.svg"
+    },
+    {
+      "name": "dragonfly",
+      "palette": "coast",
+      "file": "assets/coast/dragonfly.svg"
+    },
+    {
+      "name": "soft-blob",
+      "palette": "coast",
+      "file": "assets/coast/soft-blob.svg"
+    },
+    {
+      "name": "organic-ring",
+      "palette": "coast",
+      "file": "assets/coast/organic-ring.svg"
+    },
+    {
+      "name": "ribbon",
+      "palette": "coast",
+      "file": "assets/coast/ribbon.svg"
+    },
+    {
+      "name": "water-drop",
+      "palette": "coast",
+      "file": "assets/coast/water-drop.svg"
+    },
+    {
+      "name": "ripples",
+      "palette": "coast",
+      "file": "assets/coast/ripples.svg"
+    },
+    {
+      "name": "wave",
+      "palette": "coast",
+      "file": "assets/coast/wave.svg"
+    },
+    {
+      "name": "river",
+      "palette": "coast",
+      "file": "assets/coast/river.svg"
+    },
+    {
+      "name": "rolling-hills",
+      "palette": "coast",
+      "file": "assets/coast/rolling-hills.svg"
+    },
+    {
+      "name": "contours",
+      "palette": "coast",
+      "file": "assets/coast/contours.svg"
+    },
+    {
+      "name": "wood-grain",
+      "palette": "coast",
+      "file": "assets/coast/wood-grain.svg"
+    },
+    {
+      "name": "linen-lines",
+      "palette": "coast",
+      "file": "assets/coast/linen-lines.svg"
+    },
+    {
+      "name": "clay-vase",
+      "palette": "coast",
+      "file": "assets/coast/clay-vase.svg"
+    },
+    {
+      "name": "bowl",
+      "palette": "coast",
+      "file": "assets/coast/bowl.svg"
+    },
+    {
+      "name": "watering-can",
+      "palette": "coast",
+      "file": "assets/coast/watering-can.svg"
+    },
+    {
+      "name": "sun-halo",
+      "palette": "coast",
+      "file": "assets/coast/sun-halo.svg"
+    },
+    {
+      "name": "cloud",
+      "palette": "coast",
+      "file": "assets/coast/cloud.svg"
+    },
+    {
+      "name": "fan-palm",
+      "palette": "coast",
+      "file": "assets/coast/fan-palm.svg"
+    },
+    {
+      "name": "split-leaf",
+      "palette": "coast",
+      "file": "assets/coast/split-leaf.svg"
+    },
+    {
+      "name": "fern-rosette",
+      "palette": "coast",
+      "file": "assets/coast/fern-rosette.svg"
+    },
+    {
+      "name": "olive-wreath",
+      "palette": "coast",
+      "file": "assets/coast/olive-wreath.svg"
+    },
+    {
+      "name": "floral-wreath",
+      "palette": "coast",
+      "file": "assets/coast/floral-wreath.svg"
+    },
+    {
+      "name": "reed-bundle",
+      "palette": "coast",
+      "file": "assets/coast/reed-bundle.svg"
+    },
+    {
+      "name": "citrus-branch",
+      "palette": "coast",
+      "file": "assets/coast/citrus-branch.svg"
+    },
+    {
+      "name": "acorn-branch",
+      "palette": "coast",
+      "file": "assets/coast/acorn-branch.svg"
+    },
+    {
+      "name": "hydrangea",
+      "palette": "coast",
+      "file": "assets/coast/hydrangea.svg"
+    },
+    {
+      "name": "anemone",
+      "palette": "coast",
+      "file": "assets/coast/anemone.svg"
+    },
+    {
+      "name": "dandelion",
+      "palette": "coast",
+      "file": "assets/coast/dandelion.svg"
+    },
+    {
+      "name": "pampas",
+      "palette": "coast",
+      "file": "assets/coast/pampas.svg"
+    },
+    {
+      "name": "succulent",
+      "palette": "coast",
+      "file": "assets/coast/succulent.svg"
+    },
+    {
+      "name": "cactus",
+      "palette": "coast",
+      "file": "assets/coast/cactus.svg"
+    },
+    {
+      "name": "moth",
+      "palette": "coast",
+      "file": "assets/coast/moth.svg"
+    },
+    {
+      "name": "dragonfly-study",
+      "palette": "coast",
+      "file": "assets/coast/dragonfly-study.svg"
+    },
+    {
+      "name": "amphora",
+      "palette": "coast",
+      "file": "assets/coast/amphora.svg"
+    },
+    {
+      "name": "woven-basket",
+      "palette": "coast",
+      "file": "assets/coast/woven-basket.svg"
+    },
+    {
+      "name": "ceramic-jug",
+      "palette": "coast",
+      "file": "assets/coast/ceramic-jug.svg"
+    },
+    {
+      "name": "linen-swatch",
+      "palette": "coast",
+      "file": "assets/coast/linen-swatch.svg"
+    },
+    {
+      "name": "wood-slice",
+      "palette": "coast",
+      "file": "assets/coast/wood-slice.svg"
+    },
+    {
+      "name": "shell-spiral",
+      "palette": "coast",
+      "file": "assets/coast/shell-spiral.svg"
+    },
+    {
+      "name": "torn-paper",
+      "palette": "coast",
+      "file": "assets/coast/torn-paper.svg"
+    },
+    {
+      "name": "pressed-frame",
+      "palette": "coast",
+      "file": "assets/coast/pressed-frame.svg"
+    },
+    {
+      "name": "willow-leaf",
+      "palette": "clay",
+      "file": "assets/clay/willow-leaf.svg"
+    },
+    {
+      "name": "broad-leaf",
+      "palette": "clay",
+      "file": "assets/clay/broad-leaf.svg"
+    },
+    {
+      "name": "banana-leaf",
+      "palette": "clay",
+      "file": "assets/clay/banana-leaf.svg"
+    },
+    {
+      "name": "monstera",
+      "palette": "clay",
+      "file": "assets/clay/monstera.svg"
+    },
+    {
+      "name": "eucalyptus",
+      "palette": "clay",
+      "file": "assets/clay/eucalyptus.svg"
+    },
+    {
+      "name": "olive-sprig",
+      "palette": "clay",
+      "file": "assets/clay/olive-sprig.svg"
+    },
+    {
+      "name": "fern",
+      "palette": "clay",
+      "file": "assets/clay/fern.svg"
+    },
+    {
+      "name": "palm-frond",
+      "palette": "clay",
+      "file": "assets/clay/palm-frond.svg"
+    },
+    {
+      "name": "ivy",
+      "palette": "clay",
+      "file": "assets/clay/ivy.svg"
+    },
+    {
+      "name": "ginkgo",
+      "palette": "clay",
+      "file": "assets/clay/ginkgo.svg"
+    },
+    {
+      "name": "sprout",
+      "palette": "clay",
+      "file": "assets/clay/sprout.svg"
+    },
+    {
+      "name": "grass",
+      "palette": "clay",
+      "file": "assets/clay/grass.svg"
+    },
+    {
+      "name": "wheat",
+      "palette": "clay",
+      "file": "assets/clay/wheat.svg"
+    },
+    {
+      "name": "branch",
+      "palette": "clay",
+      "file": "assets/clay/branch.svg"
+    },
+    {
+      "name": "berry-sprig",
+      "palette": "clay",
+      "file": "assets/clay/berry-sprig.svg"
+    },
+    {
+      "name": "seed-pod",
+      "palette": "clay",
+      "file": "assets/clay/seed-pod.svg"
+    },
+    {
+      "name": "wildflower",
+      "palette": "clay",
+      "file": "assets/clay/wildflower.svg"
+    },
+    {
+      "name": "daisy",
+      "palette": "clay",
+      "file": "assets/clay/daisy.svg"
+    },
+    {
+      "name": "poppy",
+      "palette": "clay",
+      "file": "assets/clay/poppy.svg"
+    },
+    {
+      "name": "tulip",
+      "palette": "clay",
+      "file": "assets/clay/tulip.svg"
+    },
+    {
+      "name": "lotus",
+      "palette": "clay",
+      "file": "assets/clay/lotus.svg"
+    },
+    {
+      "name": "petal",
+      "palette": "clay",
+      "file": "assets/clay/petal.svg"
+    },
+    {
+      "name": "flower-bud",
+      "palette": "clay",
+      "file": "assets/clay/flower-bud.svg"
+    },
+    {
+      "name": "bouquet",
+      "palette": "clay",
+      "file": "assets/clay/bouquet.svg"
+    },
+    {
+      "name": "pebble",
+      "palette": "clay",
+      "file": "assets/clay/pebble.svg"
+    },
+    {
+      "name": "stone-stack",
+      "palette": "clay",
+      "file": "assets/clay/stone-stack.svg"
+    },
+    {
+      "name": "shell",
+      "palette": "clay",
+      "file": "assets/clay/shell.svg"
+    },
+    {
+      "name": "coral",
+      "palette": "clay",
+      "file": "assets/clay/coral.svg"
+    },
+    {
+      "name": "mushroom",
+      "palette": "clay",
+      "file": "assets/clay/mushroom.svg"
+    },
+    {
+      "name": "butterfly",
+      "palette": "clay",
+      "file": "assets/clay/butterfly.svg"
+    },
+    {
+      "name": "bird",
+      "palette": "clay",
+      "file": "assets/clay/bird.svg"
+    },
+    {
+      "name": "dragonfly",
+      "palette": "clay",
+      "file": "assets/clay/dragonfly.svg"
+    },
+    {
+      "name": "soft-blob",
+      "palette": "clay",
+      "file": "assets/clay/soft-blob.svg"
+    },
+    {
+      "name": "organic-ring",
+      "palette": "clay",
+      "file": "assets/clay/organic-ring.svg"
+    },
+    {
+      "name": "ribbon",
+      "palette": "clay",
+      "file": "assets/clay/ribbon.svg"
+    },
+    {
+      "name": "water-drop",
+      "palette": "clay",
+      "file": "assets/clay/water-drop.svg"
+    },
+    {
+      "name": "ripples",
+      "palette": "clay",
+      "file": "assets/clay/ripples.svg"
+    },
+    {
+      "name": "wave",
+      "palette": "clay",
+      "file": "assets/clay/wave.svg"
+    },
+    {
+      "name": "river",
+      "palette": "clay",
+      "file": "assets/clay/river.svg"
+    },
+    {
+      "name": "rolling-hills",
+      "palette": "clay",
+      "file": "assets/clay/rolling-hills.svg"
+    },
+    {
+      "name": "contours",
+      "palette": "clay",
+      "file": "assets/clay/contours.svg"
+    },
+    {
+      "name": "wood-grain",
+      "palette": "clay",
+      "file": "assets/clay/wood-grain.svg"
+    },
+    {
+      "name": "linen-lines",
+      "palette": "clay",
+      "file": "assets/clay/linen-lines.svg"
+    },
+    {
+      "name": "clay-vase",
+      "palette": "clay",
+      "file": "assets/clay/clay-vase.svg"
+    },
+    {
+      "name": "bowl",
+      "palette": "clay",
+      "file": "assets/clay/bowl.svg"
+    },
+    {
+      "name": "watering-can",
+      "palette": "clay",
+      "file": "assets/clay/watering-can.svg"
+    },
+    {
+      "name": "sun-halo",
+      "palette": "clay",
+      "file": "assets/clay/sun-halo.svg"
+    },
+    {
+      "name": "cloud",
+      "palette": "clay",
+      "file": "assets/clay/cloud.svg"
+    },
+    {
+      "name": "fan-palm",
+      "palette": "clay",
+      "file": "assets/clay/fan-palm.svg"
+    },
+    {
+      "name": "split-leaf",
+      "palette": "clay",
+      "file": "assets/clay/split-leaf.svg"
+    },
+    {
+      "name": "fern-rosette",
+      "palette": "clay",
+      "file": "assets/clay/fern-rosette.svg"
+    },
+    {
+      "name": "olive-wreath",
+      "palette": "clay",
+      "file": "assets/clay/olive-wreath.svg"
+    },
+    {
+      "name": "floral-wreath",
+      "palette": "clay",
+      "file": "assets/clay/floral-wreath.svg"
+    },
+    {
+      "name": "reed-bundle",
+      "palette": "clay",
+      "file": "assets/clay/reed-bundle.svg"
+    },
+    {
+      "name": "citrus-branch",
+      "palette": "clay",
+      "file": "assets/clay/citrus-branch.svg"
+    },
+    {
+      "name": "acorn-branch",
+      "palette": "clay",
+      "file": "assets/clay/acorn-branch.svg"
+    },
+    {
+      "name": "hydrangea",
+      "palette": "clay",
+      "file": "assets/clay/hydrangea.svg"
+    },
+    {
+      "name": "anemone",
+      "palette": "clay",
+      "file": "assets/clay/anemone.svg"
+    },
+    {
+      "name": "dandelion",
+      "palette": "clay",
+      "file": "assets/clay/dandelion.svg"
+    },
+    {
+      "name": "pampas",
+      "palette": "clay",
+      "file": "assets/clay/pampas.svg"
+    },
+    {
+      "name": "succulent",
+      "palette": "clay",
+      "file": "assets/clay/succulent.svg"
+    },
+    {
+      "name": "cactus",
+      "palette": "clay",
+      "file": "assets/clay/cactus.svg"
+    },
+    {
+      "name": "moth",
+      "palette": "clay",
+      "file": "assets/clay/moth.svg"
+    },
+    {
+      "name": "dragonfly-study",
+      "palette": "clay",
+      "file": "assets/clay/dragonfly-study.svg"
+    },
+    {
+      "name": "amphora",
+      "palette": "clay",
+      "file": "assets/clay/amphora.svg"
+    },
+    {
+      "name": "woven-basket",
+      "palette": "clay",
+      "file": "assets/clay/woven-basket.svg"
+    },
+    {
+      "name": "ceramic-jug",
+      "palette": "clay",
+      "file": "assets/clay/ceramic-jug.svg"
+    },
+    {
+      "name": "linen-swatch",
+      "palette": "clay",
+      "file": "assets/clay/linen-swatch.svg"
+    },
+    {
+      "name": "wood-slice",
+      "palette": "clay",
+      "file": "assets/clay/wood-slice.svg"
+    },
+    {
+      "name": "shell-spiral",
+      "palette": "clay",
+      "file": "assets/clay/shell-spiral.svg"
+    },
+    {
+      "name": "torn-paper",
+      "palette": "clay",
+      "file": "assets/clay/torn-paper.svg"
+    },
+    {
+      "name": "pressed-frame",
+      "palette": "clay",
+      "file": "assets/clay/pressed-frame.svg"
+    },
+    {
+      "name": "willow-leaf",
+      "palette": "sand",
+      "file": "assets/sand/willow-leaf.svg"
+    },
+    {
+      "name": "broad-leaf",
+      "palette": "sand",
+      "file": "assets/sand/broad-leaf.svg"
+    },
+    {
+      "name": "banana-leaf",
+      "palette": "sand",
+      "file": "assets/sand/banana-leaf.svg"
+    },
+    {
+      "name": "monstera",
+      "palette": "sand",
+      "file": "assets/sand/monstera.svg"
+    },
+    {
+      "name": "eucalyptus",
+      "palette": "sand",
+      "file": "assets/sand/eucalyptus.svg"
+    },
+    {
+      "name": "olive-sprig",
+      "palette": "sand",
+      "file": "assets/sand/olive-sprig.svg"
+    },
+    {
+      "name": "fern",
+      "palette": "sand",
+      "file": "assets/sand/fern.svg"
+    },
+    {
+      "name": "palm-frond",
+      "palette": "sand",
+      "file": "assets/sand/palm-frond.svg"
+    },
+    {
+      "name": "ivy",
+      "palette": "sand",
+      "file": "assets/sand/ivy.svg"
+    },
+    {
+      "name": "ginkgo",
+      "palette": "sand",
+      "file": "assets/sand/ginkgo.svg"
+    },
+    {
+      "name": "sprout",
+      "palette": "sand",
+      "file": "assets/sand/sprout.svg"
+    },
+    {
+      "name": "grass",
+      "palette": "sand",
+      "file": "assets/sand/grass.svg"
+    },
+    {
+      "name": "wheat",
+      "palette": "sand",
+      "file": "assets/sand/wheat.svg"
+    },
+    {
+      "name": "branch",
+      "palette": "sand",
+      "file": "assets/sand/branch.svg"
+    },
+    {
+      "name": "berry-sprig",
+      "palette": "sand",
+      "file": "assets/sand/berry-sprig.svg"
+    },
+    {
+      "name": "seed-pod",
+      "palette": "sand",
+      "file": "assets/sand/seed-pod.svg"
+    },
+    {
+      "name": "wildflower",
+      "palette": "sand",
+      "file": "assets/sand/wildflower.svg"
+    },
+    {
+      "name": "daisy",
+      "palette": "sand",
+      "file": "assets/sand/daisy.svg"
+    },
+    {
+      "name": "poppy",
+      "palette": "sand",
+      "file": "assets/sand/poppy.svg"
+    },
+    {
+      "name": "tulip",
+      "palette": "sand",
+      "file": "assets/sand/tulip.svg"
+    },
+    {
+      "name": "lotus",
+      "palette": "sand",
+      "file": "assets/sand/lotus.svg"
+    },
+    {
+      "name": "petal",
+      "palette": "sand",
+      "file": "assets/sand/petal.svg"
+    },
+    {
+      "name": "flower-bud",
+      "palette": "sand",
+      "file": "assets/sand/flower-bud.svg"
+    },
+    {
+      "name": "bouquet",
+      "palette": "sand",
+      "file": "assets/sand/bouquet.svg"
+    },
+    {
+      "name": "pebble",
+      "palette": "sand",
+      "file": "assets/sand/pebble.svg"
+    },
+    {
+      "name": "stone-stack",
+      "palette": "sand",
+      "file": "assets/sand/stone-stack.svg"
+    },
+    {
+      "name": "shell",
+      "palette": "sand",
+      "file": "assets/sand/shell.svg"
+    },
+    {
+      "name": "coral",
+      "palette": "sand",
+      "file": "assets/sand/coral.svg"
+    },
+    {
+      "name": "mushroom",
+      "palette": "sand",
+      "file": "assets/sand/mushroom.svg"
+    },
+    {
+      "name": "butterfly",
+      "palette": "sand",
+      "file": "assets/sand/butterfly.svg"
+    },
+    {
+      "name": "bird",
+      "palette": "sand",
+      "file": "assets/sand/bird.svg"
+    },
+    {
+      "name": "dragonfly",
+      "palette": "sand",
+      "file": "assets/sand/dragonfly.svg"
+    },
+    {
+      "name": "soft-blob",
+      "palette": "sand",
+      "file": "assets/sand/soft-blob.svg"
+    },
+    {
+      "name": "organic-ring",
+      "palette": "sand",
+      "file": "assets/sand/organic-ring.svg"
+    },
+    {
+      "name": "ribbon",
+      "palette": "sand",
+      "file": "assets/sand/ribbon.svg"
+    },
+    {
+      "name": "water-drop",
+      "palette": "sand",
+      "file": "assets/sand/water-drop.svg"
+    },
+    {
+      "name": "ripples",
+      "palette": "sand",
+      "file": "assets/sand/ripples.svg"
+    },
+    {
+      "name": "wave",
+      "palette": "sand",
+      "file": "assets/sand/wave.svg"
+    },
+    {
+      "name": "river",
+      "palette": "sand",
+      "file": "assets/sand/river.svg"
+    },
+    {
+      "name": "rolling-hills",
+      "palette": "sand",
+      "file": "assets/sand/rolling-hills.svg"
+    },
+    {
+      "name": "contours",
+      "palette": "sand",
+      "file": "assets/sand/contours.svg"
+    },
+    {
+      "name": "wood-grain",
+      "palette": "sand",
+      "file": "assets/sand/wood-grain.svg"
+    },
+    {
+      "name": "linen-lines",
+      "palette": "sand",
+      "file": "assets/sand/linen-lines.svg"
+    },
+    {
+      "name": "clay-vase",
+      "palette": "sand",
+      "file": "assets/sand/clay-vase.svg"
+    },
+    {
+      "name": "bowl",
+      "palette": "sand",
+      "file": "assets/sand/bowl.svg"
+    },
+    {
+      "name": "watering-can",
+      "palette": "sand",
+      "file": "assets/sand/watering-can.svg"
+    },
+    {
+      "name": "sun-halo",
+      "palette": "sand",
+      "file": "assets/sand/sun-halo.svg"
+    },
+    {
+      "name": "cloud",
+      "palette": "sand",
+      "file": "assets/sand/cloud.svg"
+    },
+    {
+      "name": "fan-palm",
+      "palette": "sand",
+      "file": "assets/sand/fan-palm.svg"
+    },
+    {
+      "name": "split-leaf",
+      "palette": "sand",
+      "file": "assets/sand/split-leaf.svg"
+    },
+    {
+      "name": "fern-rosette",
+      "palette": "sand",
+      "file": "assets/sand/fern-rosette.svg"
+    },
+    {
+      "name": "olive-wreath",
+      "palette": "sand",
+      "file": "assets/sand/olive-wreath.svg"
+    },
+    {
+      "name": "floral-wreath",
+      "palette": "sand",
+      "file": "assets/sand/floral-wreath.svg"
+    },
+    {
+      "name": "reed-bundle",
+      "palette": "sand",
+      "file": "assets/sand/reed-bundle.svg"
+    },
+    {
+      "name": "citrus-branch",
+      "palette": "sand",
+      "file": "assets/sand/citrus-branch.svg"
+    },
+    {
+      "name": "acorn-branch",
+      "palette": "sand",
+      "file": "assets/sand/acorn-branch.svg"
+    },
+    {
+      "name": "hydrangea",
+      "palette": "sand",
+      "file": "assets/sand/hydrangea.svg"
+    },
+    {
+      "name": "anemone",
+      "palette": "sand",
+      "file": "assets/sand/anemone.svg"
+    },
+    {
+      "name": "dandelion",
+      "palette": "sand",
+      "file": "assets/sand/dandelion.svg"
+    },
+    {
+      "name": "pampas",
+      "palette": "sand",
+      "file": "assets/sand/pampas.svg"
+    },
+    {
+      "name": "succulent",
+      "palette": "sand",
+      "file": "assets/sand/succulent.svg"
+    },
+    {
+      "name": "cactus",
+      "palette": "sand",
+      "file": "assets/sand/cactus.svg"
+    },
+    {
+      "name": "moth",
+      "palette": "sand",
+      "file": "assets/sand/moth.svg"
+    },
+    {
+      "name": "dragonfly-study",
+      "palette": "sand",
+      "file": "assets/sand/dragonfly-study.svg"
+    },
+    {
+      "name": "amphora",
+      "palette": "sand",
+      "file": "assets/sand/amphora.svg"
+    },
+    {
+      "name": "woven-basket",
+      "palette": "sand",
+      "file": "assets/sand/woven-basket.svg"
+    },
+    {
+      "name": "ceramic-jug",
+      "palette": "sand",
+      "file": "assets/sand/ceramic-jug.svg"
+    },
+    {
+      "name": "linen-swatch",
+      "palette": "sand",
+      "file": "assets/sand/linen-swatch.svg"
+    },
+    {
+      "name": "wood-slice",
+      "palette": "sand",
+      "file": "assets/sand/wood-slice.svg"
+    },
+    {
+      "name": "shell-spiral",
+      "palette": "sand",
+      "file": "assets/sand/shell-spiral.svg"
+    },
+    {
+      "name": "torn-paper",
+      "palette": "sand",
+      "file": "assets/sand/torn-paper.svg"
+    },
+    {
+      "name": "pressed-frame",
+      "palette": "sand",
+      "file": "assets/sand/pressed-frame.svg"
+    },
+    {
+      "name": "willow-leaf",
+      "palette": "olive",
+      "file": "assets/olive/willow-leaf.svg"
+    },
+    {
+      "name": "broad-leaf",
+      "palette": "olive",
+      "file": "assets/olive/broad-leaf.svg"
+    },
+    {
+      "name": "banana-leaf",
+      "palette": "olive",
+      "file": "assets/olive/banana-leaf.svg"
+    },
+    {
+      "name": "monstera",
+      "palette": "olive",
+      "file": "assets/olive/monstera.svg"
+    },
+    {
+      "name": "eucalyptus",
+      "palette": "olive",
+      "file": "assets/olive/eucalyptus.svg"
+    },
+    {
+      "name": "olive-sprig",
+      "palette": "olive",
+      "file": "assets/olive/olive-sprig.svg"
+    },
+    {
+      "name": "fern",
+      "palette": "olive",
+      "file": "assets/olive/fern.svg"
+    },
+    {
+      "name": "palm-frond",
+      "palette": "olive",
+      "file": "assets/olive/palm-frond.svg"
+    },
+    {
+      "name": "ivy",
+      "palette": "olive",
+      "file": "assets/olive/ivy.svg"
+    },
+    {
+      "name": "ginkgo",
+      "palette": "olive",
+      "file": "assets/olive/ginkgo.svg"
+    },
+    {
+      "name": "sprout",
+      "palette": "olive",
+      "file": "assets/olive/sprout.svg"
+    },
+    {
+      "name": "grass",
+      "palette": "olive",
+      "file": "assets/olive/grass.svg"
+    },
+    {
+      "name": "wheat",
+      "palette": "olive",
+      "file": "assets/olive/wheat.svg"
+    },
+    {
+      "name": "branch",
+      "palette": "olive",
+      "file": "assets/olive/branch.svg"
+    },
+    {
+      "name": "berry-sprig",
+      "palette": "olive",
+      "file": "assets/olive/berry-sprig.svg"
+    },
+    {
+      "name": "seed-pod",
+      "palette": "olive",
+      "file": "assets/olive/seed-pod.svg"
+    },
+    {
+      "name": "wildflower",
+      "palette": "olive",
+      "file": "assets/olive/wildflower.svg"
+    },
+    {
+      "name": "daisy",
+      "palette": "olive",
+      "file": "assets/olive/daisy.svg"
+    },
+    {
+      "name": "poppy",
+      "palette": "olive",
+      "file": "assets/olive/poppy.svg"
+    },
+    {
+      "name": "tulip",
+      "palette": "olive",
+      "file": "assets/olive/tulip.svg"
+    },
+    {
+      "name": "lotus",
+      "palette": "olive",
+      "file": "assets/olive/lotus.svg"
+    },
+    {
+      "name": "petal",
+      "palette": "olive",
+      "file": "assets/olive/petal.svg"
+    },
+    {
+      "name": "flower-bud",
+      "palette": "olive",
+      "file": "assets/olive/flower-bud.svg"
+    },
+    {
+      "name": "bouquet",
+      "palette": "olive",
+      "file": "assets/olive/bouquet.svg"
+    },
+    {
+      "name": "pebble",
+      "palette": "olive",
+      "file": "assets/olive/pebble.svg"
+    },
+    {
+      "name": "stone-stack",
+      "palette": "olive",
+      "file": "assets/olive/stone-stack.svg"
+    },
+    {
+      "name": "shell",
+      "palette": "olive",
+      "file": "assets/olive/shell.svg"
+    },
+    {
+      "name": "coral",
+      "palette": "olive",
+      "file": "assets/olive/coral.svg"
+    },
+    {
+      "name": "mushroom",
+      "palette": "olive",
+      "file": "assets/olive/mushroom.svg"
+    },
+    {
+      "name": "butterfly",
+      "palette": "olive",
+      "file": "assets/olive/butterfly.svg"
+    },
+    {
+      "name": "bird",
+      "palette": "olive",
+      "file": "assets/olive/bird.svg"
+    },
+    {
+      "name": "dragonfly",
+      "palette": "olive",
+      "file": "assets/olive/dragonfly.svg"
+    },
+    {
+      "name": "soft-blob",
+      "palette": "olive",
+      "file": "assets/olive/soft-blob.svg"
+    },
+    {
+      "name": "organic-ring",
+      "palette": "olive",
+      "file": "assets/olive/organic-ring.svg"
+    },
+    {
+      "name": "ribbon",
+      "palette": "olive",
+      "file": "assets/olive/ribbon.svg"
+    },
+    {
+      "name": "water-drop",
+      "palette": "olive",
+      "file": "assets/olive/water-drop.svg"
+    },
+    {
+      "name": "ripples",
+      "palette": "olive",
+      "file": "assets/olive/ripples.svg"
+    },
+    {
+      "name": "wave",
+      "palette": "olive",
+      "file": "assets/olive/wave.svg"
+    },
+    {
+      "name": "river",
+      "palette": "olive",
+      "file": "assets/olive/river.svg"
+    },
+    {
+      "name": "rolling-hills",
+      "palette": "olive",
+      "file": "assets/olive/rolling-hills.svg"
+    },
+    {
+      "name": "contours",
+      "palette": "olive",
+      "file": "assets/olive/contours.svg"
+    },
+    {
+      "name": "wood-grain",
+      "palette": "olive",
+      "file": "assets/olive/wood-grain.svg"
+    },
+    {
+      "name": "linen-lines",
+      "palette": "olive",
+      "file": "assets/olive/linen-lines.svg"
+    },
+    {
+      "name": "clay-vase",
+      "palette": "olive",
+      "file": "assets/olive/clay-vase.svg"
+    },
+    {
+      "name": "bowl",
+      "palette": "olive",
+      "file": "assets/olive/bowl.svg"
+    },
+    {
+      "name": "watering-can",
+      "palette": "olive",
+      "file": "assets/olive/watering-can.svg"
+    },
+    {
+      "name": "sun-halo",
+      "palette": "olive",
+      "file": "assets/olive/sun-halo.svg"
+    },
+    {
+      "name": "cloud",
+      "palette": "olive",
+      "file": "assets/olive/cloud.svg"
+    },
+    {
+      "name": "fan-palm",
+      "palette": "olive",
+      "file": "assets/olive/fan-palm.svg"
+    },
+    {
+      "name": "split-leaf",
+      "palette": "olive",
+      "file": "assets/olive/split-leaf.svg"
+    },
+    {
+      "name": "fern-rosette",
+      "palette": "olive",
+      "file": "assets/olive/fern-rosette.svg"
+    },
+    {
+      "name": "olive-wreath",
+      "palette": "olive",
+      "file": "assets/olive/olive-wreath.svg"
+    },
+    {
+      "name": "floral-wreath",
+      "palette": "olive",
+      "file": "assets/olive/floral-wreath.svg"
+    },
+    {
+      "name": "reed-bundle",
+      "palette": "olive",
+      "file": "assets/olive/reed-bundle.svg"
+    },
+    {
+      "name": "citrus-branch",
+      "palette": "olive",
+      "file": "assets/olive/citrus-branch.svg"
+    },
+    {
+      "name": "acorn-branch",
+      "palette": "olive",
+      "file": "assets/olive/acorn-branch.svg"
+    },
+    {
+      "name": "hydrangea",
+      "palette": "olive",
+      "file": "assets/olive/hydrangea.svg"
+    },
+    {
+      "name": "anemone",
+      "palette": "olive",
+      "file": "assets/olive/anemone.svg"
+    },
+    {
+      "name": "dandelion",
+      "palette": "olive",
+      "file": "assets/olive/dandelion.svg"
+    },
+    {
+      "name": "pampas",
+      "palette": "olive",
+      "file": "assets/olive/pampas.svg"
+    },
+    {
+      "name": "succulent",
+      "palette": "olive",
+      "file": "assets/olive/succulent.svg"
+    },
+    {
+      "name": "cactus",
+      "palette": "olive",
+      "file": "assets/olive/cactus.svg"
+    },
+    {
+      "name": "moth",
+      "palette": "olive",
+      "file": "assets/olive/moth.svg"
+    },
+    {
+      "name": "dragonfly-study",
+      "palette": "olive",
+      "file": "assets/olive/dragonfly-study.svg"
+    },
+    {
+      "name": "amphora",
+      "palette": "olive",
+      "file": "assets/olive/amphora.svg"
+    },
+    {
+      "name": "woven-basket",
+      "palette": "olive",
+      "file": "assets/olive/woven-basket.svg"
+    },
+    {
+      "name": "ceramic-jug",
+      "palette": "olive",
+      "file": "assets/olive/ceramic-jug.svg"
+    },
+    {
+      "name": "linen-swatch",
+      "palette": "olive",
+      "file": "assets/olive/linen-swatch.svg"
+    },
+    {
+      "name": "wood-slice",
+      "palette": "olive",
+      "file": "assets/olive/wood-slice.svg"
+    },
+    {
+      "name": "shell-spiral",
+      "palette": "olive",
+      "file": "assets/olive/shell-spiral.svg"
+    },
+    {
+      "name": "torn-paper",
+      "palette": "olive",
+      "file": "assets/olive/torn-paper.svg"
+    },
+    {
+      "name": "pressed-frame",
+      "palette": "olive",
+      "file": "assets/olive/pressed-frame.svg"
+    },
+    {
+      "name": "willow-leaf",
+      "palette": "petal",
+      "file": "assets/petal/willow-leaf.svg"
+    },
+    {
+      "name": "broad-leaf",
+      "palette": "petal",
+      "file": "assets/petal/broad-leaf.svg"
+    },
+    {
+      "name": "banana-leaf",
+      "palette": "petal",
+      "file": "assets/petal/banana-leaf.svg"
+    },
+    {
+      "name": "monstera",
+      "palette": "petal",
+      "file": "assets/petal/monstera.svg"
+    },
+    {
+      "name": "eucalyptus",
+      "palette": "petal",
+      "file": "assets/petal/eucalyptus.svg"
+    },
+    {
+      "name": "olive-sprig",
+      "palette": "petal",
+      "file": "assets/petal/olive-sprig.svg"
+    },
+    {
+      "name": "fern",
+      "palette": "petal",
+      "file": "assets/petal/fern.svg"
+    },
+    {
+      "name": "palm-frond",
+      "palette": "petal",
+      "file": "assets/petal/palm-frond.svg"
+    },
+    {
+      "name": "ivy",
+      "palette": "petal",
+      "file": "assets/petal/ivy.svg"
+    },
+    {
+      "name": "ginkgo",
+      "palette": "petal",
+      "file": "assets/petal/ginkgo.svg"
+    },
+    {
+      "name": "sprout",
+      "palette": "petal",
+      "file": "assets/petal/sprout.svg"
+    },
+    {
+      "name": "grass",
+      "palette": "petal",
+      "file": "assets/petal/grass.svg"
+    },
+    {
+      "name": "wheat",
+      "palette": "petal",
+      "file": "assets/petal/wheat.svg"
+    },
+    {
+      "name": "branch",
+      "palette": "petal",
+      "file": "assets/petal/branch.svg"
+    },
+    {
+      "name": "berry-sprig",
+      "palette": "petal",
+      "file": "assets/petal/berry-sprig.svg"
+    },
+    {
+      "name": "seed-pod",
+      "palette": "petal",
+      "file": "assets/petal/seed-pod.svg"
+    },
+    {
+      "name": "wildflower",
+      "palette": "petal",
+      "file": "assets/petal/wildflower.svg"
+    },
+    {
+      "name": "daisy",
+      "palette": "petal",
+      "file": "assets/petal/daisy.svg"
+    },
+    {
+      "name": "poppy",
+      "palette": "petal",
+      "file": "assets/petal/poppy.svg"
+    },
+    {
+      "name": "tulip",
+      "palette": "petal",
+      "file": "assets/petal/tulip.svg"
+    },
+    {
+      "name": "lotus",
+      "palette": "petal",
+      "file": "assets/petal/lotus.svg"
+    },
+    {
+      "name": "petal",
+      "palette": "petal",
+      "file": "assets/petal/petal.svg"
+    },
+    {
+      "name": "flower-bud",
+      "palette": "petal",
+      "file": "assets/petal/flower-bud.svg"
+    },
+    {
+      "name": "bouquet",
+      "palette": "petal",
+      "file": "assets/petal/bouquet.svg"
+    },
+    {
+      "name": "pebble",
+      "palette": "petal",
+      "file": "assets/petal/pebble.svg"
+    },
+    {
+      "name": "stone-stack",
+      "palette": "petal",
+      "file": "assets/petal/stone-stack.svg"
+    },
+    {
+      "name": "shell",
+      "palette": "petal",
+      "file": "assets/petal/shell.svg"
+    },
+    {
+      "name": "coral",
+      "palette": "petal",
+      "file": "assets/petal/coral.svg"
+    },
+    {
+      "name": "mushroom",
+      "palette": "petal",
+      "file": "assets/petal/mushroom.svg"
+    },
+    {
+      "name": "butterfly",
+      "palette": "petal",
+      "file": "assets/petal/butterfly.svg"
+    },
+    {
+      "name": "bird",
+      "palette": "petal",
+      "file": "assets/petal/bird.svg"
+    },
+    {
+      "name": "dragonfly",
+      "palette": "petal",
+      "file": "assets/petal/dragonfly.svg"
+    },
+    {
+      "name": "soft-blob",
+      "palette": "petal",
+      "file": "assets/petal/soft-blob.svg"
+    },
+    {
+      "name": "organic-ring",
+      "palette": "petal",
+      "file": "assets/petal/organic-ring.svg"
+    },
+    {
+      "name": "ribbon",
+      "palette": "petal",
+      "file": "assets/petal/ribbon.svg"
+    },
+    {
+      "name": "water-drop",
+      "palette": "petal",
+      "file": "assets/petal/water-drop.svg"
+    },
+    {
+      "name": "ripples",
+      "palette": "petal",
+      "file": "assets/petal/ripples.svg"
+    },
+    {
+      "name": "wave",
+      "palette": "petal",
+      "file": "assets/petal/wave.svg"
+    },
+    {
+      "name": "river",
+      "palette": "petal",
+      "file": "assets/petal/river.svg"
+    },
+    {
+      "name": "rolling-hills",
+      "palette": "petal",
+      "file": "assets/petal/rolling-hills.svg"
+    },
+    {
+      "name": "contours",
+      "palette": "petal",
+      "file": "assets/petal/contours.svg"
+    },
+    {
+      "name": "wood-grain",
+      "palette": "petal",
+      "file": "assets/petal/wood-grain.svg"
+    },
+    {
+      "name": "linen-lines",
+      "palette": "petal",
+      "file": "assets/petal/linen-lines.svg"
+    },
+    {
+      "name": "clay-vase",
+      "palette": "petal",
+      "file": "assets/petal/clay-vase.svg"
+    },
+    {
+      "name": "bowl",
+      "palette": "petal",
+      "file": "assets/petal/bowl.svg"
+    },
+    {
+      "name": "watering-can",
+      "palette": "petal",
+      "file": "assets/petal/watering-can.svg"
+    },
+    {
+      "name": "sun-halo",
+      "palette": "petal",
+      "file": "assets/petal/sun-halo.svg"
+    },
+    {
+      "name": "cloud",
+      "palette": "petal",
+      "file": "assets/petal/cloud.svg"
+    },
+    {
+      "name": "fan-palm",
+      "palette": "petal",
+      "file": "assets/petal/fan-palm.svg"
+    },
+    {
+      "name": "split-leaf",
+      "palette": "petal",
+      "file": "assets/petal/split-leaf.svg"
+    },
+    {
+      "name": "fern-rosette",
+      "palette": "petal",
+      "file": "assets/petal/fern-rosette.svg"
+    },
+    {
+      "name": "olive-wreath",
+      "palette": "petal",
+      "file": "assets/petal/olive-wreath.svg"
+    },
+    {
+      "name": "floral-wreath",
+      "palette": "petal",
+      "file": "assets/petal/floral-wreath.svg"
+    },
+    {
+      "name": "reed-bundle",
+      "palette": "petal",
+      "file": "assets/petal/reed-bundle.svg"
+    },
+    {
+      "name": "citrus-branch",
+      "palette": "petal",
+      "file": "assets/petal/citrus-branch.svg"
+    },
+    {
+      "name": "acorn-branch",
+      "palette": "petal",
+      "file": "assets/petal/acorn-branch.svg"
+    },
+    {
+      "name": "hydrangea",
+      "palette": "petal",
+      "file": "assets/petal/hydrangea.svg"
+    },
+    {
+      "name": "anemone",
+      "palette": "petal",
+      "file": "assets/petal/anemone.svg"
+    },
+    {
+      "name": "dandelion",
+      "palette": "petal",
+      "file": "assets/petal/dandelion.svg"
+    },
+    {
+      "name": "pampas",
+      "palette": "petal",
+      "file": "assets/petal/pampas.svg"
+    },
+    {
+      "name": "succulent",
+      "palette": "petal",
+      "file": "assets/petal/succulent.svg"
+    },
+    {
+      "name": "cactus",
+      "palette": "petal",
+      "file": "assets/petal/cactus.svg"
+    },
+    {
+      "name": "moth",
+      "palette": "petal",
+      "file": "assets/petal/moth.svg"
+    },
+    {
+      "name": "dragonfly-study",
+      "palette": "petal",
+      "file": "assets/petal/dragonfly-study.svg"
+    },
+    {
+      "name": "amphora",
+      "palette": "petal",
+      "file": "assets/petal/amphora.svg"
+    },
+    {
+      "name": "woven-basket",
+      "palette": "petal",
+      "file": "assets/petal/woven-basket.svg"
+    },
+    {
+      "name": "ceramic-jug",
+      "palette": "petal",
+      "file": "assets/petal/ceramic-jug.svg"
+    },
+    {
+      "name": "linen-swatch",
+      "palette": "petal",
+      "file": "assets/petal/linen-swatch.svg"
+    },
+    {
+      "name": "wood-slice",
+      "palette": "petal",
+      "file": "assets/petal/wood-slice.svg"
+    },
+    {
+      "name": "shell-spiral",
+      "palette": "petal",
+      "file": "assets/petal/shell-spiral.svg"
+    },
+    {
+      "name": "torn-paper",
+      "palette": "petal",
+      "file": "assets/petal/torn-paper.svg"
+    },
+    {
+      "name": "pressed-frame",
+      "palette": "petal",
+      "file": "assets/petal/pressed-frame.svg"
+    },
+    {
+      "name": "willow-leaf",
+      "palette": "lavender",
+      "file": "assets/lavender/willow-leaf.svg"
+    },
+    {
+      "name": "broad-leaf",
+      "palette": "lavender",
+      "file": "assets/lavender/broad-leaf.svg"
+    },
+    {
+      "name": "banana-leaf",
+      "palette": "lavender",
+      "file": "assets/lavender/banana-leaf.svg"
+    },
+    {
+      "name": "monstera",
+      "palette": "lavender",
+      "file": "assets/lavender/monstera.svg"
+    },
+    {
+      "name": "eucalyptus",
+      "palette": "lavender",
+      "file": "assets/lavender/eucalyptus.svg"
+    },
+    {
+      "name": "olive-sprig",
+      "palette": "lavender",
+      "file": "assets/lavender/olive-sprig.svg"
+    },
+    {
+      "name": "fern",
+      "palette": "lavender",
+      "file": "assets/lavender/fern.svg"
+    },
+    {
+      "name": "palm-frond",
+      "palette": "lavender",
+      "file": "assets/lavender/palm-frond.svg"
+    },
+    {
+      "name": "ivy",
+      "palette": "lavender",
+      "file": "assets/lavender/ivy.svg"
+    },
+    {
+      "name": "ginkgo",
+      "palette": "lavender",
+      "file": "assets/lavender/ginkgo.svg"
+    },
+    {
+      "name": "sprout",
+      "palette": "lavender",
+      "file": "assets/lavender/sprout.svg"
+    },
+    {
+      "name": "grass",
+      "palette": "lavender",
+      "file": "assets/lavender/grass.svg"
+    },
+    {
+      "name": "wheat",
+      "palette": "lavender",
+      "file": "assets/lavender/wheat.svg"
+    },
+    {
+      "name": "branch",
+      "palette": "lavender",
+      "file": "assets/lavender/branch.svg"
+    },
+    {
+      "name": "berry-sprig",
+      "palette": "lavender",
+      "file": "assets/lavender/berry-sprig.svg"
+    },
+    {
+      "name": "seed-pod",
+      "palette": "lavender",
+      "file": "assets/lavender/seed-pod.svg"
+    },
+    {
+      "name": "wildflower",
+      "palette": "lavender",
+      "file": "assets/lavender/wildflower.svg"
+    },
+    {
+      "name": "daisy",
+      "palette": "lavender",
+      "file": "assets/lavender/daisy.svg"
+    },
+    {
+      "name": "poppy",
+      "palette": "lavender",
+      "file": "assets/lavender/poppy.svg"
+    },
+    {
+      "name": "tulip",
+      "palette": "lavender",
+      "file": "assets/lavender/tulip.svg"
+    },
+    {
+      "name": "lotus",
+      "palette": "lavender",
+      "file": "assets/lavender/lotus.svg"
+    },
+    {
+      "name": "petal",
+      "palette": "lavender",
+      "file": "assets/lavender/petal.svg"
+    },
+    {
+      "name": "flower-bud",
+      "palette": "lavender",
+      "file": "assets/lavender/flower-bud.svg"
+    },
+    {
+      "name": "bouquet",
+      "palette": "lavender",
+      "file": "assets/lavender/bouquet.svg"
+    },
+    {
+      "name": "pebble",
+      "palette": "lavender",
+      "file": "assets/lavender/pebble.svg"
+    },
+    {
+      "name": "stone-stack",
+      "palette": "lavender",
+      "file": "assets/lavender/stone-stack.svg"
+    },
+    {
+      "name": "shell",
+      "palette": "lavender",
+      "file": "assets/lavender/shell.svg"
+    },
+    {
+      "name": "coral",
+      "palette": "lavender",
+      "file": "assets/lavender/coral.svg"
+    },
+    {
+      "name": "mushroom",
+      "palette": "lavender",
+      "file": "assets/lavender/mushroom.svg"
+    },
+    {
+      "name": "butterfly",
+      "palette": "lavender",
+      "file": "assets/lavender/butterfly.svg"
+    },
+    {
+      "name": "bird",
+      "palette": "lavender",
+      "file": "assets/lavender/bird.svg"
+    },
+    {
+      "name": "dragonfly",
+      "palette": "lavender",
+      "file": "assets/lavender/dragonfly.svg"
+    },
+    {
+      "name": "soft-blob",
+      "palette": "lavender",
+      "file": "assets/lavender/soft-blob.svg"
+    },
+    {
+      "name": "organic-ring",
+      "palette": "lavender",
+      "file": "assets/lavender/organic-ring.svg"
+    },
+    {
+      "name": "ribbon",
+      "palette": "lavender",
+      "file": "assets/lavender/ribbon.svg"
+    },
+    {
+      "name": "water-drop",
+      "palette": "lavender",
+      "file": "assets/lavender/water-drop.svg"
+    },
+    {
+      "name": "ripples",
+      "palette": "lavender",
+      "file": "assets/lavender/ripples.svg"
+    },
+    {
+      "name": "wave",
+      "palette": "lavender",
+      "file": "assets/lavender/wave.svg"
+    },
+    {
+      "name": "river",
+      "palette": "lavender",
+      "file": "assets/lavender/river.svg"
+    },
+    {
+      "name": "rolling-hills",
+      "palette": "lavender",
+      "file": "assets/lavender/rolling-hills.svg"
+    },
+    {
+      "name": "contours",
+      "palette": "lavender",
+      "file": "assets/lavender/contours.svg"
+    },
+    {
+      "name": "wood-grain",
+      "palette": "lavender",
+      "file": "assets/lavender/wood-grain.svg"
+    },
+    {
+      "name": "linen-lines",
+      "palette": "lavender",
+      "file": "assets/lavender/linen-lines.svg"
+    },
+    {
+      "name": "clay-vase",
+      "palette": "lavender",
+      "file": "assets/lavender/clay-vase.svg"
+    },
+    {
+      "name": "bowl",
+      "palette": "lavender",
+      "file": "assets/lavender/bowl.svg"
+    },
+    {
+      "name": "watering-can",
+      "palette": "lavender",
+      "file": "assets/lavender/watering-can.svg"
+    },
+    {
+      "name": "sun-halo",
+      "palette": "lavender",
+      "file": "assets/lavender/sun-halo.svg"
+    },
+    {
+      "name": "cloud",
+      "palette": "lavender",
+      "file": "assets/lavender/cloud.svg"
+    },
+    {
+      "name": "fan-palm",
+      "palette": "lavender",
+      "file": "assets/lavender/fan-palm.svg"
+    },
+    {
+      "name": "split-leaf",
+      "palette": "lavender",
+      "file": "assets/lavender/split-leaf.svg"
+    },
+    {
+      "name": "fern-rosette",
+      "palette": "lavender",
+      "file": "assets/lavender/fern-rosette.svg"
+    },
+    {
+      "name": "olive-wreath",
+      "palette": "lavender",
+      "file": "assets/lavender/olive-wreath.svg"
+    },
+    {
+      "name": "floral-wreath",
+      "palette": "lavender",
+      "file": "assets/lavender/floral-wreath.svg"
+    },
+    {
+      "name": "reed-bundle",
+      "palette": "lavender",
+      "file": "assets/lavender/reed-bundle.svg"
+    },
+    {
+      "name": "citrus-branch",
+      "palette": "lavender",
+      "file": "assets/lavender/citrus-branch.svg"
+    },
+    {
+      "name": "acorn-branch",
+      "palette": "lavender",
+      "file": "assets/lavender/acorn-branch.svg"
+    },
+    {
+      "name": "hydrangea",
+      "palette": "lavender",
+      "file": "assets/lavender/hydrangea.svg"
+    },
+    {
+      "name": "anemone",
+      "palette": "lavender",
+      "file": "assets/lavender/anemone.svg"
+    },
+    {
+      "name": "dandelion",
+      "palette": "lavender",
+      "file": "assets/lavender/dandelion.svg"
+    },
+    {
+      "name": "pampas",
+      "palette": "lavender",
+      "file": "assets/lavender/pampas.svg"
+    },
+    {
+      "name": "succulent",
+      "palette": "lavender",
+      "file": "assets/lavender/succulent.svg"
+    },
+    {
+      "name": "cactus",
+      "palette": "lavender",
+      "file": "assets/lavender/cactus.svg"
+    },
+    {
+      "name": "moth",
+      "palette": "lavender",
+      "file": "assets/lavender/moth.svg"
+    },
+    {
+      "name": "dragonfly-study",
+      "palette": "lavender",
+      "file": "assets/lavender/dragonfly-study.svg"
+    },
+    {
+      "name": "amphora",
+      "palette": "lavender",
+      "file": "assets/lavender/amphora.svg"
+    },
+    {
+      "name": "woven-basket",
+      "palette": "lavender",
+      "file": "assets/lavender/woven-basket.svg"
+    },
+    {
+      "name": "ceramic-jug",
+      "palette": "lavender",
+      "file": "assets/lavender/ceramic-jug.svg"
+    },
+    {
+      "name": "linen-swatch",
+      "palette": "lavender",
+      "file": "assets/lavender/linen-swatch.svg"
+    },
+    {
+      "name": "wood-slice",
+      "palette": "lavender",
+      "file": "assets/lavender/wood-slice.svg"
+    },
+    {
+      "name": "shell-spiral",
+      "palette": "lavender",
+      "file": "assets/lavender/shell-spiral.svg"
+    },
+    {
+      "name": "torn-paper",
+      "palette": "lavender",
+      "file": "assets/lavender/torn-paper.svg"
+    },
+    {
+      "name": "pressed-frame",
+      "palette": "lavender",
+      "file": "assets/lavender/pressed-frame.svg"
+    },
+    {
+      "name": "willow-leaf",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/willow-leaf.svg"
+    },
+    {
+      "name": "broad-leaf",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/broad-leaf.svg"
+    },
+    {
+      "name": "banana-leaf",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/banana-leaf.svg"
+    },
+    {
+      "name": "monstera",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/monstera.svg"
+    },
+    {
+      "name": "eucalyptus",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/eucalyptus.svg"
+    },
+    {
+      "name": "olive-sprig",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/olive-sprig.svg"
+    },
+    {
+      "name": "fern",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/fern.svg"
+    },
+    {
+      "name": "palm-frond",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/palm-frond.svg"
+    },
+    {
+      "name": "ivy",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/ivy.svg"
+    },
+    {
+      "name": "ginkgo",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/ginkgo.svg"
+    },
+    {
+      "name": "sprout",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/sprout.svg"
+    },
+    {
+      "name": "grass",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/grass.svg"
+    },
+    {
+      "name": "wheat",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/wheat.svg"
+    },
+    {
+      "name": "branch",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/branch.svg"
+    },
+    {
+      "name": "berry-sprig",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/berry-sprig.svg"
+    },
+    {
+      "name": "seed-pod",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/seed-pod.svg"
+    },
+    {
+      "name": "wildflower",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/wildflower.svg"
+    },
+    {
+      "name": "daisy",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/daisy.svg"
+    },
+    {
+      "name": "poppy",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/poppy.svg"
+    },
+    {
+      "name": "tulip",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/tulip.svg"
+    },
+    {
+      "name": "lotus",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/lotus.svg"
+    },
+    {
+      "name": "petal",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/petal.svg"
+    },
+    {
+      "name": "flower-bud",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/flower-bud.svg"
+    },
+    {
+      "name": "bouquet",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/bouquet.svg"
+    },
+    {
+      "name": "pebble",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/pebble.svg"
+    },
+    {
+      "name": "stone-stack",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/stone-stack.svg"
+    },
+    {
+      "name": "shell",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/shell.svg"
+    },
+    {
+      "name": "coral",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/coral.svg"
+    },
+    {
+      "name": "mushroom",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/mushroom.svg"
+    },
+    {
+      "name": "butterfly",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/butterfly.svg"
+    },
+    {
+      "name": "bird",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/bird.svg"
+    },
+    {
+      "name": "dragonfly",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/dragonfly.svg"
+    },
+    {
+      "name": "soft-blob",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/soft-blob.svg"
+    },
+    {
+      "name": "organic-ring",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/organic-ring.svg"
+    },
+    {
+      "name": "ribbon",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/ribbon.svg"
+    },
+    {
+      "name": "water-drop",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/water-drop.svg"
+    },
+    {
+      "name": "ripples",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/ripples.svg"
+    },
+    {
+      "name": "wave",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/wave.svg"
+    },
+    {
+      "name": "river",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/river.svg"
+    },
+    {
+      "name": "rolling-hills",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/rolling-hills.svg"
+    },
+    {
+      "name": "contours",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/contours.svg"
+    },
+    {
+      "name": "wood-grain",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/wood-grain.svg"
+    },
+    {
+      "name": "linen-lines",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/linen-lines.svg"
+    },
+    {
+      "name": "clay-vase",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/clay-vase.svg"
+    },
+    {
+      "name": "bowl",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/bowl.svg"
+    },
+    {
+      "name": "watering-can",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/watering-can.svg"
+    },
+    {
+      "name": "sun-halo",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/sun-halo.svg"
+    },
+    {
+      "name": "cloud",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/cloud.svg"
+    },
+    {
+      "name": "fan-palm",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/fan-palm.svg"
+    },
+    {
+      "name": "split-leaf",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/split-leaf.svg"
+    },
+    {
+      "name": "fern-rosette",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/fern-rosette.svg"
+    },
+    {
+      "name": "olive-wreath",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/olive-wreath.svg"
+    },
+    {
+      "name": "floral-wreath",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/floral-wreath.svg"
+    },
+    {
+      "name": "reed-bundle",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/reed-bundle.svg"
+    },
+    {
+      "name": "citrus-branch",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/citrus-branch.svg"
+    },
+    {
+      "name": "acorn-branch",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/acorn-branch.svg"
+    },
+    {
+      "name": "hydrangea",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/hydrangea.svg"
+    },
+    {
+      "name": "anemone",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/anemone.svg"
+    },
+    {
+      "name": "dandelion",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/dandelion.svg"
+    },
+    {
+      "name": "pampas",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/pampas.svg"
+    },
+    {
+      "name": "succulent",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/succulent.svg"
+    },
+    {
+      "name": "cactus",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/cactus.svg"
+    },
+    {
+      "name": "moth",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/moth.svg"
+    },
+    {
+      "name": "dragonfly-study",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/dragonfly-study.svg"
+    },
+    {
+      "name": "amphora",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/amphora.svg"
+    },
+    {
+      "name": "woven-basket",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/woven-basket.svg"
+    },
+    {
+      "name": "ceramic-jug",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/ceramic-jug.svg"
+    },
+    {
+      "name": "linen-swatch",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/linen-swatch.svg"
+    },
+    {
+      "name": "wood-slice",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/wood-slice.svg"
+    },
+    {
+      "name": "shell-spiral",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/shell-spiral.svg"
+    },
+    {
+      "name": "torn-paper",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/torn-paper.svg"
+    },
+    {
+      "name": "pressed-frame",
+      "palette": "sea-glass",
+      "file": "assets/sea-glass/pressed-frame.svg"
+    },
+    {
+      "name": "willow-leaf",
+      "palette": "sunset",
+      "file": "assets/sunset/willow-leaf.svg"
+    },
+    {
+      "name": "broad-leaf",
+      "palette": "sunset",
+      "file": "assets/sunset/broad-leaf.svg"
+    },
+    {
+      "name": "banana-leaf",
+      "palette": "sunset",
+      "file": "assets/sunset/banana-leaf.svg"
+    },
+    {
+      "name": "monstera",
+      "palette": "sunset",
+      "file": "assets/sunset/monstera.svg"
+    },
+    {
+      "name": "eucalyptus",
+      "palette": "sunset",
+      "file": "assets/sunset/eucalyptus.svg"
+    },
+    {
+      "name": "olive-sprig",
+      "palette": "sunset",
+      "file": "assets/sunset/olive-sprig.svg"
+    },
+    {
+      "name": "fern",
+      "palette": "sunset",
+      "file": "assets/sunset/fern.svg"
+    },
+    {
+      "name": "palm-frond",
+      "palette": "sunset",
+      "file": "assets/sunset/palm-frond.svg"
+    },
+    {
+      "name": "ivy",
+      "palette": "sunset",
+      "file": "assets/sunset/ivy.svg"
+    },
+    {
+      "name": "ginkgo",
+      "palette": "sunset",
+      "file": "assets/sunset/ginkgo.svg"
+    },
+    {
+      "name": "sprout",
+      "palette": "sunset",
+      "file": "assets/sunset/sprout.svg"
+    },
+    {
+      "name": "grass",
+      "palette": "sunset",
+      "file": "assets/sunset/grass.svg"
+    },
+    {
+      "name": "wheat",
+      "palette": "sunset",
+      "file": "assets/sunset/wheat.svg"
+    },
+    {
+      "name": "branch",
+      "palette": "sunset",
+      "file": "assets/sunset/branch.svg"
+    },
+    {
+      "name": "berry-sprig",
+      "palette": "sunset",
+      "file": "assets/sunset/berry-sprig.svg"
+    },
+    {
+      "name": "seed-pod",
+      "palette": "sunset",
+      "file": "assets/sunset/seed-pod.svg"
+    },
+    {
+      "name": "wildflower",
+      "palette": "sunset",
+      "file": "assets/sunset/wildflower.svg"
+    },
+    {
+      "name": "daisy",
+      "palette": "sunset",
+      "file": "assets/sunset/daisy.svg"
+    },
+    {
+      "name": "poppy",
+      "palette": "sunset",
+      "file": "assets/sunset/poppy.svg"
+    },
+    {
+      "name": "tulip",
+      "palette": "sunset",
+      "file": "assets/sunset/tulip.svg"
+    },
+    {
+      "name": "lotus",
+      "palette": "sunset",
+      "file": "assets/sunset/lotus.svg"
+    },
+    {
+      "name": "petal",
+      "palette": "sunset",
+      "file": "assets/sunset/petal.svg"
+    },
+    {
+      "name": "flower-bud",
+      "palette": "sunset",
+      "file": "assets/sunset/flower-bud.svg"
+    },
+    {
+      "name": "bouquet",
+      "palette": "sunset",
+      "file": "assets/sunset/bouquet.svg"
+    },
+    {
+      "name": "pebble",
+      "palette": "sunset",
+      "file": "assets/sunset/pebble.svg"
+    },
+    {
+      "name": "stone-stack",
+      "palette": "sunset",
+      "file": "assets/sunset/stone-stack.svg"
+    },
+    {
+      "name": "shell",
+      "palette": "sunset",
+      "file": "assets/sunset/shell.svg"
+    },
+    {
+      "name": "coral",
+      "palette": "sunset",
+      "file": "assets/sunset/coral.svg"
+    },
+    {
+      "name": "mushroom",
+      "palette": "sunset",
+      "file": "assets/sunset/mushroom.svg"
+    },
+    {
+      "name": "butterfly",
+      "palette": "sunset",
+      "file": "assets/sunset/butterfly.svg"
+    },
+    {
+      "name": "bird",
+      "palette": "sunset",
+      "file": "assets/sunset/bird.svg"
+    },
+    {
+      "name": "dragonfly",
+      "palette": "sunset",
+      "file": "assets/sunset/dragonfly.svg"
+    },
+    {
+      "name": "soft-blob",
+      "palette": "sunset",
+      "file": "assets/sunset/soft-blob.svg"
+    },
+    {
+      "name": "organic-ring",
+      "palette": "sunset",
+      "file": "assets/sunset/organic-ring.svg"
+    },
+    {
+      "name": "ribbon",
+      "palette": "sunset",
+      "file": "assets/sunset/ribbon.svg"
+    },
+    {
+      "name": "water-drop",
+      "palette": "sunset",
+      "file": "assets/sunset/water-drop.svg"
+    },
+    {
+      "name": "ripples",
+      "palette": "sunset",
+      "file": "assets/sunset/ripples.svg"
+    },
+    {
+      "name": "wave",
+      "palette": "sunset",
+      "file": "assets/sunset/wave.svg"
+    },
+    {
+      "name": "river",
+      "palette": "sunset",
+      "file": "assets/sunset/river.svg"
+    },
+    {
+      "name": "rolling-hills",
+      "palette": "sunset",
+      "file": "assets/sunset/rolling-hills.svg"
+    },
+    {
+      "name": "contours",
+      "palette": "sunset",
+      "file": "assets/sunset/contours.svg"
+    },
+    {
+      "name": "wood-grain",
+      "palette": "sunset",
+      "file": "assets/sunset/wood-grain.svg"
+    },
+    {
+      "name": "linen-lines",
+      "palette": "sunset",
+      "file": "assets/sunset/linen-lines.svg"
+    },
+    {
+      "name": "clay-vase",
+      "palette": "sunset",
+      "file": "assets/sunset/clay-vase.svg"
+    },
+    {
+      "name": "bowl",
+      "palette": "sunset",
+      "file": "assets/sunset/bowl.svg"
+    },
+    {
+      "name": "watering-can",
+      "palette": "sunset",
+      "file": "assets/sunset/watering-can.svg"
+    },
+    {
+      "name": "sun-halo",
+      "palette": "sunset",
+      "file": "assets/sunset/sun-halo.svg"
+    },
+    {
+      "name": "cloud",
+      "palette": "sunset",
+      "file": "assets/sunset/cloud.svg"
+    },
+    {
+      "name": "fan-palm",
+      "palette": "sunset",
+      "file": "assets/sunset/fan-palm.svg"
+    },
+    {
+      "name": "split-leaf",
+      "palette": "sunset",
+      "file": "assets/sunset/split-leaf.svg"
+    },
+    {
+      "name": "fern-rosette",
+      "palette": "sunset",
+      "file": "assets/sunset/fern-rosette.svg"
+    },
+    {
+      "name": "olive-wreath",
+      "palette": "sunset",
+      "file": "assets/sunset/olive-wreath.svg"
+    },
+    {
+      "name": "floral-wreath",
+      "palette": "sunset",
+      "file": "assets/sunset/floral-wreath.svg"
+    },
+    {
+      "name": "reed-bundle",
+      "palette": "sunset",
+      "file": "assets/sunset/reed-bundle.svg"
+    },
+    {
+      "name": "citrus-branch",
+      "palette": "sunset",
+      "file": "assets/sunset/citrus-branch.svg"
+    },
+    {
+      "name": "acorn-branch",
+      "palette": "sunset",
+      "file": "assets/sunset/acorn-branch.svg"
+    },
+    {
+      "name": "hydrangea",
+      "palette": "sunset",
+      "file": "assets/sunset/hydrangea.svg"
+    },
+    {
+      "name": "anemone",
+      "palette": "sunset",
+      "file": "assets/sunset/anemone.svg"
+    },
+    {
+      "name": "dandelion",
+      "palette": "sunset",
+      "file": "assets/sunset/dandelion.svg"
+    },
+    {
+      "name": "pampas",
+      "palette": "sunset",
+      "file": "assets/sunset/pampas.svg"
+    },
+    {
+      "name": "succulent",
+      "palette": "sunset",
+      "file": "assets/sunset/succulent.svg"
+    },
+    {
+      "name": "cactus",
+      "palette": "sunset",
+      "file": "assets/sunset/cactus.svg"
+    },
+    {
+      "name": "moth",
+      "palette": "sunset",
+      "file": "assets/sunset/moth.svg"
+    },
+    {
+      "name": "dragonfly-study",
+      "palette": "sunset",
+      "file": "assets/sunset/dragonfly-study.svg"
+    },
+    {
+      "name": "amphora",
+      "palette": "sunset",
+      "file": "assets/sunset/amphora.svg"
+    },
+    {
+      "name": "woven-basket",
+      "palette": "sunset",
+      "file": "assets/sunset/woven-basket.svg"
+    },
+    {
+      "name": "ceramic-jug",
+      "palette": "sunset",
+      "file": "assets/sunset/ceramic-jug.svg"
+    },
+    {
+      "name": "linen-swatch",
+      "palette": "sunset",
+      "file": "assets/sunset/linen-swatch.svg"
+    },
+    {
+      "name": "wood-slice",
+      "palette": "sunset",
+      "file": "assets/sunset/wood-slice.svg"
+    },
+    {
+      "name": "shell-spiral",
+      "palette": "sunset",
+      "file": "assets/sunset/shell-spiral.svg"
+    },
+    {
+      "name": "torn-paper",
+      "palette": "sunset",
+      "file": "assets/sunset/torn-paper.svg"
+    },
+    {
+      "name": "pressed-frame",
+      "palette": "sunset",
+      "file": "assets/sunset/pressed-frame.svg"
+    },
+    {
+      "name": "willow-leaf",
+      "palette": "cocoa",
+      "file": "assets/cocoa/willow-leaf.svg"
+    },
+    {
+      "name": "broad-leaf",
+      "palette": "cocoa",
+      "file": "assets/cocoa/broad-leaf.svg"
+    },
+    {
+      "name": "banana-leaf",
+      "palette": "cocoa",
+      "file": "assets/cocoa/banana-leaf.svg"
+    },
+    {
+      "name": "monstera",
+      "palette": "cocoa",
+      "file": "assets/cocoa/monstera.svg"
+    },
+    {
+      "name": "eucalyptus",
+      "palette": "cocoa",
+      "file": "assets/cocoa/eucalyptus.svg"
+    },
+    {
+      "name": "olive-sprig",
+      "palette": "cocoa",
+      "file": "assets/cocoa/olive-sprig.svg"
+    },
+    {
+      "name": "fern",
+      "palette": "cocoa",
+      "file": "assets/cocoa/fern.svg"
+    },
+    {
+      "name": "palm-frond",
+      "palette": "cocoa",
+      "file": "assets/cocoa/palm-frond.svg"
+    },
+    {
+      "name": "ivy",
+      "palette": "cocoa",
+      "file": "assets/cocoa/ivy.svg"
+    },
+    {
+      "name": "ginkgo",
+      "palette": "cocoa",
+      "file": "assets/cocoa/ginkgo.svg"
+    },
+    {
+      "name": "sprout",
+      "palette": "cocoa",
+      "file": "assets/cocoa/sprout.svg"
+    },
+    {
+      "name": "grass",
+      "palette": "cocoa",
+      "file": "assets/cocoa/grass.svg"
+    },
+    {
+      "name": "wheat",
+      "palette": "cocoa",
+      "file": "assets/cocoa/wheat.svg"
+    },
+    {
+      "name": "branch",
+      "palette": "cocoa",
+      "file": "assets/cocoa/branch.svg"
+    },
+    {
+      "name": "berry-sprig",
+      "palette": "cocoa",
+      "file": "assets/cocoa/berry-sprig.svg"
+    },
+    {
+      "name": "seed-pod",
+      "palette": "cocoa",
+      "file": "assets/cocoa/seed-pod.svg"
+    },
+    {
+      "name": "wildflower",
+      "palette": "cocoa",
+      "file": "assets/cocoa/wildflower.svg"
+    },
+    {
+      "name": "daisy",
+      "palette": "cocoa",
+      "file": "assets/cocoa/daisy.svg"
+    },
+    {
+      "name": "poppy",
+      "palette": "cocoa",
+      "file": "assets/cocoa/poppy.svg"
+    },
+    {
+      "name": "tulip",
+      "palette": "cocoa",
+      "file": "assets/cocoa/tulip.svg"
+    },
+    {
+      "name": "lotus",
+      "palette": "cocoa",
+      "file": "assets/cocoa/lotus.svg"
+    },
+    {
+      "name": "petal",
+      "palette": "cocoa",
+      "file": "assets/cocoa/petal.svg"
+    },
+    {
+      "name": "flower-bud",
+      "palette": "cocoa",
+      "file": "assets/cocoa/flower-bud.svg"
+    },
+    {
+      "name": "bouquet",
+      "palette": "cocoa",
+      "file": "assets/cocoa/bouquet.svg"
+    },
+    {
+      "name": "pebble",
+      "palette": "cocoa",
+      "file": "assets/cocoa/pebble.svg"
+    },
+    {
+      "name": "stone-stack",
+      "palette": "cocoa",
+      "file": "assets/cocoa/stone-stack.svg"
+    },
+    {
+      "name": "shell",
+      "palette": "cocoa",
+      "file": "assets/cocoa/shell.svg"
+    },
+    {
+      "name": "coral",
+      "palette": "cocoa",
+      "file": "assets/cocoa/coral.svg"
+    },
+    {
+      "name": "mushroom",
+      "palette": "cocoa",
+      "file": "assets/cocoa/mushroom.svg"
+    },
+    {
+      "name": "butterfly",
+      "palette": "cocoa",
+      "file": "assets/cocoa/butterfly.svg"
+    },
+    {
+      "name": "bird",
+      "palette": "cocoa",
+      "file": "assets/cocoa/bird.svg"
+    },
+    {
+      "name": "dragonfly",
+      "palette": "cocoa",
+      "file": "assets/cocoa/dragonfly.svg"
+    },
+    {
+      "name": "soft-blob",
+      "palette": "cocoa",
+      "file": "assets/cocoa/soft-blob.svg"
+    },
+    {
+      "name": "organic-ring",
+      "palette": "cocoa",
+      "file": "assets/cocoa/organic-ring.svg"
+    },
+    {
+      "name": "ribbon",
+      "palette": "cocoa",
+      "file": "assets/cocoa/ribbon.svg"
+    },
+    {
+      "name": "water-drop",
+      "palette": "cocoa",
+      "file": "assets/cocoa/water-drop.svg"
+    },
+    {
+      "name": "ripples",
+      "palette": "cocoa",
+      "file": "assets/cocoa/ripples.svg"
+    },
+    {
+      "name": "wave",
+      "palette": "cocoa",
+      "file": "assets/cocoa/wave.svg"
+    },
+    {
+      "name": "river",
+      "palette": "cocoa",
+      "file": "assets/cocoa/river.svg"
+    },
+    {
+      "name": "rolling-hills",
+      "palette": "cocoa",
+      "file": "assets/cocoa/rolling-hills.svg"
+    },
+    {
+      "name": "contours",
+      "palette": "cocoa",
+      "file": "assets/cocoa/contours.svg"
+    },
+    {
+      "name": "wood-grain",
+      "palette": "cocoa",
+      "file": "assets/cocoa/wood-grain.svg"
+    },
+    {
+      "name": "linen-lines",
+      "palette": "cocoa",
+      "file": "assets/cocoa/linen-lines.svg"
+    },
+    {
+      "name": "clay-vase",
+      "palette": "cocoa",
+      "file": "assets/cocoa/clay-vase.svg"
+    },
+    {
+      "name": "bowl",
+      "palette": "cocoa",
+      "file": "assets/cocoa/bowl.svg"
+    },
+    {
+      "name": "watering-can",
+      "palette": "cocoa",
+      "file": "assets/cocoa/watering-can.svg"
+    },
+    {
+      "name": "sun-halo",
+      "palette": "cocoa",
+      "file": "assets/cocoa/sun-halo.svg"
+    },
+    {
+      "name": "cloud",
+      "palette": "cocoa",
+      "file": "assets/cocoa/cloud.svg"
+    },
+    {
+      "name": "fan-palm",
+      "palette": "cocoa",
+      "file": "assets/cocoa/fan-palm.svg"
+    },
+    {
+      "name": "split-leaf",
+      "palette": "cocoa",
+      "file": "assets/cocoa/split-leaf.svg"
+    },
+    {
+      "name": "fern-rosette",
+      "palette": "cocoa",
+      "file": "assets/cocoa/fern-rosette.svg"
+    },
+    {
+      "name": "olive-wreath",
+      "palette": "cocoa",
+      "file": "assets/cocoa/olive-wreath.svg"
+    },
+    {
+      "name": "floral-wreath",
+      "palette": "cocoa",
+      "file": "assets/cocoa/floral-wreath.svg"
+    },
+    {
+      "name": "reed-bundle",
+      "palette": "cocoa",
+      "file": "assets/cocoa/reed-bundle.svg"
+    },
+    {
+      "name": "citrus-branch",
+      "palette": "cocoa",
+      "file": "assets/cocoa/citrus-branch.svg"
+    },
+    {
+      "name": "acorn-branch",
+      "palette": "cocoa",
+      "file": "assets/cocoa/acorn-branch.svg"
+    },
+    {
+      "name": "hydrangea",
+      "palette": "cocoa",
+      "file": "assets/cocoa/hydrangea.svg"
+    },
+    {
+      "name": "anemone",
+      "palette": "cocoa",
+      "file": "assets/cocoa/anemone.svg"
+    },
+    {
+      "name": "dandelion",
+      "palette": "cocoa",
+      "file": "assets/cocoa/dandelion.svg"
+    },
+    {
+      "name": "pampas",
+      "palette": "cocoa",
+      "file": "assets/cocoa/pampas.svg"
+    },
+    {
+      "name": "succulent",
+      "palette": "cocoa",
+      "file": "assets/cocoa/succulent.svg"
+    },
+    {
+      "name": "cactus",
+      "palette": "cocoa",
+      "file": "assets/cocoa/cactus.svg"
+    },
+    {
+      "name": "moth",
+      "palette": "cocoa",
+      "file": "assets/cocoa/moth.svg"
+    },
+    {
+      "name": "dragonfly-study",
+      "palette": "cocoa",
+      "file": "assets/cocoa/dragonfly-study.svg"
+    },
+    {
+      "name": "amphora",
+      "palette": "cocoa",
+      "file": "assets/cocoa/amphora.svg"
+    },
+    {
+      "name": "woven-basket",
+      "palette": "cocoa",
+      "file": "assets/cocoa/woven-basket.svg"
+    },
+    {
+      "name": "ceramic-jug",
+      "palette": "cocoa",
+      "file": "assets/cocoa/ceramic-jug.svg"
+    },
+    {
+      "name": "linen-swatch",
+      "palette": "cocoa",
+      "file": "assets/cocoa/linen-swatch.svg"
+    },
+    {
+      "name": "wood-slice",
+      "palette": "cocoa",
+      "file": "assets/cocoa/wood-slice.svg"
+    },
+    {
+      "name": "shell-spiral",
+      "palette": "cocoa",
+      "file": "assets/cocoa/shell-spiral.svg"
+    },
+    {
+      "name": "torn-paper",
+      "palette": "cocoa",
+      "file": "assets/cocoa/torn-paper.svg"
+    },
+    {
+      "name": "pressed-frame",
+      "palette": "cocoa",
+      "file": "assets/cocoa/pressed-frame.svg"
+    },
+    {
+      "name": "willow-leaf",
+      "palette": "midnight",
+      "file": "assets/midnight/willow-leaf.svg"
+    },
+    {
+      "name": "broad-leaf",
+      "palette": "midnight",
+      "file": "assets/midnight/broad-leaf.svg"
+    },
+    {
+      "name": "banana-leaf",
+      "palette": "midnight",
+      "file": "assets/midnight/banana-leaf.svg"
+    },
+    {
+      "name": "monstera",
+      "palette": "midnight",
+      "file": "assets/midnight/monstera.svg"
+    },
+    {
+      "name": "eucalyptus",
+      "palette": "midnight",
+      "file": "assets/midnight/eucalyptus.svg"
+    },
+    {
+      "name": "olive-sprig",
+      "palette": "midnight",
+      "file": "assets/midnight/olive-sprig.svg"
+    },
+    {
+      "name": "fern",
+      "palette": "midnight",
+      "file": "assets/midnight/fern.svg"
+    },
+    {
+      "name": "palm-frond",
+      "palette": "midnight",
+      "file": "assets/midnight/palm-frond.svg"
+    },
+    {
+      "name": "ivy",
+      "palette": "midnight",
+      "file": "assets/midnight/ivy.svg"
+    },
+    {
+      "name": "ginkgo",
+      "palette": "midnight",
+      "file": "assets/midnight/ginkgo.svg"
+    },
+    {
+      "name": "sprout",
+      "palette": "midnight",
+      "file": "assets/midnight/sprout.svg"
+    },
+    {
+      "name": "grass",
+      "palette": "midnight",
+      "file": "assets/midnight/grass.svg"
+    },
+    {
+      "name": "wheat",
+      "palette": "midnight",
+      "file": "assets/midnight/wheat.svg"
+    },
+    {
+      "name": "branch",
+      "palette": "midnight",
+      "file": "assets/midnight/branch.svg"
+    },
+    {
+      "name": "berry-sprig",
+      "palette": "midnight",
+      "file": "assets/midnight/berry-sprig.svg"
+    },
+    {
+      "name": "seed-pod",
+      "palette": "midnight",
+      "file": "assets/midnight/seed-pod.svg"
+    },
+    {
+      "name": "wildflower",
+      "palette": "midnight",
+      "file": "assets/midnight/wildflower.svg"
+    },
+    {
+      "name": "daisy",
+      "palette": "midnight",
+      "file": "assets/midnight/daisy.svg"
+    },
+    {
+      "name": "poppy",
+      "palette": "midnight",
+      "file": "assets/midnight/poppy.svg"
+    },
+    {
+      "name": "tulip",
+      "palette": "midnight",
+      "file": "assets/midnight/tulip.svg"
+    },
+    {
+      "name": "lotus",
+      "palette": "midnight",
+      "file": "assets/midnight/lotus.svg"
+    },
+    {
+      "name": "petal",
+      "palette": "midnight",
+      "file": "assets/midnight/petal.svg"
+    },
+    {
+      "name": "flower-bud",
+      "palette": "midnight",
+      "file": "assets/midnight/flower-bud.svg"
+    },
+    {
+      "name": "bouquet",
+      "palette": "midnight",
+      "file": "assets/midnight/bouquet.svg"
+    },
+    {
+      "name": "pebble",
+      "palette": "midnight",
+      "file": "assets/midnight/pebble.svg"
+    },
+    {
+      "name": "stone-stack",
+      "palette": "midnight",
+      "file": "assets/midnight/stone-stack.svg"
+    },
+    {
+      "name": "shell",
+      "palette": "midnight",
+      "file": "assets/midnight/shell.svg"
+    },
+    {
+      "name": "coral",
+      "palette": "midnight",
+      "file": "assets/midnight/coral.svg"
+    },
+    {
+      "name": "mushroom",
+      "palette": "midnight",
+      "file": "assets/midnight/mushroom.svg"
+    },
+    {
+      "name": "butterfly",
+      "palette": "midnight",
+      "file": "assets/midnight/butterfly.svg"
+    },
+    {
+      "name": "bird",
+      "palette": "midnight",
+      "file": "assets/midnight/bird.svg"
+    },
+    {
+      "name": "dragonfly",
+      "palette": "midnight",
+      "file": "assets/midnight/dragonfly.svg"
+    },
+    {
+      "name": "soft-blob",
+      "palette": "midnight",
+      "file": "assets/midnight/soft-blob.svg"
+    },
+    {
+      "name": "organic-ring",
+      "palette": "midnight",
+      "file": "assets/midnight/organic-ring.svg"
+    },
+    {
+      "name": "ribbon",
+      "palette": "midnight",
+      "file": "assets/midnight/ribbon.svg"
+    },
+    {
+      "name": "water-drop",
+      "palette": "midnight",
+      "file": "assets/midnight/water-drop.svg"
+    },
+    {
+      "name": "ripples",
+      "palette": "midnight",
+      "file": "assets/midnight/ripples.svg"
+    },
+    {
+      "name": "wave",
+      "palette": "midnight",
+      "file": "assets/midnight/wave.svg"
+    },
+    {
+      "name": "river",
+      "palette": "midnight",
+      "file": "assets/midnight/river.svg"
+    },
+    {
+      "name": "rolling-hills",
+      "palette": "midnight",
+      "file": "assets/midnight/rolling-hills.svg"
+    },
+    {
+      "name": "contours",
+      "palette": "midnight",
+      "file": "assets/midnight/contours.svg"
+    },
+    {
+      "name": "wood-grain",
+      "palette": "midnight",
+      "file": "assets/midnight/wood-grain.svg"
+    },
+    {
+      "name": "linen-lines",
+      "palette": "midnight",
+      "file": "assets/midnight/linen-lines.svg"
+    },
+    {
+      "name": "clay-vase",
+      "palette": "midnight",
+      "file": "assets/midnight/clay-vase.svg"
+    },
+    {
+      "name": "bowl",
+      "palette": "midnight",
+      "file": "assets/midnight/bowl.svg"
+    },
+    {
+      "name": "watering-can",
+      "palette": "midnight",
+      "file": "assets/midnight/watering-can.svg"
+    },
+    {
+      "name": "sun-halo",
+      "palette": "midnight",
+      "file": "assets/midnight/sun-halo.svg"
+    },
+    {
+      "name": "cloud",
+      "palette": "midnight",
+      "file": "assets/midnight/cloud.svg"
+    },
+    {
+      "name": "fan-palm",
+      "palette": "midnight",
+      "file": "assets/midnight/fan-palm.svg"
+    },
+    {
+      "name": "split-leaf",
+      "palette": "midnight",
+      "file": "assets/midnight/split-leaf.svg"
+    },
+    {
+      "name": "fern-rosette",
+      "palette": "midnight",
+      "file": "assets/midnight/fern-rosette.svg"
+    },
+    {
+      "name": "olive-wreath",
+      "palette": "midnight",
+      "file": "assets/midnight/olive-wreath.svg"
+    },
+    {
+      "name": "floral-wreath",
+      "palette": "midnight",
+      "file": "assets/midnight/floral-wreath.svg"
+    },
+    {
+      "name": "reed-bundle",
+      "palette": "midnight",
+      "file": "assets/midnight/reed-bundle.svg"
+    },
+    {
+      "name": "citrus-branch",
+      "palette": "midnight",
+      "file": "assets/midnight/citrus-branch.svg"
+    },
+    {
+      "name": "acorn-branch",
+      "palette": "midnight",
+      "file": "assets/midnight/acorn-branch.svg"
+    },
+    {
+      "name": "hydrangea",
+      "palette": "midnight",
+      "file": "assets/midnight/hydrangea.svg"
+    },
+    {
+      "name": "anemone",
+      "palette": "midnight",
+      "file": "assets/midnight/anemone.svg"
+    },
+    {
+      "name": "dandelion",
+      "palette": "midnight",
+      "file": "assets/midnight/dandelion.svg"
+    },
+    {
+      "name": "pampas",
+      "palette": "midnight",
+      "file": "assets/midnight/pampas.svg"
+    },
+    {
+      "name": "succulent",
+      "palette": "midnight",
+      "file": "assets/midnight/succulent.svg"
+    },
+    {
+      "name": "cactus",
+      "palette": "midnight",
+      "file": "assets/midnight/cactus.svg"
+    },
+    {
+      "name": "moth",
+      "palette": "midnight",
+      "file": "assets/midnight/moth.svg"
+    },
+    {
+      "name": "dragonfly-study",
+      "palette": "midnight",
+      "file": "assets/midnight/dragonfly-study.svg"
+    },
+    {
+      "name": "amphora",
+      "palette": "midnight",
+      "file": "assets/midnight/amphora.svg"
+    },
+    {
+      "name": "woven-basket",
+      "palette": "midnight",
+      "file": "assets/midnight/woven-basket.svg"
+    },
+    {
+      "name": "ceramic-jug",
+      "palette": "midnight",
+      "file": "assets/midnight/ceramic-jug.svg"
+    },
+    {
+      "name": "linen-swatch",
+      "palette": "midnight",
+      "file": "assets/midnight/linen-swatch.svg"
+    },
+    {
+      "name": "wood-slice",
+      "palette": "midnight",
+      "file": "assets/midnight/wood-slice.svg"
+    },
+    {
+      "name": "shell-spiral",
+      "palette": "midnight",
+      "file": "assets/midnight/shell-spiral.svg"
+    },
+    {
+      "name": "torn-paper",
+      "palette": "midnight",
+      "file": "assets/midnight/torn-paper.svg"
+    },
+    {
+      "name": "pressed-frame",
+      "palette": "midnight",
+      "file": "assets/midnight/pressed-frame.svg"
+    },
+    {
+      "name": "willow-leaf",
+      "palette": "ink",
+      "file": "assets/ink/willow-leaf.svg"
+    },
+    {
+      "name": "broad-leaf",
+      "palette": "ink",
+      "file": "assets/ink/broad-leaf.svg"
+    },
+    {
+      "name": "banana-leaf",
+      "palette": "ink",
+      "file": "assets/ink/banana-leaf.svg"
+    },
+    {
+      "name": "monstera",
+      "palette": "ink",
+      "file": "assets/ink/monstera.svg"
+    },
+    {
+      "name": "eucalyptus",
+      "palette": "ink",
+      "file": "assets/ink/eucalyptus.svg"
+    },
+    {
+      "name": "olive-sprig",
+      "palette": "ink",
+      "file": "assets/ink/olive-sprig.svg"
+    },
+    {
+      "name": "fern",
+      "palette": "ink",
+      "file": "assets/ink/fern.svg"
+    },
+    {
+      "name": "palm-frond",
+      "palette": "ink",
+      "file": "assets/ink/palm-frond.svg"
+    },
+    {
+      "name": "ivy",
+      "palette": "ink",
+      "file": "assets/ink/ivy.svg"
+    },
+    {
+      "name": "ginkgo",
+      "palette": "ink",
+      "file": "assets/ink/ginkgo.svg"
+    },
+    {
+      "name": "sprout",
+      "palette": "ink",
+      "file": "assets/ink/sprout.svg"
+    },
+    {
+      "name": "grass",
+      "palette": "ink",
+      "file": "assets/ink/grass.svg"
+    },
+    {
+      "name": "wheat",
+      "palette": "ink",
+      "file": "assets/ink/wheat.svg"
+    },
+    {
+      "name": "branch",
+      "palette": "ink",
+      "file": "assets/ink/branch.svg"
+    },
+    {
+      "name": "berry-sprig",
+      "palette": "ink",
+      "file": "assets/ink/berry-sprig.svg"
+    },
+    {
+      "name": "seed-pod",
+      "palette": "ink",
+      "file": "assets/ink/seed-pod.svg"
+    },
+    {
+      "name": "wildflower",
+      "palette": "ink",
+      "file": "assets/ink/wildflower.svg"
+    },
+    {
+      "name": "daisy",
+      "palette": "ink",
+      "file": "assets/ink/daisy.svg"
+    },
+    {
+      "name": "poppy",
+      "palette": "ink",
+      "file": "assets/ink/poppy.svg"
+    },
+    {
+      "name": "tulip",
+      "palette": "ink",
+      "file": "assets/ink/tulip.svg"
+    },
+    {
+      "name": "lotus",
+      "palette": "ink",
+      "file": "assets/ink/lotus.svg"
+    },
+    {
+      "name": "petal",
+      "palette": "ink",
+      "file": "assets/ink/petal.svg"
+    },
+    {
+      "name": "flower-bud",
+      "palette": "ink",
+      "file": "assets/ink/flower-bud.svg"
+    },
+    {
+      "name": "bouquet",
+      "palette": "ink",
+      "file": "assets/ink/bouquet.svg"
+    },
+    {
+      "name": "pebble",
+      "palette": "ink",
+      "file": "assets/ink/pebble.svg"
+    },
+    {
+      "name": "stone-stack",
+      "palette": "ink",
+      "file": "assets/ink/stone-stack.svg"
+    },
+    {
+      "name": "shell",
+      "palette": "ink",
+      "file": "assets/ink/shell.svg"
+    },
+    {
+      "name": "coral",
+      "palette": "ink",
+      "file": "assets/ink/coral.svg"
+    },
+    {
+      "name": "mushroom",
+      "palette": "ink",
+      "file": "assets/ink/mushroom.svg"
+    },
+    {
+      "name": "butterfly",
+      "palette": "ink",
+      "file": "assets/ink/butterfly.svg"
+    },
+    {
+      "name": "bird",
+      "palette": "ink",
+      "file": "assets/ink/bird.svg"
+    },
+    {
+      "name": "dragonfly",
+      "palette": "ink",
+      "file": "assets/ink/dragonfly.svg"
+    },
+    {
+      "name": "soft-blob",
+      "palette": "ink",
+      "file": "assets/ink/soft-blob.svg"
+    },
+    {
+      "name": "organic-ring",
+      "palette": "ink",
+      "file": "assets/ink/organic-ring.svg"
+    },
+    {
+      "name": "ribbon",
+      "palette": "ink",
+      "file": "assets/ink/ribbon.svg"
+    },
+    {
+      "name": "water-drop",
+      "palette": "ink",
+      "file": "assets/ink/water-drop.svg"
+    },
+    {
+      "name": "ripples",
+      "palette": "ink",
+      "file": "assets/ink/ripples.svg"
+    },
+    {
+      "name": "wave",
+      "palette": "ink",
+      "file": "assets/ink/wave.svg"
+    },
+    {
+      "name": "river",
+      "palette": "ink",
+      "file": "assets/ink/river.svg"
+    },
+    {
+      "name": "rolling-hills",
+      "palette": "ink",
+      "file": "assets/ink/rolling-hills.svg"
+    },
+    {
+      "name": "contours",
+      "palette": "ink",
+      "file": "assets/ink/contours.svg"
+    },
+    {
+      "name": "wood-grain",
+      "palette": "ink",
+      "file": "assets/ink/wood-grain.svg"
+    },
+    {
+      "name": "linen-lines",
+      "palette": "ink",
+      "file": "assets/ink/linen-lines.svg"
+    },
+    {
+      "name": "clay-vase",
+      "palette": "ink",
+      "file": "assets/ink/clay-vase.svg"
+    },
+    {
+      "name": "bowl",
+      "palette": "ink",
+      "file": "assets/ink/bowl.svg"
+    },
+    {
+      "name": "watering-can",
+      "palette": "ink",
+      "file": "assets/ink/watering-can.svg"
+    },
+    {
+      "name": "sun-halo",
+      "palette": "ink",
+      "file": "assets/ink/sun-halo.svg"
+    },
+    {
+      "name": "cloud",
+      "palette": "ink",
+      "file": "assets/ink/cloud.svg"
+    },
+    {
+      "name": "fan-palm",
+      "palette": "ink",
+      "file": "assets/ink/fan-palm.svg"
+    },
+    {
+      "name": "split-leaf",
+      "palette": "ink",
+      "file": "assets/ink/split-leaf.svg"
+    },
+    {
+      "name": "fern-rosette",
+      "palette": "ink",
+      "file": "assets/ink/fern-rosette.svg"
+    },
+    {
+      "name": "olive-wreath",
+      "palette": "ink",
+      "file": "assets/ink/olive-wreath.svg"
+    },
+    {
+      "name": "floral-wreath",
+      "palette": "ink",
+      "file": "assets/ink/floral-wreath.svg"
+    },
+    {
+      "name": "reed-bundle",
+      "palette": "ink",
+      "file": "assets/ink/reed-bundle.svg"
+    },
+    {
+      "name": "citrus-branch",
+      "palette": "ink",
+      "file": "assets/ink/citrus-branch.svg"
+    },
+    {
+      "name": "acorn-branch",
+      "palette": "ink",
+      "file": "assets/ink/acorn-branch.svg"
+    },
+    {
+      "name": "hydrangea",
+      "palette": "ink",
+      "file": "assets/ink/hydrangea.svg"
+    },
+    {
+      "name": "anemone",
+      "palette": "ink",
+      "file": "assets/ink/anemone.svg"
+    },
+    {
+      "name": "dandelion",
+      "palette": "ink",
+      "file": "assets/ink/dandelion.svg"
+    },
+    {
+      "name": "pampas",
+      "palette": "ink",
+      "file": "assets/ink/pampas.svg"
+    },
+    {
+      "name": "succulent",
+      "palette": "ink",
+      "file": "assets/ink/succulent.svg"
+    },
+    {
+      "name": "cactus",
+      "palette": "ink",
+      "file": "assets/ink/cactus.svg"
+    },
+    {
+      "name": "moth",
+      "palette": "ink",
+      "file": "assets/ink/moth.svg"
+    },
+    {
+      "name": "dragonfly-study",
+      "palette": "ink",
+      "file": "assets/ink/dragonfly-study.svg"
+    },
+    {
+      "name": "amphora",
+      "palette": "ink",
+      "file": "assets/ink/amphora.svg"
+    },
+    {
+      "name": "woven-basket",
+      "palette": "ink",
+      "file": "assets/ink/woven-basket.svg"
+    },
+    {
+      "name": "ceramic-jug",
+      "palette": "ink",
+      "file": "assets/ink/ceramic-jug.svg"
+    },
+    {
+      "name": "linen-swatch",
+      "palette": "ink",
+      "file": "assets/ink/linen-swatch.svg"
+    },
+    {
+      "name": "wood-slice",
+      "palette": "ink",
+      "file": "assets/ink/wood-slice.svg"
+    },
+    {
+      "name": "shell-spiral",
+      "palette": "ink",
+      "file": "assets/ink/shell-spiral.svg"
+    },
+    {
+      "name": "torn-paper",
+      "palette": "ink",
+      "file": "assets/ink/torn-paper.svg"
+    },
+    {
+      "name": "pressed-frame",
+      "palette": "ink",
+      "file": "assets/ink/pressed-frame.svg"
+    }
+  ],
+  "compositions": [
+    {
+      "name": "botanical-study",
+      "label": "Botanical Study",
+      "palette": "sage",
+      "file": "compositions/sage/botanical-study.svg"
+    },
+    {
+      "name": "herbarium",
+      "label": "Quiet Herbarium",
+      "palette": "sage",
+      "file": "compositions/sage/herbarium.svg"
+    },
+    {
+      "name": "sunset-collage",
+      "label": "Sunset Collage",
+      "palette": "sage",
+      "file": "compositions/sage/sunset-collage.svg"
+    },
+    {
+      "name": "ceramic-still-life",
+      "label": "Ceramic Still Life",
+      "palette": "sage",
+      "file": "compositions/sage/ceramic-still-life.svg"
+    },
+    {
+      "name": "river-garden",
+      "label": "River Garden",
+      "palette": "sage",
+      "file": "compositions/sage/river-garden.svg"
+    },
+    {
+      "name": "coastal-stones",
+      "label": "Coastal Stones",
+      "palette": "sage",
+      "file": "compositions/sage/coastal-stones.svg"
+    },
+    {
+      "name": "petal-field",
+      "label": "Petal Field",
+      "palette": "sage",
+      "file": "compositions/sage/petal-field.svg"
+    },
+    {
+      "name": "woodland-floor",
+      "label": "Woodland Floor",
+      "palette": "sage",
+      "file": "compositions/sage/woodland-floor.svg"
+    },
+    {
+      "name": "flowing-water",
+      "label": "Flowing Water",
+      "palette": "sage",
+      "file": "compositions/sage/flowing-water.svg"
+    },
+    {
+      "name": "earth-contours",
+      "label": "Earth Contours",
+      "palette": "sage",
+      "file": "compositions/sage/earth-contours.svg"
+    },
+    {
+      "name": "moon-garden",
+      "label": "Moon Garden",
+      "palette": "sage",
+      "file": "compositions/sage/moon-garden.svg"
+    },
+    {
+      "name": "soft-meadow",
+      "label": "Soft Meadow",
+      "palette": "sage",
+      "file": "compositions/sage/soft-meadow.svg"
+    },
+    {
+      "name": "botanical-canopy",
+      "label": "Botanical Canopy",
+      "palette": "sage",
+      "file": "compositions/sage/botanical-canopy.svg"
+    },
+    {
+      "name": "artisan-table",
+      "label": "Artisan Table",
+      "palette": "sage",
+      "file": "compositions/sage/artisan-table.svg"
+    },
+    {
+      "name": "tidal-sanctuary",
+      "label": "Tidal Sanctuary",
+      "palette": "sage",
+      "file": "compositions/sage/tidal-sanctuary.svg"
+    },
+    {
+      "name": "garden-wreath",
+      "label": "Garden Wreath",
+      "palette": "sage",
+      "file": "compositions/sage/garden-wreath.svg"
+    },
+    {
+      "name": "terra-atlas",
+      "label": "Terra Atlas",
+      "palette": "sage",
+      "file": "compositions/sage/terra-atlas.svg"
+    },
+    {
+      "name": "living-portrait",
+      "label": "Living Portrait",
+      "palette": "sage",
+      "file": "compositions/sage/living-portrait.svg"
+    },
+    {
+      "name": "botanical-study",
+      "label": "Botanical Study",
+      "palette": "coast",
+      "file": "compositions/coast/botanical-study.svg"
+    },
+    {
+      "name": "herbarium",
+      "label": "Quiet Herbarium",
+      "palette": "coast",
+      "file": "compositions/coast/herbarium.svg"
+    },
+    {
+      "name": "sunset-collage",
+      "label": "Sunset Collage",
+      "palette": "coast",
+      "file": "compositions/coast/sunset-collage.svg"
+    },
+    {
+      "name": "ceramic-still-life",
+      "label": "Ceramic Still Life",
+      "palette": "coast",
+      "file": "compositions/coast/ceramic-still-life.svg"
+    },
+    {
+      "name": "river-garden",
+      "label": "River Garden",
+      "palette": "coast",
+      "file": "compositions/coast/river-garden.svg"
+    },
+    {
+      "name": "coastal-stones",
+      "label": "Coastal Stones",
+      "palette": "coast",
+      "file": "compositions/coast/coastal-stones.svg"
+    },
+    {
+      "name": "petal-field",
+      "label": "Petal Field",
+      "palette": "coast",
+      "file": "compositions/coast/petal-field.svg"
+    },
+    {
+      "name": "woodland-floor",
+      "label": "Woodland Floor",
+      "palette": "coast",
+      "file": "compositions/coast/woodland-floor.svg"
+    },
+    {
+      "name": "flowing-water",
+      "label": "Flowing Water",
+      "palette": "coast",
+      "file": "compositions/coast/flowing-water.svg"
+    },
+    {
+      "name": "earth-contours",
+      "label": "Earth Contours",
+      "palette": "coast",
+      "file": "compositions/coast/earth-contours.svg"
+    },
+    {
+      "name": "moon-garden",
+      "label": "Moon Garden",
+      "palette": "coast",
+      "file": "compositions/coast/moon-garden.svg"
+    },
+    {
+      "name": "soft-meadow",
+      "label": "Soft Meadow",
+      "palette": "coast",
+      "file": "compositions/coast/soft-meadow.svg"
+    },
+    {
+      "name": "botanical-canopy",
+      "label": "Botanical Canopy",
+      "palette": "coast",
+      "file": "compositions/coast/botanical-canopy.svg"
+    },
+    {
+      "name": "artisan-table",
+      "label": "Artisan Table",
+      "palette": "coast",
+      "file": "compositions/coast/artisan-table.svg"
+    },
+    {
+      "name": "tidal-sanctuary",
+      "label": "Tidal Sanctuary",
+      "palette": "coast",
+      "file": "compositions/coast/tidal-sanctuary.svg"
+    },
+    {
+      "name": "garden-wreath",
+      "label": "Garden Wreath",
+      "palette": "coast",
+      "file": "compositions/coast/garden-wreath.svg"
+    },
+    {
+      "name": "terra-atlas",
+      "label": "Terra Atlas",
+      "palette": "coast",
+      "file": "compositions/coast/terra-atlas.svg"
+    },
+    {
+      "name": "living-portrait",
+      "label": "Living Portrait",
+      "palette": "coast",
+      "file": "compositions/coast/living-portrait.svg"
+    },
+    {
+      "name": "botanical-study",
+      "label": "Botanical Study",
+      "palette": "clay",
+      "file": "compositions/clay/botanical-study.svg"
+    },
+    {
+      "name": "herbarium",
+      "label": "Quiet Herbarium",
+      "palette": "clay",
+      "file": "compositions/clay/herbarium.svg"
+    },
+    {
+      "name": "sunset-collage",
+      "label": "Sunset Collage",
+      "palette": "clay",
+      "file": "compositions/clay/sunset-collage.svg"
+    },
+    {
+      "name": "ceramic-still-life",
+      "label": "Ceramic Still Life",
+      "palette": "clay",
+      "file": "compositions/clay/ceramic-still-life.svg"
+    },
+    {
+      "name": "river-garden",
+      "label": "River Garden",
+      "palette": "clay",
+      "file": "compositions/clay/river-garden.svg"
+    },
+    {
+      "name": "coastal-stones",
+      "label": "Coastal Stones",
+      "palette": "clay",
+      "file": "compositions/clay/coastal-stones.svg"
+    },
+    {
+      "name": "petal-field",
+      "label": "Petal Field",
+      "palette": "clay",
+      "file": "compositions/clay/petal-field.svg"
+    },
+    {
+      "name": "woodland-floor",
+      "label": "Woodland Floor",
+      "palette": "clay",
+      "file": "compositions/clay/woodland-floor.svg"
+    },
+    {
+      "name": "flowing-water",
+      "label": "Flowing Water",
+      "palette": "clay",
+      "file": "compositions/clay/flowing-water.svg"
+    },
+    {
+      "name": "earth-contours",
+      "label": "Earth Contours",
+      "palette": "clay",
+      "file": "compositions/clay/earth-contours.svg"
+    },
+    {
+      "name": "moon-garden",
+      "label": "Moon Garden",
+      "palette": "clay",
+      "file": "compositions/clay/moon-garden.svg"
+    },
+    {
+      "name": "soft-meadow",
+      "label": "Soft Meadow",
+      "palette": "clay",
+      "file": "compositions/clay/soft-meadow.svg"
+    },
+    {
+      "name": "botanical-canopy",
+      "label": "Botanical Canopy",
+      "palette": "clay",
+      "file": "compositions/clay/botanical-canopy.svg"
+    },
+    {
+      "name": "artisan-table",
+      "label": "Artisan Table",
+      "palette": "clay",
+      "file": "compositions/clay/artisan-table.svg"
+    },
+    {
+      "name": "tidal-sanctuary",
+      "label": "Tidal Sanctuary",
+      "palette": "clay",
+      "file": "compositions/clay/tidal-sanctuary.svg"
+    },
+    {
+      "name": "garden-wreath",
+      "label": "Garden Wreath",
+      "palette": "clay",
+      "file": "compositions/clay/garden-wreath.svg"
+    },
+    {
+      "name": "terra-atlas",
+      "label": "Terra Atlas",
+      "palette": "clay",
+      "file": "compositions/clay/terra-atlas.svg"
+    },
+    {
+      "name": "living-portrait",
+      "label": "Living Portrait",
+      "palette": "clay",
+      "file": "compositions/clay/living-portrait.svg"
+    },
+    {
+      "name": "botanical-study",
+      "label": "Botanical Study",
+      "palette": "sand",
+      "file": "compositions/sand/botanical-study.svg"
+    },
+    {
+      "name": "herbarium",
+      "label": "Quiet Herbarium",
+      "palette": "sand",
+      "file": "compositions/sand/herbarium.svg"
+    },
+    {
+      "name": "sunset-collage",
+      "label": "Sunset Collage",
+      "palette": "sand",
+      "file": "compositions/sand/sunset-collage.svg"
+    },
+    {
+      "name": "ceramic-still-life",
+      "label": "Ceramic Still Life",
+      "palette": "sand",
+      "file": "compositions/sand/ceramic-still-life.svg"
+    },
+    {
+      "name": "river-garden",
+      "label": "River Garden",
+      "palette": "sand",
+      "file": "compositions/sand/river-garden.svg"
+    },
+    {
+      "name": "coastal-stones",
+      "label": "Coastal Stones",
+      "palette": "sand",
+      "file": "compositions/sand/coastal-stones.svg"
+    },
+    {
+      "name": "petal-field",
+      "label": "Petal Field",
+      "palette": "sand",
+      "file": "compositions/sand/petal-field.svg"
+    },
+    {
+      "name": "woodland-floor",
+      "label": "Woodland Floor",
+      "palette": "sand",
+      "file": "compositions/sand/woodland-floor.svg"
+    },
+    {
+      "name": "flowing-water",
+      "label": "Flowing Water",
+      "palette": "sand",
+      "file": "compositions/sand/flowing-water.svg"
+    },
+    {
+      "name": "earth-contours",
+      "label": "Earth Contours",
+      "palette": "sand",
+      "file": "compositions/sand/earth-contours.svg"
+    },
+    {
+      "name": "moon-garden",
+      "label": "Moon Garden",
+      "palette": "sand",
+      "file": "compositions/sand/moon-garden.svg"
+    },
+    {
+      "name": "soft-meadow",
+      "label": "Soft Meadow",
+      "palette": "sand",
+      "file": "compositions/sand/soft-meadow.svg"
+    },
+    {
+      "name": "botanical-canopy",
+      "label": "Botanical Canopy",
+      "palette": "sand",
+      "file": "compositions/sand/botanical-canopy.svg"
+    },
+    {
+      "name": "artisan-table",
+      "label": "Artisan Table",
+      "palette": "sand",
+      "file": "compositions/sand/artisan-table.svg"
+    },
+    {
+      "name": "tidal-sanctuary",
+      "label": "Tidal Sanctuary",
+      "palette": "sand",
+      "file": "compositions/sand/tidal-sanctuary.svg"
+    },
+    {
+      "name": "garden-wreath",
+      "label": "Garden Wreath",
+      "palette": "sand",
+      "file": "compositions/sand/garden-wreath.svg"
+    },
+    {
+      "name": "terra-atlas",
+      "label": "Terra Atlas",
+      "palette": "sand",
+      "file": "compositions/sand/terra-atlas.svg"
+    },
+    {
+      "name": "living-portrait",
+      "label": "Living Portrait",
+      "palette": "sand",
+      "file": "compositions/sand/living-portrait.svg"
+    },
+    {
+      "name": "botanical-study",
+      "label": "Botanical Study",
+      "palette": "olive",
+      "file": "compositions/olive/botanical-study.svg"
+    },
+    {
+      "name": "herbarium",
+      "label": "Quiet Herbarium",
+      "palette": "olive",
+      "file": "compositions/olive/herbarium.svg"
+    },
+    {
+      "name": "sunset-collage",
+      "label": "Sunset Collage",
+      "palette": "olive",
+      "file": "compositions/olive/sunset-collage.svg"
+    },
+    {
+      "name": "ceramic-still-life",
+      "label": "Ceramic Still Life",
+      "palette": "olive",
+      "file": "compositions/olive/ceramic-still-life.svg"
+    },
+    {
+      "name": "river-garden",
+      "label": "River Garden",
+      "palette": "olive",
+      "file": "compositions/olive/river-garden.svg"
+    },
+    {
+      "name": "coastal-stones",
+      "label": "Coastal Stones",
+      "palette": "olive",
+      "file": "compositions/olive/coastal-stones.svg"
+    },
+    {
+      "name": "petal-field",
+      "label": "Petal Field",
+      "palette": "olive",
+      "file": "compositions/olive/petal-field.svg"
+    },
+    {
+      "name": "woodland-floor",
+      "label": "Woodland Floor",
+      "palette": "olive",
+      "file": "compositions/olive/woodland-floor.svg"
+    },
+    {
+      "name": "flowing-water",
+      "label": "Flowing Water",
+      "palette": "olive",
+      "file": "compositions/olive/flowing-water.svg"
+    },
+    {
+      "name": "earth-contours",
+      "label": "Earth Contours",
+      "palette": "olive",
+      "file": "compositions/olive/earth-contours.svg"
+    },
+    {
+      "name": "moon-garden",
+      "label": "Moon Garden",
+      "palette": "olive",
+      "file": "compositions/olive/moon-garden.svg"
+    },
+    {
+      "name": "soft-meadow",
+      "label": "Soft Meadow",
+      "palette": "olive",
+      "file": "compositions/olive/soft-meadow.svg"
+    },
+    {
+      "name": "botanical-canopy",
+      "label": "Botanical Canopy",
+      "palette": "olive",
+      "file": "compositions/olive/botanical-canopy.svg"
+    },
+    {
+      "name": "artisan-table",
+      "label": "Artisan Table",
+      "palette": "olive",
+      "file": "compositions/olive/artisan-table.svg"
+    },
+    {
+      "name": "tidal-sanctuary",
+      "label": "Tidal Sanctuary",
+      "palette": "olive",
+      "file": "compositions/olive/tidal-sanctuary.svg"
+    },
+    {
+      "name": "garden-wreath",
+      "label": "Garden Wreath",
+      "palette": "olive",
+      "file": "compositions/olive/garden-wreath.svg"
+    },
+    {
+      "name": "terra-atlas",
+      "label": "Terra Atlas",
+      "palette": "olive",
+      "file": "compositions/olive/terra-atlas.svg"
+    },
+    {
+      "name": "living-portrait",
+      "label": "Living Portrait",
+      "palette": "olive",
+      "file": "compositions/olive/living-portrait.svg"
+    },
+    {
+      "name": "botanical-study",
+      "label": "Botanical Study",
+      "palette": "petal",
+      "file": "compositions/petal/botanical-study.svg"
+    },
+    {
+      "name": "herbarium",
+      "label": "Quiet Herbarium",
+      "palette": "petal",
+      "file": "compositions/petal/herbarium.svg"
+    },
+    {
+      "name": "sunset-collage",
+      "label": "Sunset Collage",
+      "palette": "petal",
+      "file": "compositions/petal/sunset-collage.svg"
+    },
+    {
+      "name": "ceramic-still-life",
+      "label": "Ceramic Still Life",
+      "palette": "petal",
+      "file": "compositions/petal/ceramic-still-life.svg"
+    },
+    {
+      "name": "river-garden",
+      "label": "River Garden",
+      "palette": "petal",
+      "file": "compositions/petal/river-garden.svg"
+    },
+    {
+      "name": "coastal-stones",
+      "label": "Coastal Stones",
+      "palette": "petal",
+      "file": "compositions/petal/coastal-stones.svg"
+    },
+    {
+      "name": "petal-field",
+      "label": "Petal Field",
+      "palette": "petal",
+      "file": "compositions/petal/petal-field.svg"
+    },
+    {
+      "name": "woodland-floor",
+      "label": "Woodland Floor",
+      "palette": "petal",
+      "file": "compositions/petal/woodland-floor.svg"
+    },
+    {
+      "name": "flowing-water",
+      "label": "Flowing Water",
+      "palette": "petal",
+      "file": "compositions/petal/flowing-water.svg"
+    },
+    {
+      "name": "earth-contours",
+      "label": "Earth Contours",
+      "palette": "petal",
+      "file": "compositions/petal/earth-contours.svg"
+    },
+    {
+      "name": "moon-garden",
+      "label": "Moon Garden",
+      "palette": "petal",
+      "file": "compositions/petal/moon-garden.svg"
+    },
+    {
+      "name": "soft-meadow",
+      "label": "Soft Meadow",
+      "palette": "petal",
+      "file": "compositions/petal/soft-meadow.svg"
+    },
+    {
+      "name": "botanical-canopy",
+      "label": "Botanical Canopy",
+      "palette": "petal",
+      "file": "compositions/petal/botanical-canopy.svg"
+    },
+    {
+      "name": "artisan-table",
+      "label": "Artisan Table",
+      "palette": "petal",
+      "file": "compositions/petal/artisan-table.svg"
+    },
+    {
+      "name": "tidal-sanctuary",
+      "label": "Tidal Sanctuary",
+      "palette": "petal",
+      "file": "compositions/petal/tidal-sanctuary.svg"
+    },
+    {
+      "name": "garden-wreath",
+      "label": "Garden Wreath",
+      "palette": "petal",
+      "file": "compositions/petal/garden-wreath.svg"
+    },
+    {
+      "name": "terra-atlas",
+      "label": "Terra Atlas",
+      "palette": "petal",
+      "file": "compositions/petal/terra-atlas.svg"
+    },
+    {
+      "name": "living-portrait",
+      "label": "Living Portrait",
+      "palette": "petal",
+      "file": "compositions/petal/living-portrait.svg"
+    },
+    {
+      "name": "botanical-study",
+      "label": "Botanical Study",
+      "palette": "lavender",
+      "file": "compositions/lavender/botanical-study.svg"
+    },
+    {
+      "name": "herbarium",
+      "label": "Quiet Herbarium",
+      "palette": "lavender",
+      "file": "compositions/lavender/herbarium.svg"
+    },
+    {
+      "name": "sunset-collage",
+      "label": "Sunset Collage",
+      "palette": "lavender",
+      "file": "compositions/lavender/sunset-collage.svg"
+    },
+    {
+      "name": "ceramic-still-life",
+      "label": "Ceramic Still Life",
+      "palette": "lavender",
+      "file": "compositions/lavender/ceramic-still-life.svg"
+    },
+    {
+      "name": "river-garden",
+      "label": "River Garden",
+      "palette": "lavender",
+      "file": "compositions/lavender/river-garden.svg"
+    },
+    {
+      "name": "coastal-stones",
+      "label": "Coastal Stones",
+      "palette": "lavender",
+      "file": "compositions/lavender/coastal-stones.svg"
+    },
+    {
+      "name": "petal-field",
+      "label": "Petal Field",
+      "palette": "lavender",
+      "file": "compositions/lavender/petal-field.svg"
+    },
+    {
+      "name": "woodland-floor",
+      "label": "Woodland Floor",
+      "palette": "lavender",
+      "file": "compositions/lavender/woodland-floor.svg"
+    },
+    {
+      "name": "flowing-water",
+      "label": "Flowing Water",
+      "palette": "lavender",
+      "file": "compositions/lavender/flowing-water.svg"
+    },
+    {
+      "name": "earth-contours",
+      "label": "Earth Contours",
+      "palette": "lavender",
+      "file": "compositions/lavender/earth-contours.svg"
+    },
+    {
+      "name": "moon-garden",
+      "label": "Moon Garden",
+      "palette": "lavender",
+      "file": "compositions/lavender/moon-garden.svg"
+    },
+    {
+      "name": "soft-meadow",
+      "label": "Soft Meadow",
+      "palette": "lavender",
+      "file": "compositions/lavender/soft-meadow.svg"
+    },
+    {
+      "name": "botanical-canopy",
+      "label": "Botanical Canopy",
+      "palette": "lavender",
+      "file": "compositions/lavender/botanical-canopy.svg"
+    },
+    {
+      "name": "artisan-table",
+      "label": "Artisan Table",
+      "palette": "lavender",
+      "file": "compositions/lavender/artisan-table.svg"
+    },
+    {
+      "name": "tidal-sanctuary",
+      "label": "Tidal Sanctuary",
+      "palette": "lavender",
+      "file": "compositions/lavender/tidal-sanctuary.svg"
+    },
+    {
+      "name": "garden-wreath",
+      "label": "Garden Wreath",
+      "palette": "lavender",
+      "file": "compositions/lavender/garden-wreath.svg"
+    },
+    {
+      "name": "terra-atlas",
+      "label": "Terra Atlas",
+      "palette": "lavender",
+      "file": "compositions/lavender/terra-atlas.svg"
+    },
+    {
+      "name": "living-portrait",
+      "label": "Living Portrait",
+      "palette": "lavender",
+      "file": "compositions/lavender/living-portrait.svg"
+    },
+    {
+      "name": "botanical-study",
+      "label": "Botanical Study",
+      "palette": "sea-glass",
+      "file": "compositions/sea-glass/botanical-study.svg"
+    },
+    {
+      "name": "herbarium",
+      "label": "Quiet Herbarium",
+      "palette": "sea-glass",
+      "file": "compositions/sea-glass/herbarium.svg"
+    },
+    {
+      "name": "sunset-collage",
+      "label": "Sunset Collage",
+      "palette": "sea-glass",
+      "file": "compositions/sea-glass/sunset-collage.svg"
+    },
+    {
+      "name": "ceramic-still-life",
+      "label": "Ceramic Still Life",
+      "palette": "sea-glass",
+      "file": "compositions/sea-glass/ceramic-still-life.svg"
+    },
+    {
+      "name": "river-garden",
+      "label": "River Garden",
+      "palette": "sea-glass",
+      "file": "compositions/sea-glass/river-garden.svg"
+    },
+    {
+      "name": "coastal-stones",
+      "label": "Coastal Stones",
+      "palette": "sea-glass",
+      "file": "compositions/sea-glass/coastal-stones.svg"
+    },
+    {
+      "name": "petal-field",
+      "label": "Petal Field",
+      "palette": "sea-glass",
+      "file": "compositions/sea-glass/petal-field.svg"
+    },
+    {
+      "name": "woodland-floor",
+      "label": "Woodland Floor",
+      "palette": "sea-glass",
+      "file": "compositions/sea-glass/woodland-floor.svg"
+    },
+    {
+      "name": "flowing-water",
+      "label": "Flowing Water",
+      "palette": "sea-glass",
+      "file": "compositions/sea-glass/flowing-water.svg"
+    },
+    {
+      "name": "earth-contours",
+      "label": "Earth Contours",
+      "palette": "sea-glass",
+      "file": "compositions/sea-glass/earth-contours.svg"
+    },
+    {
+      "name": "moon-garden",
+      "label": "Moon Garden",
+      "palette": "sea-glass",
+      "file": "compositions/sea-glass/moon-garden.svg"
+    },
+    {
+      "name": "soft-meadow",
+      "label": "Soft Meadow",
+      "palette": "sea-glass",
+      "file": "compositions/sea-glass/soft-meadow.svg"
+    },
+    {
+      "name": "botanical-canopy",
+      "label": "Botanical Canopy",
+      "palette": "sea-glass",
+      "file": "compositions/sea-glass/botanical-canopy.svg"
+    },
+    {
+      "name": "artisan-table",
+      "label": "Artisan Table",
+      "palette": "sea-glass",
+      "file": "compositions/sea-glass/artisan-table.svg"
+    },
+    {
+      "name": "tidal-sanctuary",
+      "label": "Tidal Sanctuary",
+      "palette": "sea-glass",
+      "file": "compositions/sea-glass/tidal-sanctuary.svg"
+    },
+    {
+      "name": "garden-wreath",
+      "label": "Garden Wreath",
+      "palette": "sea-glass",
+      "file": "compositions/sea-glass/garden-wreath.svg"
+    },
+    {
+      "name": "terra-atlas",
+      "label": "Terra Atlas",
+      "palette": "sea-glass",
+      "file": "compositions/sea-glass/terra-atlas.svg"
+    },
+    {
+      "name": "living-portrait",
+      "label": "Living Portrait",
+      "palette": "sea-glass",
+      "file": "compositions/sea-glass/living-portrait.svg"
+    },
+    {
+      "name": "botanical-study",
+      "label": "Botanical Study",
+      "palette": "sunset",
+      "file": "compositions/sunset/botanical-study.svg"
+    },
+    {
+      "name": "herbarium",
+      "label": "Quiet Herbarium",
+      "palette": "sunset",
+      "file": "compositions/sunset/herbarium.svg"
+    },
+    {
+      "name": "sunset-collage",
+      "label": "Sunset Collage",
+      "palette": "sunset",
+      "file": "compositions/sunset/sunset-collage.svg"
+    },
+    {
+      "name": "ceramic-still-life",
+      "label": "Ceramic Still Life",
+      "palette": "sunset",
+      "file": "compositions/sunset/ceramic-still-life.svg"
+    },
+    {
+      "name": "river-garden",
+      "label": "River Garden",
+      "palette": "sunset",
+      "file": "compositions/sunset/river-garden.svg"
+    },
+    {
+      "name": "coastal-stones",
+      "label": "Coastal Stones",
+      "palette": "sunset",
+      "file": "compositions/sunset/coastal-stones.svg"
+    },
+    {
+      "name": "petal-field",
+      "label": "Petal Field",
+      "palette": "sunset",
+      "file": "compositions/sunset/petal-field.svg"
+    },
+    {
+      "name": "woodland-floor",
+      "label": "Woodland Floor",
+      "palette": "sunset",
+      "file": "compositions/sunset/woodland-floor.svg"
+    },
+    {
+      "name": "flowing-water",
+      "label": "Flowing Water",
+      "palette": "sunset",
+      "file": "compositions/sunset/flowing-water.svg"
+    },
+    {
+      "name": "earth-contours",
+      "label": "Earth Contours",
+      "palette": "sunset",
+      "file": "compositions/sunset/earth-contours.svg"
+    },
+    {
+      "name": "moon-garden",
+      "label": "Moon Garden",
+      "palette": "sunset",
+      "file": "compositions/sunset/moon-garden.svg"
+    },
+    {
+      "name": "soft-meadow",
+      "label": "Soft Meadow",
+      "palette": "sunset",
+      "file": "compositions/sunset/soft-meadow.svg"
+    },
+    {
+      "name": "botanical-canopy",
+      "label": "Botanical Canopy",
+      "palette": "sunset",
+      "file": "compositions/sunset/botanical-canopy.svg"
+    },
+    {
+      "name": "artisan-table",
+      "label": "Artisan Table",
+      "palette": "sunset",
+      "file": "compositions/sunset/artisan-table.svg"
+    },
+    {
+      "name": "tidal-sanctuary",
+      "label": "Tidal Sanctuary",
+      "palette": "sunset",
+      "file": "compositions/sunset/tidal-sanctuary.svg"
+    },
+    {
+      "name": "garden-wreath",
+      "label": "Garden Wreath",
+      "palette": "sunset",
+      "file": "compositions/sunset/garden-wreath.svg"
+    },
+    {
+      "name": "terra-atlas",
+      "label": "Terra Atlas",
+      "palette": "sunset",
+      "file": "compositions/sunset/terra-atlas.svg"
+    },
+    {
+      "name": "living-portrait",
+      "label": "Living Portrait",
+      "palette": "sunset",
+      "file": "compositions/sunset/living-portrait.svg"
+    },
+    {
+      "name": "botanical-study",
+      "label": "Botanical Study",
+      "palette": "cocoa",
+      "file": "compositions/cocoa/botanical-study.svg"
+    },
+    {
+      "name": "herbarium",
+      "label": "Quiet Herbarium",
+      "palette": "cocoa",
+      "file": "compositions/cocoa/herbarium.svg"
+    },
+    {
+      "name": "sunset-collage",
+      "label": "Sunset Collage",
+      "palette": "cocoa",
+      "file": "compositions/cocoa/sunset-collage.svg"
+    },
+    {
+      "name": "ceramic-still-life",
+      "label": "Ceramic Still Life",
+      "palette": "cocoa",
+      "file": "compositions/cocoa/ceramic-still-life.svg"
+    },
+    {
+      "name": "river-garden",
+      "label": "River Garden",
+      "palette": "cocoa",
+      "file": "compositions/cocoa/river-garden.svg"
+    },
+    {
+      "name": "coastal-stones",
+      "label": "Coastal Stones",
+      "palette": "cocoa",
+      "file": "compositions/cocoa/coastal-stones.svg"
+    },
+    {
+      "name": "petal-field",
+      "label": "Petal Field",
+      "palette": "cocoa",
+      "file": "compositions/cocoa/petal-field.svg"
+    },
+    {
+      "name": "woodland-floor",
+      "label": "Woodland Floor",
+      "palette": "cocoa",
+      "file": "compositions/cocoa/woodland-floor.svg"
+    },
+    {
+      "name": "flowing-water",
+      "label": "Flowing Water",
+      "palette": "cocoa",
+      "file": "compositions/cocoa/flowing-water.svg"
+    },
+    {
+      "name": "earth-contours",
+      "label": "Earth Contours",
+      "palette": "cocoa",
+      "file": "compositions/cocoa/earth-contours.svg"
+    },
+    {
+      "name": "moon-garden",
+      "label": "Moon Garden",
+      "palette": "cocoa",
+      "file": "compositions/cocoa/moon-garden.svg"
+    },
+    {
+      "name": "soft-meadow",
+      "label": "Soft Meadow",
+      "palette": "cocoa",
+      "file": "compositions/cocoa/soft-meadow.svg"
+    },
+    {
+      "name": "botanical-canopy",
+      "label": "Botanical Canopy",
+      "palette": "cocoa",
+      "file": "compositions/cocoa/botanical-canopy.svg"
+    },
+    {
+      "name": "artisan-table",
+      "label": "Artisan Table",
+      "palette": "cocoa",
+      "file": "compositions/cocoa/artisan-table.svg"
+    },
+    {
+      "name": "tidal-sanctuary",
+      "label": "Tidal Sanctuary",
+      "palette": "cocoa",
+      "file": "compositions/cocoa/tidal-sanctuary.svg"
+    },
+    {
+      "name": "garden-wreath",
+      "label": "Garden Wreath",
+      "palette": "cocoa",
+      "file": "compositions/cocoa/garden-wreath.svg"
+    },
+    {
+      "name": "terra-atlas",
+      "label": "Terra Atlas",
+      "palette": "cocoa",
+      "file": "compositions/cocoa/terra-atlas.svg"
+    },
+    {
+      "name": "living-portrait",
+      "label": "Living Portrait",
+      "palette": "cocoa",
+      "file": "compositions/cocoa/living-portrait.svg"
+    },
+    {
+      "name": "botanical-study",
+      "label": "Botanical Study",
+      "palette": "midnight",
+      "file": "compositions/midnight/botanical-study.svg"
+    },
+    {
+      "name": "herbarium",
+      "label": "Quiet Herbarium",
+      "palette": "midnight",
+      "file": "compositions/midnight/herbarium.svg"
+    },
+    {
+      "name": "sunset-collage",
+      "label": "Sunset Collage",
+      "palette": "midnight",
+      "file": "compositions/midnight/sunset-collage.svg"
+    },
+    {
+      "name": "ceramic-still-life",
+      "label": "Ceramic Still Life",
+      "palette": "midnight",
+      "file": "compositions/midnight/ceramic-still-life.svg"
+    },
+    {
+      "name": "river-garden",
+      "label": "River Garden",
+      "palette": "midnight",
+      "file": "compositions/midnight/river-garden.svg"
+    },
+    {
+      "name": "coastal-stones",
+      "label": "Coastal Stones",
+      "palette": "midnight",
+      "file": "compositions/midnight/coastal-stones.svg"
+    },
+    {
+      "name": "petal-field",
+      "label": "Petal Field",
+      "palette": "midnight",
+      "file": "compositions/midnight/petal-field.svg"
+    },
+    {
+      "name": "woodland-floor",
+      "label": "Woodland Floor",
+      "palette": "midnight",
+      "file": "compositions/midnight/woodland-floor.svg"
+    },
+    {
+      "name": "flowing-water",
+      "label": "Flowing Water",
+      "palette": "midnight",
+      "file": "compositions/midnight/flowing-water.svg"
+    },
+    {
+      "name": "earth-contours",
+      "label": "Earth Contours",
+      "palette": "midnight",
+      "file": "compositions/midnight/earth-contours.svg"
+    },
+    {
+      "name": "moon-garden",
+      "label": "Moon Garden",
+      "palette": "midnight",
+      "file": "compositions/midnight/moon-garden.svg"
+    },
+    {
+      "name": "soft-meadow",
+      "label": "Soft Meadow",
+      "palette": "midnight",
+      "file": "compositions/midnight/soft-meadow.svg"
+    },
+    {
+      "name": "botanical-canopy",
+      "label": "Botanical Canopy",
+      "palette": "midnight",
+      "file": "compositions/midnight/botanical-canopy.svg"
+    },
+    {
+      "name": "artisan-table",
+      "label": "Artisan Table",
+      "palette": "midnight",
+      "file": "compositions/midnight/artisan-table.svg"
+    },
+    {
+      "name": "tidal-sanctuary",
+      "label": "Tidal Sanctuary",
+      "palette": "midnight",
+      "file": "compositions/midnight/tidal-sanctuary.svg"
+    },
+    {
+      "name": "garden-wreath",
+      "label": "Garden Wreath",
+      "palette": "midnight",
+      "file": "compositions/midnight/garden-wreath.svg"
+    },
+    {
+      "name": "terra-atlas",
+      "label": "Terra Atlas",
+      "palette": "midnight",
+      "file": "compositions/midnight/terra-atlas.svg"
+    },
+    {
+      "name": "living-portrait",
+      "label": "Living Portrait",
+      "palette": "midnight",
+      "file": "compositions/midnight/living-portrait.svg"
+    },
+    {
+      "name": "botanical-study",
+      "label": "Botanical Study",
+      "palette": "ink",
+      "file": "compositions/ink/botanical-study.svg"
+    },
+    {
+      "name": "herbarium",
+      "label": "Quiet Herbarium",
+      "palette": "ink",
+      "file": "compositions/ink/herbarium.svg"
+    },
+    {
+      "name": "sunset-collage",
+      "label": "Sunset Collage",
+      "palette": "ink",
+      "file": "compositions/ink/sunset-collage.svg"
+    },
+    {
+      "name": "ceramic-still-life",
+      "label": "Ceramic Still Life",
+      "palette": "ink",
+      "file": "compositions/ink/ceramic-still-life.svg"
+    },
+    {
+      "name": "river-garden",
+      "label": "River Garden",
+      "palette": "ink",
+      "file": "compositions/ink/river-garden.svg"
+    },
+    {
+      "name": "coastal-stones",
+      "label": "Coastal Stones",
+      "palette": "ink",
+      "file": "compositions/ink/coastal-stones.svg"
+    },
+    {
+      "name": "petal-field",
+      "label": "Petal Field",
+      "palette": "ink",
+      "file": "compositions/ink/petal-field.svg"
+    },
+    {
+      "name": "woodland-floor",
+      "label": "Woodland Floor",
+      "palette": "ink",
+      "file": "compositions/ink/woodland-floor.svg"
+    },
+    {
+      "name": "flowing-water",
+      "label": "Flowing Water",
+      "palette": "ink",
+      "file": "compositions/ink/flowing-water.svg"
+    },
+    {
+      "name": "earth-contours",
+      "label": "Earth Contours",
+      "palette": "ink",
+      "file": "compositions/ink/earth-contours.svg"
+    },
+    {
+      "name": "moon-garden",
+      "label": "Moon Garden",
+      "palette": "ink",
+      "file": "compositions/ink/moon-garden.svg"
+    },
+    {
+      "name": "soft-meadow",
+      "label": "Soft Meadow",
+      "palette": "ink",
+      "file": "compositions/ink/soft-meadow.svg"
+    },
+    {
+      "name": "botanical-canopy",
+      "label": "Botanical Canopy",
+      "palette": "ink",
+      "file": "compositions/ink/botanical-canopy.svg"
+    },
+    {
+      "name": "artisan-table",
+      "label": "Artisan Table",
+      "palette": "ink",
+      "file": "compositions/ink/artisan-table.svg"
+    },
+    {
+      "name": "tidal-sanctuary",
+      "label": "Tidal Sanctuary",
+      "palette": "ink",
+      "file": "compositions/ink/tidal-sanctuary.svg"
+    },
+    {
+      "name": "garden-wreath",
+      "label": "Garden Wreath",
+      "palette": "ink",
+      "file": "compositions/ink/garden-wreath.svg"
+    },
+    {
+      "name": "terra-atlas",
+      "label": "Terra Atlas",
+      "palette": "ink",
+      "file": "compositions/ink/terra-atlas.svg"
+    },
+    {
+      "name": "living-portrait",
+      "label": "Living Portrait",
+      "palette": "ink",
+      "file": "compositions/ink/living-portrait.svg"
+    }
+  ],
+  "templates": [
+    {
+      "style": "botanical",
+      "kind": "hook",
+      "file": "templates/botanical-hook.svg"
+    },
+    {
+      "style": "botanical",
+      "kind": "lesson",
+      "file": "templates/botanical-lesson.svg"
+    },
+    {
+      "style": "botanical",
+      "kind": "quiz",
+      "file": "templates/botanical-quiz.svg"
+    },
+    {
+      "style": "earthen",
+      "kind": "hook",
+      "file": "templates/earthen-hook.svg"
+    },
+    {
+      "style": "earthen",
+      "kind": "lesson",
+      "file": "templates/earthen-lesson.svg"
+    },
+    {
+      "style": "earthen",
+      "kind": "quiz",
+      "file": "templates/earthen-quiz.svg"
+    },
+    {
+      "style": "coastal",
+      "kind": "hook",
+      "file": "templates/coastal-hook.svg"
+    },
+    {
+      "style": "coastal",
+      "kind": "lesson",
+      "file": "templates/coastal-lesson.svg"
+    },
+    {
+      "style": "coastal",
+      "kind": "quiz",
+      "file": "templates/coastal-quiz.svg"
+    },
+    {
+      "style": "floral",
+      "kind": "hook",
+      "file": "templates/floral-hook.svg"
+    },
+    {
+      "style": "floral",
+      "kind": "lesson",
+      "file": "templates/floral-lesson.svg"
+    },
+    {
+      "style": "floral",
+      "kind": "quiz",
+      "file": "templates/floral-quiz.svg"
+    },
+    {
+      "style": "contour",
+      "kind": "hook",
+      "file": "templates/contour-hook.svg"
+    },
+    {
+      "style": "contour",
+      "kind": "lesson",
+      "file": "templates/contour-lesson.svg"
+    },
+    {
+      "style": "contour",
+      "kind": "quiz",
+      "file": "templates/contour-quiz.svg"
+    },
+    {
+      "style": "collage",
+      "kind": "hook",
+      "file": "templates/collage-hook.svg"
+    },
+    {
+      "style": "collage",
+      "kind": "lesson",
+      "file": "templates/collage-lesson.svg"
+    },
+    {
+      "style": "collage",
+      "kind": "quiz",
+      "file": "templates/collage-quiz.svg"
+    }
+  ],
+  "canvas": [
+    1080,
+    1920
+  ],
+  "notes": "Original organic vector illustration. Assets have transparent backgrounds. Original compositions are 900x560 paper panels; six Studio 02 compositions are transparent 900x760 illustrations. Templates contain outlined text; editable/ contains embedded-font text. Standalone kit, not an installed video theme."
+}

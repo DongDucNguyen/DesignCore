@@ -1,0 +1,3240 @@
+{
+  "styles": [
+    {
+      "id": "sticker-club",
+      "name": "Sticker Club",
+      "palette": "heritage",
+      "title": [
+        "Một chút vui.",
+        "Một câu hay."
+      ],
+      "tag": "SMALL DOODLES / BIG FEELINGS",
+      "desc": "Sticker biểu cảm xoay nhẹ trên giấy ô vuông. Mảng màu rộng, đường viền đôi và tiêu đề gọn tạo nhịp vui mắt."
+    },
+    {
+      "id": "sketchbook",
+      "name": "Sketchbook Stories",
+      "palette": "mustard",
+      "title": [
+        "Mở trang mới,",
+        "thử điều hay."
+      ],
+      "tag": "NOTES FROM A CURIOUS MIND",
+      "desc": "Trang sổ xé, lỗ đóng gáy, băng dính giấy và đồ dùng vẽ. Cụm minh họa bất đối xứng, nội dung đặt như ghi chú bên lề."
+    },
+    {
+      "id": "everyday",
+      "name": "Everyday Characters",
+      "palette": "mint",
+      "title": [
+        "Cùng học,",
+        "cùng lớn lên."
+      ],
+      "tag": "A LITTLE BETTER, TOGETHER",
+      "desc": "Nhân vật làm trung tâm, tương tác qua sách và màu vẽ. Một sân khấu màu mềm giúp nhóm người nổi bật mà vẫn có khoảng thở."
+    },
+    {
+      "id": "blue-ink",
+      "name": "Blue Ink Journal",
+      "palette": "ocean",
+      "title": [
+        "Ghi một dòng.",
+        "Nhớ một điều."
+      ],
+      "tag": "FIELD NOTES / THE BLUE EDITION",
+      "desc": "Nhật ký xanh nước biển với nét bút mảnh, khung ảnh và trang sách. Bố cục chia mảng giấy–xanh, nhấn màu đất nhẹ."
+    },
+    {
+      "id": "little-shop",
+      "name": "Little Local Shop",
+      "palette": "peach",
+      "title": [
+        "Chuyện nhỏ,",
+        "niềm vui lớn."
+      ],
+      "tag": "MADE WITH CARE / SHARED WITH YOU",
+      "desc": "Mái hiên kẻ sọc, người bán hàng, túi giấy và gói quà tạo thành một cảnh kể chuyện. Chữ serif đem lại cảm giác gần gũi."
+    },
+    {
+      "id": "garden-party",
+      "name": "Garden Party",
+      "palette": "forest",
+      "title": [
+        "Gieo lời hay.",
+        "Đón ngày mới."
+      ],
+      "tag": "GOOD WORDS GROW HERE",
+      "desc": "Nhân vật và cây cỏ trên nền vườn mở, điểm xuyết hoa, mặt trời và diều. Nhịp cong mềm kết nối minh họa với nội dung."
+    }
+  ],
+  "palettes": [
+    {
+      "id": "heritage",
+      "name": "Paper & Tomato",
+      "cream": "#FAF6EB",
+      "ink": "#283C3B",
+      "accent": "#CF6A57",
+      "blue": "#80A7B5",
+      "muted": "#E8C568",
+      "green": "#7A9B72"
+    },
+    {
+      "id": "ocean",
+      "name": "Ocean Notebook",
+      "cream": "#F4F7F5",
+      "ink": "#193F58",
+      "accent": "#CB8066",
+      "blue": "#6E9FBE",
+      "muted": "#CBDDE3",
+      "green": "#7EA699"
+    },
+    {
+      "id": "cobalt",
+      "name": "Cobalt Pencil",
+      "cream": "#F5F4EC",
+      "ink": "#233C65",
+      "accent": "#BA7862",
+      "blue": "#7394CD",
+      "muted": "#E7CC82",
+      "green": "#99AC9C"
+    },
+    {
+      "id": "mint",
+      "name": "Mint Playground",
+      "cream": "#F3F7EB",
+      "ink": "#284E43",
+      "accent": "#C77672",
+      "blue": "#91B4BF",
+      "muted": "#E7CE77",
+      "green": "#90B09B"
+    },
+    {
+      "id": "peach",
+      "name": "Peach Studio",
+      "cream": "#FCF1E5",
+      "ink": "#50413B",
+      "accent": "#C77C65",
+      "blue": "#8EA9AA",
+      "muted": "#E8C59C",
+      "green": "#8C9D72"
+    },
+    {
+      "id": "lilac",
+      "name": "Lilac Notes",
+      "cream": "#F6F2F8",
+      "ink": "#49405E",
+      "accent": "#C47B8D",
+      "blue": "#9DABD0",
+      "muted": "#E6D197",
+      "green": "#9BB3A1"
+    },
+    {
+      "id": "mustard",
+      "name": "Sunny Sketch",
+      "cream": "#FAF4DD",
+      "ink": "#454332",
+      "accent": "#C37E52",
+      "blue": "#83A5A6",
+      "muted": "#DCC064",
+      "green": "#97A479"
+    },
+    {
+      "id": "rose",
+      "name": "Rose Pencil",
+      "cream": "#F9F1EF",
+      "ink": "#523C43",
+      "accent": "#BA7F88",
+      "blue": "#9DAEB9",
+      "muted": "#DCC8A9",
+      "green": "#99AD91"
+    },
+    {
+      "id": "forest",
+      "name": "Forest Friends",
+      "cream": "#F1F4E9",
+      "ink": "#2C483F",
+      "accent": "#B97D5D",
+      "blue": "#83A9A4",
+      "muted": "#D6CA8F",
+      "green": "#7D9C74"
+    },
+    {
+      "id": "sand",
+      "name": "Sand & Ink",
+      "cream": "#F6EFE2",
+      "ink": "#4C443B",
+      "accent": "#B88368",
+      "blue": "#9EAFAD",
+      "muted": "#D6BC8A",
+      "green": "#9AA383"
+    },
+    {
+      "id": "ink",
+      "name": "Midnight Doodle",
+      "cream": "#F0F2ED",
+      "ink": "#243A50",
+      "accent": "#C28072",
+      "blue": "#809DB7",
+      "muted": "#D5C797",
+      "green": "#8DAAA0"
+    },
+    {
+      "id": "berry",
+      "name": "Berry & Cream",
+      "cream": "#FBF0E8",
+      "ink": "#533D4B",
+      "accent": "#B87980",
+      "blue": "#95B4B5",
+      "muted": "#DEC18A",
+      "green": "#9AAA83"
+    }
+  ],
+  "assets": [
+    {
+      "name": "reader",
+      "palette": "heritage",
+      "file": "assets/heritage/reader.svg"
+    },
+    {
+      "name": "painter",
+      "palette": "heritage",
+      "file": "assets/heritage/painter.svg"
+    },
+    {
+      "name": "gardener",
+      "palette": "heritage",
+      "file": "assets/heritage/gardener.svg"
+    },
+    {
+      "name": "walker",
+      "palette": "heritage",
+      "file": "assets/heritage/walker.svg"
+    },
+    {
+      "name": "cyclist",
+      "palette": "heritage",
+      "file": "assets/heritage/cyclist.svg"
+    },
+    {
+      "name": "barista",
+      "palette": "heritage",
+      "file": "assets/heritage/barista.svg"
+    },
+    {
+      "name": "tote",
+      "palette": "heritage",
+      "file": "assets/heritage/tote.svg"
+    },
+    {
+      "name": "gift",
+      "palette": "heritage",
+      "file": "assets/heritage/gift.svg"
+    },
+    {
+      "name": "plant",
+      "palette": "heritage",
+      "file": "assets/heritage/plant.svg"
+    },
+    {
+      "name": "mug",
+      "palette": "heritage",
+      "file": "assets/heritage/mug.svg"
+    },
+    {
+      "name": "notebook",
+      "palette": "heritage",
+      "file": "assets/heritage/notebook.svg"
+    },
+    {
+      "name": "pencil",
+      "palette": "heritage",
+      "file": "assets/heritage/pencil.svg"
+    },
+    {
+      "name": "brush",
+      "palette": "heritage",
+      "file": "assets/heritage/brush.svg"
+    },
+    {
+      "name": "palette",
+      "palette": "heritage",
+      "file": "assets/heritage/palette.svg"
+    },
+    {
+      "name": "scissors",
+      "palette": "heritage",
+      "file": "assets/heritage/scissors.svg"
+    },
+    {
+      "name": "tape",
+      "palette": "heritage",
+      "file": "assets/heritage/tape.svg"
+    },
+    {
+      "name": "envelope",
+      "palette": "heritage",
+      "file": "assets/heritage/envelope.svg"
+    },
+    {
+      "name": "camera",
+      "palette": "heritage",
+      "file": "assets/heritage/camera.svg"
+    },
+    {
+      "name": "headphones",
+      "palette": "heritage",
+      "file": "assets/heritage/headphones.svg"
+    },
+    {
+      "name": "laptop",
+      "palette": "heritage",
+      "file": "assets/heritage/laptop.svg"
+    },
+    {
+      "name": "kite",
+      "palette": "heritage",
+      "file": "assets/heritage/kite.svg"
+    },
+    {
+      "name": "balloon",
+      "palette": "heritage",
+      "file": "assets/heritage/balloon.svg"
+    },
+    {
+      "name": "bread",
+      "palette": "heritage",
+      "file": "assets/heritage/bread.svg"
+    },
+    {
+      "name": "fruit",
+      "palette": "heritage",
+      "file": "assets/heritage/fruit.svg"
+    },
+    {
+      "name": "vase",
+      "palette": "heritage",
+      "file": "assets/heritage/vase.svg"
+    },
+    {
+      "name": "lamp",
+      "palette": "heritage",
+      "file": "assets/heritage/lamp.svg"
+    },
+    {
+      "name": "book",
+      "palette": "heritage",
+      "file": "assets/heritage/book.svg"
+    },
+    {
+      "name": "glasses",
+      "palette": "heritage",
+      "file": "assets/heritage/glasses.svg"
+    },
+    {
+      "name": "teapot",
+      "palette": "heritage",
+      "file": "assets/heritage/teapot.svg"
+    },
+    {
+      "name": "sneaker",
+      "palette": "heritage",
+      "file": "assets/heritage/sneaker.svg"
+    },
+    {
+      "name": "eyes",
+      "palette": "heritage",
+      "file": "assets/heritage/eyes.svg"
+    },
+    {
+      "name": "heart",
+      "palette": "heritage",
+      "file": "assets/heritage/heart.svg"
+    },
+    {
+      "name": "star",
+      "palette": "heritage",
+      "file": "assets/heritage/star.svg"
+    },
+    {
+      "name": "sun",
+      "palette": "heritage",
+      "file": "assets/heritage/sun.svg"
+    },
+    {
+      "name": "cloud",
+      "palette": "heritage",
+      "file": "assets/heritage/cloud.svg"
+    },
+    {
+      "name": "rainbow",
+      "palette": "heritage",
+      "file": "assets/heritage/rainbow.svg"
+    },
+    {
+      "name": "speech",
+      "palette": "heritage",
+      "file": "assets/heritage/speech.svg"
+    },
+    {
+      "name": "arrow",
+      "palette": "heritage",
+      "file": "assets/heritage/arrow.svg"
+    },
+    {
+      "name": "flower",
+      "palette": "heritage",
+      "file": "assets/heritage/flower.svg"
+    },
+    {
+      "name": "leaf",
+      "palette": "heritage",
+      "file": "assets/heritage/leaf.svg"
+    },
+    {
+      "name": "squiggle",
+      "palette": "heritage",
+      "file": "assets/heritage/squiggle.svg"
+    },
+    {
+      "name": "label",
+      "palette": "heritage",
+      "file": "assets/heritage/label.svg"
+    },
+    {
+      "name": "reader",
+      "palette": "ocean",
+      "file": "assets/ocean/reader.svg"
+    },
+    {
+      "name": "painter",
+      "palette": "ocean",
+      "file": "assets/ocean/painter.svg"
+    },
+    {
+      "name": "gardener",
+      "palette": "ocean",
+      "file": "assets/ocean/gardener.svg"
+    },
+    {
+      "name": "walker",
+      "palette": "ocean",
+      "file": "assets/ocean/walker.svg"
+    },
+    {
+      "name": "cyclist",
+      "palette": "ocean",
+      "file": "assets/ocean/cyclist.svg"
+    },
+    {
+      "name": "barista",
+      "palette": "ocean",
+      "file": "assets/ocean/barista.svg"
+    },
+    {
+      "name": "tote",
+      "palette": "ocean",
+      "file": "assets/ocean/tote.svg"
+    },
+    {
+      "name": "gift",
+      "palette": "ocean",
+      "file": "assets/ocean/gift.svg"
+    },
+    {
+      "name": "plant",
+      "palette": "ocean",
+      "file": "assets/ocean/plant.svg"
+    },
+    {
+      "name": "mug",
+      "palette": "ocean",
+      "file": "assets/ocean/mug.svg"
+    },
+    {
+      "name": "notebook",
+      "palette": "ocean",
+      "file": "assets/ocean/notebook.svg"
+    },
+    {
+      "name": "pencil",
+      "palette": "ocean",
+      "file": "assets/ocean/pencil.svg"
+    },
+    {
+      "name": "brush",
+      "palette": "ocean",
+      "file": "assets/ocean/brush.svg"
+    },
+    {
+      "name": "palette",
+      "palette": "ocean",
+      "file": "assets/ocean/palette.svg"
+    },
+    {
+      "name": "scissors",
+      "palette": "ocean",
+      "file": "assets/ocean/scissors.svg"
+    },
+    {
+      "name": "tape",
+      "palette": "ocean",
+      "file": "assets/ocean/tape.svg"
+    },
+    {
+      "name": "envelope",
+      "palette": "ocean",
+      "file": "assets/ocean/envelope.svg"
+    },
+    {
+      "name": "camera",
+      "palette": "ocean",
+      "file": "assets/ocean/camera.svg"
+    },
+    {
+      "name": "headphones",
+      "palette": "ocean",
+      "file": "assets/ocean/headphones.svg"
+    },
+    {
+      "name": "laptop",
+      "palette": "ocean",
+      "file": "assets/ocean/laptop.svg"
+    },
+    {
+      "name": "kite",
+      "palette": "ocean",
+      "file": "assets/ocean/kite.svg"
+    },
+    {
+      "name": "balloon",
+      "palette": "ocean",
+      "file": "assets/ocean/balloon.svg"
+    },
+    {
+      "name": "bread",
+      "palette": "ocean",
+      "file": "assets/ocean/bread.svg"
+    },
+    {
+      "name": "fruit",
+      "palette": "ocean",
+      "file": "assets/ocean/fruit.svg"
+    },
+    {
+      "name": "vase",
+      "palette": "ocean",
+      "file": "assets/ocean/vase.svg"
+    },
+    {
+      "name": "lamp",
+      "palette": "ocean",
+      "file": "assets/ocean/lamp.svg"
+    },
+    {
+      "name": "book",
+      "palette": "ocean",
+      "file": "assets/ocean/book.svg"
+    },
+    {
+      "name": "glasses",
+      "palette": "ocean",
+      "file": "assets/ocean/glasses.svg"
+    },
+    {
+      "name": "teapot",
+      "palette": "ocean",
+      "file": "assets/ocean/teapot.svg"
+    },
+    {
+      "name": "sneaker",
+      "palette": "ocean",
+      "file": "assets/ocean/sneaker.svg"
+    },
+    {
+      "name": "eyes",
+      "palette": "ocean",
+      "file": "assets/ocean/eyes.svg"
+    },
+    {
+      "name": "heart",
+      "palette": "ocean",
+      "file": "assets/ocean/heart.svg"
+    },
+    {
+      "name": "star",
+      "palette": "ocean",
+      "file": "assets/ocean/star.svg"
+    },
+    {
+      "name": "sun",
+      "palette": "ocean",
+      "file": "assets/ocean/sun.svg"
+    },
+    {
+      "name": "cloud",
+      "palette": "ocean",
+      "file": "assets/ocean/cloud.svg"
+    },
+    {
+      "name": "rainbow",
+      "palette": "ocean",
+      "file": "assets/ocean/rainbow.svg"
+    },
+    {
+      "name": "speech",
+      "palette": "ocean",
+      "file": "assets/ocean/speech.svg"
+    },
+    {
+      "name": "arrow",
+      "palette": "ocean",
+      "file": "assets/ocean/arrow.svg"
+    },
+    {
+      "name": "flower",
+      "palette": "ocean",
+      "file": "assets/ocean/flower.svg"
+    },
+    {
+      "name": "leaf",
+      "palette": "ocean",
+      "file": "assets/ocean/leaf.svg"
+    },
+    {
+      "name": "squiggle",
+      "palette": "ocean",
+      "file": "assets/ocean/squiggle.svg"
+    },
+    {
+      "name": "label",
+      "palette": "ocean",
+      "file": "assets/ocean/label.svg"
+    },
+    {
+      "name": "reader",
+      "palette": "cobalt",
+      "file": "assets/cobalt/reader.svg"
+    },
+    {
+      "name": "painter",
+      "palette": "cobalt",
+      "file": "assets/cobalt/painter.svg"
+    },
+    {
+      "name": "gardener",
+      "palette": "cobalt",
+      "file": "assets/cobalt/gardener.svg"
+    },
+    {
+      "name": "walker",
+      "palette": "cobalt",
+      "file": "assets/cobalt/walker.svg"
+    },
+    {
+      "name": "cyclist",
+      "palette": "cobalt",
+      "file": "assets/cobalt/cyclist.svg"
+    },
+    {
+      "name": "barista",
+      "palette": "cobalt",
+      "file": "assets/cobalt/barista.svg"
+    },
+    {
+      "name": "tote",
+      "palette": "cobalt",
+      "file": "assets/cobalt/tote.svg"
+    },
+    {
+      "name": "gift",
+      "palette": "cobalt",
+      "file": "assets/cobalt/gift.svg"
+    },
+    {
+      "name": "plant",
+      "palette": "cobalt",
+      "file": "assets/cobalt/plant.svg"
+    },
+    {
+      "name": "mug",
+      "palette": "cobalt",
+      "file": "assets/cobalt/mug.svg"
+    },
+    {
+      "name": "notebook",
+      "palette": "cobalt",
+      "file": "assets/cobalt/notebook.svg"
+    },
+    {
+      "name": "pencil",
+      "palette": "cobalt",
+      "file": "assets/cobalt/pencil.svg"
+    },
+    {
+      "name": "brush",
+      "palette": "cobalt",
+      "file": "assets/cobalt/brush.svg"
+    },
+    {
+      "name": "palette",
+      "palette": "cobalt",
+      "file": "assets/cobalt/palette.svg"
+    },
+    {
+      "name": "scissors",
+      "palette": "cobalt",
+      "file": "assets/cobalt/scissors.svg"
+    },
+    {
+      "name": "tape",
+      "palette": "cobalt",
+      "file": "assets/cobalt/tape.svg"
+    },
+    {
+      "name": "envelope",
+      "palette": "cobalt",
+      "file": "assets/cobalt/envelope.svg"
+    },
+    {
+      "name": "camera",
+      "palette": "cobalt",
+      "file": "assets/cobalt/camera.svg"
+    },
+    {
+      "name": "headphones",
+      "palette": "cobalt",
+      "file": "assets/cobalt/headphones.svg"
+    },
+    {
+      "name": "laptop",
+      "palette": "cobalt",
+      "file": "assets/cobalt/laptop.svg"
+    },
+    {
+      "name": "kite",
+      "palette": "cobalt",
+      "file": "assets/cobalt/kite.svg"
+    },
+    {
+      "name": "balloon",
+      "palette": "cobalt",
+      "file": "assets/cobalt/balloon.svg"
+    },
+    {
+      "name": "bread",
+      "palette": "cobalt",
+      "file": "assets/cobalt/bread.svg"
+    },
+    {
+      "name": "fruit",
+      "palette": "cobalt",
+      "file": "assets/cobalt/fruit.svg"
+    },
+    {
+      "name": "vase",
+      "palette": "cobalt",
+      "file": "assets/cobalt/vase.svg"
+    },
+    {
+      "name": "lamp",
+      "palette": "cobalt",
+      "file": "assets/cobalt/lamp.svg"
+    },
+    {
+      "name": "book",
+      "palette": "cobalt",
+      "file": "assets/cobalt/book.svg"
+    },
+    {
+      "name": "glasses",
+      "palette": "cobalt",
+      "file": "assets/cobalt/glasses.svg"
+    },
+    {
+      "name": "teapot",
+      "palette": "cobalt",
+      "file": "assets/cobalt/teapot.svg"
+    },
+    {
+      "name": "sneaker",
+      "palette": "cobalt",
+      "file": "assets/cobalt/sneaker.svg"
+    },
+    {
+      "name": "eyes",
+      "palette": "cobalt",
+      "file": "assets/cobalt/eyes.svg"
+    },
+    {
+      "name": "heart",
+      "palette": "cobalt",
+      "file": "assets/cobalt/heart.svg"
+    },
+    {
+      "name": "star",
+      "palette": "cobalt",
+      "file": "assets/cobalt/star.svg"
+    },
+    {
+      "name": "sun",
+      "palette": "cobalt",
+      "file": "assets/cobalt/sun.svg"
+    },
+    {
+      "name": "cloud",
+      "palette": "cobalt",
+      "file": "assets/cobalt/cloud.svg"
+    },
+    {
+      "name": "rainbow",
+      "palette": "cobalt",
+      "file": "assets/cobalt/rainbow.svg"
+    },
+    {
+      "name": "speech",
+      "palette": "cobalt",
+      "file": "assets/cobalt/speech.svg"
+    },
+    {
+      "name": "arrow",
+      "palette": "cobalt",
+      "file": "assets/cobalt/arrow.svg"
+    },
+    {
+      "name": "flower",
+      "palette": "cobalt",
+      "file": "assets/cobalt/flower.svg"
+    },
+    {
+      "name": "leaf",
+      "palette": "cobalt",
+      "file": "assets/cobalt/leaf.svg"
+    },
+    {
+      "name": "squiggle",
+      "palette": "cobalt",
+      "file": "assets/cobalt/squiggle.svg"
+    },
+    {
+      "name": "label",
+      "palette": "cobalt",
+      "file": "assets/cobalt/label.svg"
+    },
+    {
+      "name": "reader",
+      "palette": "mint",
+      "file": "assets/mint/reader.svg"
+    },
+    {
+      "name": "painter",
+      "palette": "mint",
+      "file": "assets/mint/painter.svg"
+    },
+    {
+      "name": "gardener",
+      "palette": "mint",
+      "file": "assets/mint/gardener.svg"
+    },
+    {
+      "name": "walker",
+      "palette": "mint",
+      "file": "assets/mint/walker.svg"
+    },
+    {
+      "name": "cyclist",
+      "palette": "mint",
+      "file": "assets/mint/cyclist.svg"
+    },
+    {
+      "name": "barista",
+      "palette": "mint",
+      "file": "assets/mint/barista.svg"
+    },
+    {
+      "name": "tote",
+      "palette": "mint",
+      "file": "assets/mint/tote.svg"
+    },
+    {
+      "name": "gift",
+      "palette": "mint",
+      "file": "assets/mint/gift.svg"
+    },
+    {
+      "name": "plant",
+      "palette": "mint",
+      "file": "assets/mint/plant.svg"
+    },
+    {
+      "name": "mug",
+      "palette": "mint",
+      "file": "assets/mint/mug.svg"
+    },
+    {
+      "name": "notebook",
+      "palette": "mint",
+      "file": "assets/mint/notebook.svg"
+    },
+    {
+      "name": "pencil",
+      "palette": "mint",
+      "file": "assets/mint/pencil.svg"
+    },
+    {
+      "name": "brush",
+      "palette": "mint",
+      "file": "assets/mint/brush.svg"
+    },
+    {
+      "name": "palette",
+      "palette": "mint",
+      "file": "assets/mint/palette.svg"
+    },
+    {
+      "name": "scissors",
+      "palette": "mint",
+      "file": "assets/mint/scissors.svg"
+    },
+    {
+      "name": "tape",
+      "palette": "mint",
+      "file": "assets/mint/tape.svg"
+    },
+    {
+      "name": "envelope",
+      "palette": "mint",
+      "file": "assets/mint/envelope.svg"
+    },
+    {
+      "name": "camera",
+      "palette": "mint",
+      "file": "assets/mint/camera.svg"
+    },
+    {
+      "name": "headphones",
+      "palette": "mint",
+      "file": "assets/mint/headphones.svg"
+    },
+    {
+      "name": "laptop",
+      "palette": "mint",
+      "file": "assets/mint/laptop.svg"
+    },
+    {
+      "name": "kite",
+      "palette": "mint",
+      "file": "assets/mint/kite.svg"
+    },
+    {
+      "name": "balloon",
+      "palette": "mint",
+      "file": "assets/mint/balloon.svg"
+    },
+    {
+      "name": "bread",
+      "palette": "mint",
+      "file": "assets/mint/bread.svg"
+    },
+    {
+      "name": "fruit",
+      "palette": "mint",
+      "file": "assets/mint/fruit.svg"
+    },
+    {
+      "name": "vase",
+      "palette": "mint",
+      "file": "assets/mint/vase.svg"
+    },
+    {
+      "name": "lamp",
+      "palette": "mint",
+      "file": "assets/mint/lamp.svg"
+    },
+    {
+      "name": "book",
+      "palette": "mint",
+      "file": "assets/mint/book.svg"
+    },
+    {
+      "name": "glasses",
+      "palette": "mint",
+      "file": "assets/mint/glasses.svg"
+    },
+    {
+      "name": "teapot",
+      "palette": "mint",
+      "file": "assets/mint/teapot.svg"
+    },
+    {
+      "name": "sneaker",
+      "palette": "mint",
+      "file": "assets/mint/sneaker.svg"
+    },
+    {
+      "name": "eyes",
+      "palette": "mint",
+      "file": "assets/mint/eyes.svg"
+    },
+    {
+      "name": "heart",
+      "palette": "mint",
+      "file": "assets/mint/heart.svg"
+    },
+    {
+      "name": "star",
+      "palette": "mint",
+      "file": "assets/mint/star.svg"
+    },
+    {
+      "name": "sun",
+      "palette": "mint",
+      "file": "assets/mint/sun.svg"
+    },
+    {
+      "name": "cloud",
+      "palette": "mint",
+      "file": "assets/mint/cloud.svg"
+    },
+    {
+      "name": "rainbow",
+      "palette": "mint",
+      "file": "assets/mint/rainbow.svg"
+    },
+    {
+      "name": "speech",
+      "palette": "mint",
+      "file": "assets/mint/speech.svg"
+    },
+    {
+      "name": "arrow",
+      "palette": "mint",
+      "file": "assets/mint/arrow.svg"
+    },
+    {
+      "name": "flower",
+      "palette": "mint",
+      "file": "assets/mint/flower.svg"
+    },
+    {
+      "name": "leaf",
+      "palette": "mint",
+      "file": "assets/mint/leaf.svg"
+    },
+    {
+      "name": "squiggle",
+      "palette": "mint",
+      "file": "assets/mint/squiggle.svg"
+    },
+    {
+      "name": "label",
+      "palette": "mint",
+      "file": "assets/mint/label.svg"
+    },
+    {
+      "name": "reader",
+      "palette": "peach",
+      "file": "assets/peach/reader.svg"
+    },
+    {
+      "name": "painter",
+      "palette": "peach",
+      "file": "assets/peach/painter.svg"
+    },
+    {
+      "name": "gardener",
+      "palette": "peach",
+      "file": "assets/peach/gardener.svg"
+    },
+    {
+      "name": "walker",
+      "palette": "peach",
+      "file": "assets/peach/walker.svg"
+    },
+    {
+      "name": "cyclist",
+      "palette": "peach",
+      "file": "assets/peach/cyclist.svg"
+    },
+    {
+      "name": "barista",
+      "palette": "peach",
+      "file": "assets/peach/barista.svg"
+    },
+    {
+      "name": "tote",
+      "palette": "peach",
+      "file": "assets/peach/tote.svg"
+    },
+    {
+      "name": "gift",
+      "palette": "peach",
+      "file": "assets/peach/gift.svg"
+    },
+    {
+      "name": "plant",
+      "palette": "peach",
+      "file": "assets/peach/plant.svg"
+    },
+    {
+      "name": "mug",
+      "palette": "peach",
+      "file": "assets/peach/mug.svg"
+    },
+    {
+      "name": "notebook",
+      "palette": "peach",
+      "file": "assets/peach/notebook.svg"
+    },
+    {
+      "name": "pencil",
+      "palette": "peach",
+      "file": "assets/peach/pencil.svg"
+    },
+    {
+      "name": "brush",
+      "palette": "peach",
+      "file": "assets/peach/brush.svg"
+    },
+    {
+      "name": "palette",
+      "palette": "peach",
+      "file": "assets/peach/palette.svg"
+    },
+    {
+      "name": "scissors",
+      "palette": "peach",
+      "file": "assets/peach/scissors.svg"
+    },
+    {
+      "name": "tape",
+      "palette": "peach",
+      "file": "assets/peach/tape.svg"
+    },
+    {
+      "name": "envelope",
+      "palette": "peach",
+      "file": "assets/peach/envelope.svg"
+    },
+    {
+      "name": "camera",
+      "palette": "peach",
+      "file": "assets/peach/camera.svg"
+    },
+    {
+      "name": "headphones",
+      "palette": "peach",
+      "file": "assets/peach/headphones.svg"
+    },
+    {
+      "name": "laptop",
+      "palette": "peach",
+      "file": "assets/peach/laptop.svg"
+    },
+    {
+      "name": "kite",
+      "palette": "peach",
+      "file": "assets/peach/kite.svg"
+    },
+    {
+      "name": "balloon",
+      "palette": "peach",
+      "file": "assets/peach/balloon.svg"
+    },
+    {
+      "name": "bread",
+      "palette": "peach",
+      "file": "assets/peach/bread.svg"
+    },
+    {
+      "name": "fruit",
+      "palette": "peach",
+      "file": "assets/peach/fruit.svg"
+    },
+    {
+      "name": "vase",
+      "palette": "peach",
+      "file": "assets/peach/vase.svg"
+    },
+    {
+      "name": "lamp",
+      "palette": "peach",
+      "file": "assets/peach/lamp.svg"
+    },
+    {
+      "name": "book",
+      "palette": "peach",
+      "file": "assets/peach/book.svg"
+    },
+    {
+      "name": "glasses",
+      "palette": "peach",
+      "file": "assets/peach/glasses.svg"
+    },
+    {
+      "name": "teapot",
+      "palette": "peach",
+      "file": "assets/peach/teapot.svg"
+    },
+    {
+      "name": "sneaker",
+      "palette": "peach",
+      "file": "assets/peach/sneaker.svg"
+    },
+    {
+      "name": "eyes",
+      "palette": "peach",
+      "file": "assets/peach/eyes.svg"
+    },
+    {
+      "name": "heart",
+      "palette": "peach",
+      "file": "assets/peach/heart.svg"
+    },
+    {
+      "name": "star",
+      "palette": "peach",
+      "file": "assets/peach/star.svg"
+    },
+    {
+      "name": "sun",
+      "palette": "peach",
+      "file": "assets/peach/sun.svg"
+    },
+    {
+      "name": "cloud",
+      "palette": "peach",
+      "file": "assets/peach/cloud.svg"
+    },
+    {
+      "name": "rainbow",
+      "palette": "peach",
+      "file": "assets/peach/rainbow.svg"
+    },
+    {
+      "name": "speech",
+      "palette": "peach",
+      "file": "assets/peach/speech.svg"
+    },
+    {
+      "name": "arrow",
+      "palette": "peach",
+      "file": "assets/peach/arrow.svg"
+    },
+    {
+      "name": "flower",
+      "palette": "peach",
+      "file": "assets/peach/flower.svg"
+    },
+    {
+      "name": "leaf",
+      "palette": "peach",
+      "file": "assets/peach/leaf.svg"
+    },
+    {
+      "name": "squiggle",
+      "palette": "peach",
+      "file": "assets/peach/squiggle.svg"
+    },
+    {
+      "name": "label",
+      "palette": "peach",
+      "file": "assets/peach/label.svg"
+    },
+    {
+      "name": "reader",
+      "palette": "lilac",
+      "file": "assets/lilac/reader.svg"
+    },
+    {
+      "name": "painter",
+      "palette": "lilac",
+      "file": "assets/lilac/painter.svg"
+    },
+    {
+      "name": "gardener",
+      "palette": "lilac",
+      "file": "assets/lilac/gardener.svg"
+    },
+    {
+      "name": "walker",
+      "palette": "lilac",
+      "file": "assets/lilac/walker.svg"
+    },
+    {
+      "name": "cyclist",
+      "palette": "lilac",
+      "file": "assets/lilac/cyclist.svg"
+    },
+    {
+      "name": "barista",
+      "palette": "lilac",
+      "file": "assets/lilac/barista.svg"
+    },
+    {
+      "name": "tote",
+      "palette": "lilac",
+      "file": "assets/lilac/tote.svg"
+    },
+    {
+      "name": "gift",
+      "palette": "lilac",
+      "file": "assets/lilac/gift.svg"
+    },
+    {
+      "name": "plant",
+      "palette": "lilac",
+      "file": "assets/lilac/plant.svg"
+    },
+    {
+      "name": "mug",
+      "palette": "lilac",
+      "file": "assets/lilac/mug.svg"
+    },
+    {
+      "name": "notebook",
+      "palette": "lilac",
+      "file": "assets/lilac/notebook.svg"
+    },
+    {
+      "name": "pencil",
+      "palette": "lilac",
+      "file": "assets/lilac/pencil.svg"
+    },
+    {
+      "name": "brush",
+      "palette": "lilac",
+      "file": "assets/lilac/brush.svg"
+    },
+    {
+      "name": "palette",
+      "palette": "lilac",
+      "file": "assets/lilac/palette.svg"
+    },
+    {
+      "name": "scissors",
+      "palette": "lilac",
+      "file": "assets/lilac/scissors.svg"
+    },
+    {
+      "name": "tape",
+      "palette": "lilac",
+      "file": "assets/lilac/tape.svg"
+    },
+    {
+      "name": "envelope",
+      "palette": "lilac",
+      "file": "assets/lilac/envelope.svg"
+    },
+    {
+      "name": "camera",
+      "palette": "lilac",
+      "file": "assets/lilac/camera.svg"
+    },
+    {
+      "name": "headphones",
+      "palette": "lilac",
+      "file": "assets/lilac/headphones.svg"
+    },
+    {
+      "name": "laptop",
+      "palette": "lilac",
+      "file": "assets/lilac/laptop.svg"
+    },
+    {
+      "name": "kite",
+      "palette": "lilac",
+      "file": "assets/lilac/kite.svg"
+    },
+    {
+      "name": "balloon",
+      "palette": "lilac",
+      "file": "assets/lilac/balloon.svg"
+    },
+    {
+      "name": "bread",
+      "palette": "lilac",
+      "file": "assets/lilac/bread.svg"
+    },
+    {
+      "name": "fruit",
+      "palette": "lilac",
+      "file": "assets/lilac/fruit.svg"
+    },
+    {
+      "name": "vase",
+      "palette": "lilac",
+      "file": "assets/lilac/vase.svg"
+    },
+    {
+      "name": "lamp",
+      "palette": "lilac",
+      "file": "assets/lilac/lamp.svg"
+    },
+    {
+      "name": "book",
+      "palette": "lilac",
+      "file": "assets/lilac/book.svg"
+    },
+    {
+      "name": "glasses",
+      "palette": "lilac",
+      "file": "assets/lilac/glasses.svg"
+    },
+    {
+      "name": "teapot",
+      "palette": "lilac",
+      "file": "assets/lilac/teapot.svg"
+    },
+    {
+      "name": "sneaker",
+      "palette": "lilac",
+      "file": "assets/lilac/sneaker.svg"
+    },
+    {
+      "name": "eyes",
+      "palette": "lilac",
+      "file": "assets/lilac/eyes.svg"
+    },
+    {
+      "name": "heart",
+      "palette": "lilac",
+      "file": "assets/lilac/heart.svg"
+    },
+    {
+      "name": "star",
+      "palette": "lilac",
+      "file": "assets/lilac/star.svg"
+    },
+    {
+      "name": "sun",
+      "palette": "lilac",
+      "file": "assets/lilac/sun.svg"
+    },
+    {
+      "name": "cloud",
+      "palette": "lilac",
+      "file": "assets/lilac/cloud.svg"
+    },
+    {
+      "name": "rainbow",
+      "palette": "lilac",
+      "file": "assets/lilac/rainbow.svg"
+    },
+    {
+      "name": "speech",
+      "palette": "lilac",
+      "file": "assets/lilac/speech.svg"
+    },
+    {
+      "name": "arrow",
+      "palette": "lilac",
+      "file": "assets/lilac/arrow.svg"
+    },
+    {
+      "name": "flower",
+      "palette": "lilac",
+      "file": "assets/lilac/flower.svg"
+    },
+    {
+      "name": "leaf",
+      "palette": "lilac",
+      "file": "assets/lilac/leaf.svg"
+    },
+    {
+      "name": "squiggle",
+      "palette": "lilac",
+      "file": "assets/lilac/squiggle.svg"
+    },
+    {
+      "name": "label",
+      "palette": "lilac",
+      "file": "assets/lilac/label.svg"
+    },
+    {
+      "name": "reader",
+      "palette": "mustard",
+      "file": "assets/mustard/reader.svg"
+    },
+    {
+      "name": "painter",
+      "palette": "mustard",
+      "file": "assets/mustard/painter.svg"
+    },
+    {
+      "name": "gardener",
+      "palette": "mustard",
+      "file": "assets/mustard/gardener.svg"
+    },
+    {
+      "name": "walker",
+      "palette": "mustard",
+      "file": "assets/mustard/walker.svg"
+    },
+    {
+      "name": "cyclist",
+      "palette": "mustard",
+      "file": "assets/mustard/cyclist.svg"
+    },
+    {
+      "name": "barista",
+      "palette": "mustard",
+      "file": "assets/mustard/barista.svg"
+    },
+    {
+      "name": "tote",
+      "palette": "mustard",
+      "file": "assets/mustard/tote.svg"
+    },
+    {
+      "name": "gift",
+      "palette": "mustard",
+      "file": "assets/mustard/gift.svg"
+    },
+    {
+      "name": "plant",
+      "palette": "mustard",
+      "file": "assets/mustard/plant.svg"
+    },
+    {
+      "name": "mug",
+      "palette": "mustard",
+      "file": "assets/mustard/mug.svg"
+    },
+    {
+      "name": "notebook",
+      "palette": "mustard",
+      "file": "assets/mustard/notebook.svg"
+    },
+    {
+      "name": "pencil",
+      "palette": "mustard",
+      "file": "assets/mustard/pencil.svg"
+    },
+    {
+      "name": "brush",
+      "palette": "mustard",
+      "file": "assets/mustard/brush.svg"
+    },
+    {
+      "name": "palette",
+      "palette": "mustard",
+      "file": "assets/mustard/palette.svg"
+    },
+    {
+      "name": "scissors",
+      "palette": "mustard",
+      "file": "assets/mustard/scissors.svg"
+    },
+    {
+      "name": "tape",
+      "palette": "mustard",
+      "file": "assets/mustard/tape.svg"
+    },
+    {
+      "name": "envelope",
+      "palette": "mustard",
+      "file": "assets/mustard/envelope.svg"
+    },
+    {
+      "name": "camera",
+      "palette": "mustard",
+      "file": "assets/mustard/camera.svg"
+    },
+    {
+      "name": "headphones",
+      "palette": "mustard",
+      "file": "assets/mustard/headphones.svg"
+    },
+    {
+      "name": "laptop",
+      "palette": "mustard",
+      "file": "assets/mustard/laptop.svg"
+    },
+    {
+      "name": "kite",
+      "palette": "mustard",
+      "file": "assets/mustard/kite.svg"
+    },
+    {
+      "name": "balloon",
+      "palette": "mustard",
+      "file": "assets/mustard/balloon.svg"
+    },
+    {
+      "name": "bread",
+      "palette": "mustard",
+      "file": "assets/mustard/bread.svg"
+    },
+    {
+      "name": "fruit",
+      "palette": "mustard",
+      "file": "assets/mustard/fruit.svg"
+    },
+    {
+      "name": "vase",
+      "palette": "mustard",
+      "file": "assets/mustard/vase.svg"
+    },
+    {
+      "name": "lamp",
+      "palette": "mustard",
+      "file": "assets/mustard/lamp.svg"
+    },
+    {
+      "name": "book",
+      "palette": "mustard",
+      "file": "assets/mustard/book.svg"
+    },
+    {
+      "name": "glasses",
+      "palette": "mustard",
+      "file": "assets/mustard/glasses.svg"
+    },
+    {
+      "name": "teapot",
+      "palette": "mustard",
+      "file": "assets/mustard/teapot.svg"
+    },
+    {
+      "name": "sneaker",
+      "palette": "mustard",
+      "file": "assets/mustard/sneaker.svg"
+    },
+    {
+      "name": "eyes",
+      "palette": "mustard",
+      "file": "assets/mustard/eyes.svg"
+    },
+    {
+      "name": "heart",
+      "palette": "mustard",
+      "file": "assets/mustard/heart.svg"
+    },
+    {
+      "name": "star",
+      "palette": "mustard",
+      "file": "assets/mustard/star.svg"
+    },
+    {
+      "name": "sun",
+      "palette": "mustard",
+      "file": "assets/mustard/sun.svg"
+    },
+    {
+      "name": "cloud",
+      "palette": "mustard",
+      "file": "assets/mustard/cloud.svg"
+    },
+    {
+      "name": "rainbow",
+      "palette": "mustard",
+      "file": "assets/mustard/rainbow.svg"
+    },
+    {
+      "name": "speech",
+      "palette": "mustard",
+      "file": "assets/mustard/speech.svg"
+    },
+    {
+      "name": "arrow",
+      "palette": "mustard",
+      "file": "assets/mustard/arrow.svg"
+    },
+    {
+      "name": "flower",
+      "palette": "mustard",
+      "file": "assets/mustard/flower.svg"
+    },
+    {
+      "name": "leaf",
+      "palette": "mustard",
+      "file": "assets/mustard/leaf.svg"
+    },
+    {
+      "name": "squiggle",
+      "palette": "mustard",
+      "file": "assets/mustard/squiggle.svg"
+    },
+    {
+      "name": "label",
+      "palette": "mustard",
+      "file": "assets/mustard/label.svg"
+    },
+    {
+      "name": "reader",
+      "palette": "rose",
+      "file": "assets/rose/reader.svg"
+    },
+    {
+      "name": "painter",
+      "palette": "rose",
+      "file": "assets/rose/painter.svg"
+    },
+    {
+      "name": "gardener",
+      "palette": "rose",
+      "file": "assets/rose/gardener.svg"
+    },
+    {
+      "name": "walker",
+      "palette": "rose",
+      "file": "assets/rose/walker.svg"
+    },
+    {
+      "name": "cyclist",
+      "palette": "rose",
+      "file": "assets/rose/cyclist.svg"
+    },
+    {
+      "name": "barista",
+      "palette": "rose",
+      "file": "assets/rose/barista.svg"
+    },
+    {
+      "name": "tote",
+      "palette": "rose",
+      "file": "assets/rose/tote.svg"
+    },
+    {
+      "name": "gift",
+      "palette": "rose",
+      "file": "assets/rose/gift.svg"
+    },
+    {
+      "name": "plant",
+      "palette": "rose",
+      "file": "assets/rose/plant.svg"
+    },
+    {
+      "name": "mug",
+      "palette": "rose",
+      "file": "assets/rose/mug.svg"
+    },
+    {
+      "name": "notebook",
+      "palette": "rose",
+      "file": "assets/rose/notebook.svg"
+    },
+    {
+      "name": "pencil",
+      "palette": "rose",
+      "file": "assets/rose/pencil.svg"
+    },
+    {
+      "name": "brush",
+      "palette": "rose",
+      "file": "assets/rose/brush.svg"
+    },
+    {
+      "name": "palette",
+      "palette": "rose",
+      "file": "assets/rose/palette.svg"
+    },
+    {
+      "name": "scissors",
+      "palette": "rose",
+      "file": "assets/rose/scissors.svg"
+    },
+    {
+      "name": "tape",
+      "palette": "rose",
+      "file": "assets/rose/tape.svg"
+    },
+    {
+      "name": "envelope",
+      "palette": "rose",
+      "file": "assets/rose/envelope.svg"
+    },
+    {
+      "name": "camera",
+      "palette": "rose",
+      "file": "assets/rose/camera.svg"
+    },
+    {
+      "name": "headphones",
+      "palette": "rose",
+      "file": "assets/rose/headphones.svg"
+    },
+    {
+      "name": "laptop",
+      "palette": "rose",
+      "file": "assets/rose/laptop.svg"
+    },
+    {
+      "name": "kite",
+      "palette": "rose",
+      "file": "assets/rose/kite.svg"
+    },
+    {
+      "name": "balloon",
+      "palette": "rose",
+      "file": "assets/rose/balloon.svg"
+    },
+    {
+      "name": "bread",
+      "palette": "rose",
+      "file": "assets/rose/bread.svg"
+    },
+    {
+      "name": "fruit",
+      "palette": "rose",
+      "file": "assets/rose/fruit.svg"
+    },
+    {
+      "name": "vase",
+      "palette": "rose",
+      "file": "assets/rose/vase.svg"
+    },
+    {
+      "name": "lamp",
+      "palette": "rose",
+      "file": "assets/rose/lamp.svg"
+    },
+    {
+      "name": "book",
+      "palette": "rose",
+      "file": "assets/rose/book.svg"
+    },
+    {
+      "name": "glasses",
+      "palette": "rose",
+      "file": "assets/rose/glasses.svg"
+    },
+    {
+      "name": "teapot",
+      "palette": "rose",
+      "file": "assets/rose/teapot.svg"
+    },
+    {
+      "name": "sneaker",
+      "palette": "rose",
+      "file": "assets/rose/sneaker.svg"
+    },
+    {
+      "name": "eyes",
+      "palette": "rose",
+      "file": "assets/rose/eyes.svg"
+    },
+    {
+      "name": "heart",
+      "palette": "rose",
+      "file": "assets/rose/heart.svg"
+    },
+    {
+      "name": "star",
+      "palette": "rose",
+      "file": "assets/rose/star.svg"
+    },
+    {
+      "name": "sun",
+      "palette": "rose",
+      "file": "assets/rose/sun.svg"
+    },
+    {
+      "name": "cloud",
+      "palette": "rose",
+      "file": "assets/rose/cloud.svg"
+    },
+    {
+      "name": "rainbow",
+      "palette": "rose",
+      "file": "assets/rose/rainbow.svg"
+    },
+    {
+      "name": "speech",
+      "palette": "rose",
+      "file": "assets/rose/speech.svg"
+    },
+    {
+      "name": "arrow",
+      "palette": "rose",
+      "file": "assets/rose/arrow.svg"
+    },
+    {
+      "name": "flower",
+      "palette": "rose",
+      "file": "assets/rose/flower.svg"
+    },
+    {
+      "name": "leaf",
+      "palette": "rose",
+      "file": "assets/rose/leaf.svg"
+    },
+    {
+      "name": "squiggle",
+      "palette": "rose",
+      "file": "assets/rose/squiggle.svg"
+    },
+    {
+      "name": "label",
+      "palette": "rose",
+      "file": "assets/rose/label.svg"
+    },
+    {
+      "name": "reader",
+      "palette": "forest",
+      "file": "assets/forest/reader.svg"
+    },
+    {
+      "name": "painter",
+      "palette": "forest",
+      "file": "assets/forest/painter.svg"
+    },
+    {
+      "name": "gardener",
+      "palette": "forest",
+      "file": "assets/forest/gardener.svg"
+    },
+    {
+      "name": "walker",
+      "palette": "forest",
+      "file": "assets/forest/walker.svg"
+    },
+    {
+      "name": "cyclist",
+      "palette": "forest",
+      "file": "assets/forest/cyclist.svg"
+    },
+    {
+      "name": "barista",
+      "palette": "forest",
+      "file": "assets/forest/barista.svg"
+    },
+    {
+      "name": "tote",
+      "palette": "forest",
+      "file": "assets/forest/tote.svg"
+    },
+    {
+      "name": "gift",
+      "palette": "forest",
+      "file": "assets/forest/gift.svg"
+    },
+    {
+      "name": "plant",
+      "palette": "forest",
+      "file": "assets/forest/plant.svg"
+    },
+    {
+      "name": "mug",
+      "palette": "forest",
+      "file": "assets/forest/mug.svg"
+    },
+    {
+      "name": "notebook",
+      "palette": "forest",
+      "file": "assets/forest/notebook.svg"
+    },
+    {
+      "name": "pencil",
+      "palette": "forest",
+      "file": "assets/forest/pencil.svg"
+    },
+    {
+      "name": "brush",
+      "palette": "forest",
+      "file": "assets/forest/brush.svg"
+    },
+    {
+      "name": "palette",
+      "palette": "forest",
+      "file": "assets/forest/palette.svg"
+    },
+    {
+      "name": "scissors",
+      "palette": "forest",
+      "file": "assets/forest/scissors.svg"
+    },
+    {
+      "name": "tape",
+      "palette": "forest",
+      "file": "assets/forest/tape.svg"
+    },
+    {
+      "name": "envelope",
+      "palette": "forest",
+      "file": "assets/forest/envelope.svg"
+    },
+    {
+      "name": "camera",
+      "palette": "forest",
+      "file": "assets/forest/camera.svg"
+    },
+    {
+      "name": "headphones",
+      "palette": "forest",
+      "file": "assets/forest/headphones.svg"
+    },
+    {
+      "name": "laptop",
+      "palette": "forest",
+      "file": "assets/forest/laptop.svg"
+    },
+    {
+      "name": "kite",
+      "palette": "forest",
+      "file": "assets/forest/kite.svg"
+    },
+    {
+      "name": "balloon",
+      "palette": "forest",
+      "file": "assets/forest/balloon.svg"
+    },
+    {
+      "name": "bread",
+      "palette": "forest",
+      "file": "assets/forest/bread.svg"
+    },
+    {
+      "name": "fruit",
+      "palette": "forest",
+      "file": "assets/forest/fruit.svg"
+    },
+    {
+      "name": "vase",
+      "palette": "forest",
+      "file": "assets/forest/vase.svg"
+    },
+    {
+      "name": "lamp",
+      "palette": "forest",
+      "file": "assets/forest/lamp.svg"
+    },
+    {
+      "name": "book",
+      "palette": "forest",
+      "file": "assets/forest/book.svg"
+    },
+    {
+      "name": "glasses",
+      "palette": "forest",
+      "file": "assets/forest/glasses.svg"
+    },
+    {
+      "name": "teapot",
+      "palette": "forest",
+      "file": "assets/forest/teapot.svg"
+    },
+    {
+      "name": "sneaker",
+      "palette": "forest",
+      "file": "assets/forest/sneaker.svg"
+    },
+    {
+      "name": "eyes",
+      "palette": "forest",
+      "file": "assets/forest/eyes.svg"
+    },
+    {
+      "name": "heart",
+      "palette": "forest",
+      "file": "assets/forest/heart.svg"
+    },
+    {
+      "name": "star",
+      "palette": "forest",
+      "file": "assets/forest/star.svg"
+    },
+    {
+      "name": "sun",
+      "palette": "forest",
+      "file": "assets/forest/sun.svg"
+    },
+    {
+      "name": "cloud",
+      "palette": "forest",
+      "file": "assets/forest/cloud.svg"
+    },
+    {
+      "name": "rainbow",
+      "palette": "forest",
+      "file": "assets/forest/rainbow.svg"
+    },
+    {
+      "name": "speech",
+      "palette": "forest",
+      "file": "assets/forest/speech.svg"
+    },
+    {
+      "name": "arrow",
+      "palette": "forest",
+      "file": "assets/forest/arrow.svg"
+    },
+    {
+      "name": "flower",
+      "palette": "forest",
+      "file": "assets/forest/flower.svg"
+    },
+    {
+      "name": "leaf",
+      "palette": "forest",
+      "file": "assets/forest/leaf.svg"
+    },
+    {
+      "name": "squiggle",
+      "palette": "forest",
+      "file": "assets/forest/squiggle.svg"
+    },
+    {
+      "name": "label",
+      "palette": "forest",
+      "file": "assets/forest/label.svg"
+    },
+    {
+      "name": "reader",
+      "palette": "sand",
+      "file": "assets/sand/reader.svg"
+    },
+    {
+      "name": "painter",
+      "palette": "sand",
+      "file": "assets/sand/painter.svg"
+    },
+    {
+      "name": "gardener",
+      "palette": "sand",
+      "file": "assets/sand/gardener.svg"
+    },
+    {
+      "name": "walker",
+      "palette": "sand",
+      "file": "assets/sand/walker.svg"
+    },
+    {
+      "name": "cyclist",
+      "palette": "sand",
+      "file": "assets/sand/cyclist.svg"
+    },
+    {
+      "name": "barista",
+      "palette": "sand",
+      "file": "assets/sand/barista.svg"
+    },
+    {
+      "name": "tote",
+      "palette": "sand",
+      "file": "assets/sand/tote.svg"
+    },
+    {
+      "name": "gift",
+      "palette": "sand",
+      "file": "assets/sand/gift.svg"
+    },
+    {
+      "name": "plant",
+      "palette": "sand",
+      "file": "assets/sand/plant.svg"
+    },
+    {
+      "name": "mug",
+      "palette": "sand",
+      "file": "assets/sand/mug.svg"
+    },
+    {
+      "name": "notebook",
+      "palette": "sand",
+      "file": "assets/sand/notebook.svg"
+    },
+    {
+      "name": "pencil",
+      "palette": "sand",
+      "file": "assets/sand/pencil.svg"
+    },
+    {
+      "name": "brush",
+      "palette": "sand",
+      "file": "assets/sand/brush.svg"
+    },
+    {
+      "name": "palette",
+      "palette": "sand",
+      "file": "assets/sand/palette.svg"
+    },
+    {
+      "name": "scissors",
+      "palette": "sand",
+      "file": "assets/sand/scissors.svg"
+    },
+    {
+      "name": "tape",
+      "palette": "sand",
+      "file": "assets/sand/tape.svg"
+    },
+    {
+      "name": "envelope",
+      "palette": "sand",
+      "file": "assets/sand/envelope.svg"
+    },
+    {
+      "name": "camera",
+      "palette": "sand",
+      "file": "assets/sand/camera.svg"
+    },
+    {
+      "name": "headphones",
+      "palette": "sand",
+      "file": "assets/sand/headphones.svg"
+    },
+    {
+      "name": "laptop",
+      "palette": "sand",
+      "file": "assets/sand/laptop.svg"
+    },
+    {
+      "name": "kite",
+      "palette": "sand",
+      "file": "assets/sand/kite.svg"
+    },
+    {
+      "name": "balloon",
+      "palette": "sand",
+      "file": "assets/sand/balloon.svg"
+    },
+    {
+      "name": "bread",
+      "palette": "sand",
+      "file": "assets/sand/bread.svg"
+    },
+    {
+      "name": "fruit",
+      "palette": "sand",
+      "file": "assets/sand/fruit.svg"
+    },
+    {
+      "name": "vase",
+      "palette": "sand",
+      "file": "assets/sand/vase.svg"
+    },
+    {
+      "name": "lamp",
+      "palette": "sand",
+      "file": "assets/sand/lamp.svg"
+    },
+    {
+      "name": "book",
+      "palette": "sand",
+      "file": "assets/sand/book.svg"
+    },
+    {
+      "name": "glasses",
+      "palette": "sand",
+      "file": "assets/sand/glasses.svg"
+    },
+    {
+      "name": "teapot",
+      "palette": "sand",
+      "file": "assets/sand/teapot.svg"
+    },
+    {
+      "name": "sneaker",
+      "palette": "sand",
+      "file": "assets/sand/sneaker.svg"
+    },
+    {
+      "name": "eyes",
+      "palette": "sand",
+      "file": "assets/sand/eyes.svg"
+    },
+    {
+      "name": "heart",
+      "palette": "sand",
+      "file": "assets/sand/heart.svg"
+    },
+    {
+      "name": "star",
+      "palette": "sand",
+      "file": "assets/sand/star.svg"
+    },
+    {
+      "name": "sun",
+      "palette": "sand",
+      "file": "assets/sand/sun.svg"
+    },
+    {
+      "name": "cloud",
+      "palette": "sand",
+      "file": "assets/sand/cloud.svg"
+    },
+    {
+      "name": "rainbow",
+      "palette": "sand",
+      "file": "assets/sand/rainbow.svg"
+    },
+    {
+      "name": "speech",
+      "palette": "sand",
+      "file": "assets/sand/speech.svg"
+    },
+    {
+      "name": "arrow",
+      "palette": "sand",
+      "file": "assets/sand/arrow.svg"
+    },
+    {
+      "name": "flower",
+      "palette": "sand",
+      "file": "assets/sand/flower.svg"
+    },
+    {
+      "name": "leaf",
+      "palette": "sand",
+      "file": "assets/sand/leaf.svg"
+    },
+    {
+      "name": "squiggle",
+      "palette": "sand",
+      "file": "assets/sand/squiggle.svg"
+    },
+    {
+      "name": "label",
+      "palette": "sand",
+      "file": "assets/sand/label.svg"
+    },
+    {
+      "name": "reader",
+      "palette": "ink",
+      "file": "assets/ink/reader.svg"
+    },
+    {
+      "name": "painter",
+      "palette": "ink",
+      "file": "assets/ink/painter.svg"
+    },
+    {
+      "name": "gardener",
+      "palette": "ink",
+      "file": "assets/ink/gardener.svg"
+    },
+    {
+      "name": "walker",
+      "palette": "ink",
+      "file": "assets/ink/walker.svg"
+    },
+    {
+      "name": "cyclist",
+      "palette": "ink",
+      "file": "assets/ink/cyclist.svg"
+    },
+    {
+      "name": "barista",
+      "palette": "ink",
+      "file": "assets/ink/barista.svg"
+    },
+    {
+      "name": "tote",
+      "palette": "ink",
+      "file": "assets/ink/tote.svg"
+    },
+    {
+      "name": "gift",
+      "palette": "ink",
+      "file": "assets/ink/gift.svg"
+    },
+    {
+      "name": "plant",
+      "palette": "ink",
+      "file": "assets/ink/plant.svg"
+    },
+    {
+      "name": "mug",
+      "palette": "ink",
+      "file": "assets/ink/mug.svg"
+    },
+    {
+      "name": "notebook",
+      "palette": "ink",
+      "file": "assets/ink/notebook.svg"
+    },
+    {
+      "name": "pencil",
+      "palette": "ink",
+      "file": "assets/ink/pencil.svg"
+    },
+    {
+      "name": "brush",
+      "palette": "ink",
+      "file": "assets/ink/brush.svg"
+    },
+    {
+      "name": "palette",
+      "palette": "ink",
+      "file": "assets/ink/palette.svg"
+    },
+    {
+      "name": "scissors",
+      "palette": "ink",
+      "file": "assets/ink/scissors.svg"
+    },
+    {
+      "name": "tape",
+      "palette": "ink",
+      "file": "assets/ink/tape.svg"
+    },
+    {
+      "name": "envelope",
+      "palette": "ink",
+      "file": "assets/ink/envelope.svg"
+    },
+    {
+      "name": "camera",
+      "palette": "ink",
+      "file": "assets/ink/camera.svg"
+    },
+    {
+      "name": "headphones",
+      "palette": "ink",
+      "file": "assets/ink/headphones.svg"
+    },
+    {
+      "name": "laptop",
+      "palette": "ink",
+      "file": "assets/ink/laptop.svg"
+    },
+    {
+      "name": "kite",
+      "palette": "ink",
+      "file": "assets/ink/kite.svg"
+    },
+    {
+      "name": "balloon",
+      "palette": "ink",
+      "file": "assets/ink/balloon.svg"
+    },
+    {
+      "name": "bread",
+      "palette": "ink",
+      "file": "assets/ink/bread.svg"
+    },
+    {
+      "name": "fruit",
+      "palette": "ink",
+      "file": "assets/ink/fruit.svg"
+    },
+    {
+      "name": "vase",
+      "palette": "ink",
+      "file": "assets/ink/vase.svg"
+    },
+    {
+      "name": "lamp",
+      "palette": "ink",
+      "file": "assets/ink/lamp.svg"
+    },
+    {
+      "name": "book",
+      "palette": "ink",
+      "file": "assets/ink/book.svg"
+    },
+    {
+      "name": "glasses",
+      "palette": "ink",
+      "file": "assets/ink/glasses.svg"
+    },
+    {
+      "name": "teapot",
+      "palette": "ink",
+      "file": "assets/ink/teapot.svg"
+    },
+    {
+      "name": "sneaker",
+      "palette": "ink",
+      "file": "assets/ink/sneaker.svg"
+    },
+    {
+      "name": "eyes",
+      "palette": "ink",
+      "file": "assets/ink/eyes.svg"
+    },
+    {
+      "name": "heart",
+      "palette": "ink",
+      "file": "assets/ink/heart.svg"
+    },
+    {
+      "name": "star",
+      "palette": "ink",
+      "file": "assets/ink/star.svg"
+    },
+    {
+      "name": "sun",
+      "palette": "ink",
+      "file": "assets/ink/sun.svg"
+    },
+    {
+      "name": "cloud",
+      "palette": "ink",
+      "file": "assets/ink/cloud.svg"
+    },
+    {
+      "name": "rainbow",
+      "palette": "ink",
+      "file": "assets/ink/rainbow.svg"
+    },
+    {
+      "name": "speech",
+      "palette": "ink",
+      "file": "assets/ink/speech.svg"
+    },
+    {
+      "name": "arrow",
+      "palette": "ink",
+      "file": "assets/ink/arrow.svg"
+    },
+    {
+      "name": "flower",
+      "palette": "ink",
+      "file": "assets/ink/flower.svg"
+    },
+    {
+      "name": "leaf",
+      "palette": "ink",
+      "file": "assets/ink/leaf.svg"
+    },
+    {
+      "name": "squiggle",
+      "palette": "ink",
+      "file": "assets/ink/squiggle.svg"
+    },
+    {
+      "name": "label",
+      "palette": "ink",
+      "file": "assets/ink/label.svg"
+    },
+    {
+      "name": "reader",
+      "palette": "berry",
+      "file": "assets/berry/reader.svg"
+    },
+    {
+      "name": "painter",
+      "palette": "berry",
+      "file": "assets/berry/painter.svg"
+    },
+    {
+      "name": "gardener",
+      "palette": "berry",
+      "file": "assets/berry/gardener.svg"
+    },
+    {
+      "name": "walker",
+      "palette": "berry",
+      "file": "assets/berry/walker.svg"
+    },
+    {
+      "name": "cyclist",
+      "palette": "berry",
+      "file": "assets/berry/cyclist.svg"
+    },
+    {
+      "name": "barista",
+      "palette": "berry",
+      "file": "assets/berry/barista.svg"
+    },
+    {
+      "name": "tote",
+      "palette": "berry",
+      "file": "assets/berry/tote.svg"
+    },
+    {
+      "name": "gift",
+      "palette": "berry",
+      "file": "assets/berry/gift.svg"
+    },
+    {
+      "name": "plant",
+      "palette": "berry",
+      "file": "assets/berry/plant.svg"
+    },
+    {
+      "name": "mug",
+      "palette": "berry",
+      "file": "assets/berry/mug.svg"
+    },
+    {
+      "name": "notebook",
+      "palette": "berry",
+      "file": "assets/berry/notebook.svg"
+    },
+    {
+      "name": "pencil",
+      "palette": "berry",
+      "file": "assets/berry/pencil.svg"
+    },
+    {
+      "name": "brush",
+      "palette": "berry",
+      "file": "assets/berry/brush.svg"
+    },
+    {
+      "name": "palette",
+      "palette": "berry",
+      "file": "assets/berry/palette.svg"
+    },
+    {
+      "name": "scissors",
+      "palette": "berry",
+      "file": "assets/berry/scissors.svg"
+    },
+    {
+      "name": "tape",
+      "palette": "berry",
+      "file": "assets/berry/tape.svg"
+    },
+    {
+      "name": "envelope",
+      "palette": "berry",
+      "file": "assets/berry/envelope.svg"
+    },
+    {
+      "name": "camera",
+      "palette": "berry",
+      "file": "assets/berry/camera.svg"
+    },
+    {
+      "name": "headphones",
+      "palette": "berry",
+      "file": "assets/berry/headphones.svg"
+    },
+    {
+      "name": "laptop",
+      "palette": "berry",
+      "file": "assets/berry/laptop.svg"
+    },
+    {
+      "name": "kite",
+      "palette": "berry",
+      "file": "assets/berry/kite.svg"
+    },
+    {
+      "name": "balloon",
+      "palette": "berry",
+      "file": "assets/berry/balloon.svg"
+    },
+    {
+      "name": "bread",
+      "palette": "berry",
+      "file": "assets/berry/bread.svg"
+    },
+    {
+      "name": "fruit",
+      "palette": "berry",
+      "file": "assets/berry/fruit.svg"
+    },
+    {
+      "name": "vase",
+      "palette": "berry",
+      "file": "assets/berry/vase.svg"
+    },
+    {
+      "name": "lamp",
+      "palette": "berry",
+      "file": "assets/berry/lamp.svg"
+    },
+    {
+      "name": "book",
+      "palette": "berry",
+      "file": "assets/berry/book.svg"
+    },
+    {
+      "name": "glasses",
+      "palette": "berry",
+      "file": "assets/berry/glasses.svg"
+    },
+    {
+      "name": "teapot",
+      "palette": "berry",
+      "file": "assets/berry/teapot.svg"
+    },
+    {
+      "name": "sneaker",
+      "palette": "berry",
+      "file": "assets/berry/sneaker.svg"
+    },
+    {
+      "name": "eyes",
+      "palette": "berry",
+      "file": "assets/berry/eyes.svg"
+    },
+    {
+      "name": "heart",
+      "palette": "berry",
+      "file": "assets/berry/heart.svg"
+    },
+    {
+      "name": "star",
+      "palette": "berry",
+      "file": "assets/berry/star.svg"
+    },
+    {
+      "name": "sun",
+      "palette": "berry",
+      "file": "assets/berry/sun.svg"
+    },
+    {
+      "name": "cloud",
+      "palette": "berry",
+      "file": "assets/berry/cloud.svg"
+    },
+    {
+      "name": "rainbow",
+      "palette": "berry",
+      "file": "assets/berry/rainbow.svg"
+    },
+    {
+      "name": "speech",
+      "palette": "berry",
+      "file": "assets/berry/speech.svg"
+    },
+    {
+      "name": "arrow",
+      "palette": "berry",
+      "file": "assets/berry/arrow.svg"
+    },
+    {
+      "name": "flower",
+      "palette": "berry",
+      "file": "assets/berry/flower.svg"
+    },
+    {
+      "name": "leaf",
+      "palette": "berry",
+      "file": "assets/berry/leaf.svg"
+    },
+    {
+      "name": "squiggle",
+      "palette": "berry",
+      "file": "assets/berry/squiggle.svg"
+    },
+    {
+      "name": "label",
+      "palette": "berry",
+      "file": "assets/berry/label.svg"
+    }
+  ],
+  "compositions": [
+    {
+      "name": "sticker-club",
+      "label": "Sticker Club",
+      "palette": "heritage",
+      "file": "compositions/heritage/sticker-club.svg"
+    },
+    {
+      "name": "sketchbook",
+      "label": "Sketchbook Stories",
+      "palette": "heritage",
+      "file": "compositions/heritage/sketchbook.svg"
+    },
+    {
+      "name": "everyday",
+      "label": "Everyday Characters",
+      "palette": "heritage",
+      "file": "compositions/heritage/everyday.svg"
+    },
+    {
+      "name": "blue-ink",
+      "label": "Blue Ink Journal",
+      "palette": "heritage",
+      "file": "compositions/heritage/blue-ink.svg"
+    },
+    {
+      "name": "little-shop",
+      "label": "Little Local Shop",
+      "palette": "heritage",
+      "file": "compositions/heritage/little-shop.svg"
+    },
+    {
+      "name": "garden-party",
+      "label": "Garden Party",
+      "palette": "heritage",
+      "file": "compositions/heritage/garden-party.svg"
+    },
+    {
+      "name": "sticker-club",
+      "label": "Sticker Club",
+      "palette": "ocean",
+      "file": "compositions/ocean/sticker-club.svg"
+    },
+    {
+      "name": "sketchbook",
+      "label": "Sketchbook Stories",
+      "palette": "ocean",
+      "file": "compositions/ocean/sketchbook.svg"
+    },
+    {
+      "name": "everyday",
+      "label": "Everyday Characters",
+      "palette": "ocean",
+      "file": "compositions/ocean/everyday.svg"
+    },
+    {
+      "name": "blue-ink",
+      "label": "Blue Ink Journal",
+      "palette": "ocean",
+      "file": "compositions/ocean/blue-ink.svg"
+    },
+    {
+      "name": "little-shop",
+      "label": "Little Local Shop",
+      "palette": "ocean",
+      "file": "compositions/ocean/little-shop.svg"
+    },
+    {
+      "name": "garden-party",
+      "label": "Garden Party",
+      "palette": "ocean",
+      "file": "compositions/ocean/garden-party.svg"
+    },
+    {
+      "name": "sticker-club",
+      "label": "Sticker Club",
+      "palette": "cobalt",
+      "file": "compositions/cobalt/sticker-club.svg"
+    },
+    {
+      "name": "sketchbook",
+      "label": "Sketchbook Stories",
+      "palette": "cobalt",
+      "file": "compositions/cobalt/sketchbook.svg"
+    },
+    {
+      "name": "everyday",
+      "label": "Everyday Characters",
+      "palette": "cobalt",
+      "file": "compositions/cobalt/everyday.svg"
+    },
+    {
+      "name": "blue-ink",
+      "label": "Blue Ink Journal",
+      "palette": "cobalt",
+      "file": "compositions/cobalt/blue-ink.svg"
+    },
+    {
+      "name": "little-shop",
+      "label": "Little Local Shop",
+      "palette": "cobalt",
+      "file": "compositions/cobalt/little-shop.svg"
+    },
+    {
+      "name": "garden-party",
+      "label": "Garden Party",
+      "palette": "cobalt",
+      "file": "compositions/cobalt/garden-party.svg"
+    },
+    {
+      "name": "sticker-club",
+      "label": "Sticker Club",
+      "palette": "mint",
+      "file": "compositions/mint/sticker-club.svg"
+    },
+    {
+      "name": "sketchbook",
+      "label": "Sketchbook Stories",
+      "palette": "mint",
+      "file": "compositions/mint/sketchbook.svg"
+    },
+    {
+      "name": "everyday",
+      "label": "Everyday Characters",
+      "palette": "mint",
+      "file": "compositions/mint/everyday.svg"
+    },
+    {
+      "name": "blue-ink",
+      "label": "Blue Ink Journal",
+      "palette": "mint",
+      "file": "compositions/mint/blue-ink.svg"
+    },
+    {
+      "name": "little-shop",
+      "label": "Little Local Shop",
+      "palette": "mint",
+      "file": "compositions/mint/little-shop.svg"
+    },
+    {
+      "name": "garden-party",
+      "label": "Garden Party",
+      "palette": "mint",
+      "file": "compositions/mint/garden-party.svg"
+    },
+    {
+      "name": "sticker-club",
+      "label": "Sticker Club",
+      "palette": "peach",
+      "file": "compositions/peach/sticker-club.svg"
+    },
+    {
+      "name": "sketchbook",
+      "label": "Sketchbook Stories",
+      "palette": "peach",
+      "file": "compositions/peach/sketchbook.svg"
+    },
+    {
+      "name": "everyday",
+      "label": "Everyday Characters",
+      "palette": "peach",
+      "file": "compositions/peach/everyday.svg"
+    },
+    {
+      "name": "blue-ink",
+      "label": "Blue Ink Journal",
+      "palette": "peach",
+      "file": "compositions/peach/blue-ink.svg"
+    },
+    {
+      "name": "little-shop",
+      "label": "Little Local Shop",
+      "palette": "peach",
+      "file": "compositions/peach/little-shop.svg"
+    },
+    {
+      "name": "garden-party",
+      "label": "Garden Party",
+      "palette": "peach",
+      "file": "compositions/peach/garden-party.svg"
+    },
+    {
+      "name": "sticker-club",
+      "label": "Sticker Club",
+      "palette": "lilac",
+      "file": "compositions/lilac/sticker-club.svg"
+    },
+    {
+      "name": "sketchbook",
+      "label": "Sketchbook Stories",
+      "palette": "lilac",
+      "file": "compositions/lilac/sketchbook.svg"
+    },
+    {
+      "name": "everyday",
+      "label": "Everyday Characters",
+      "palette": "lilac",
+      "file": "compositions/lilac/everyday.svg"
+    },
+    {
+      "name": "blue-ink",
+      "label": "Blue Ink Journal",
+      "palette": "lilac",
+      "file": "compositions/lilac/blue-ink.svg"
+    },
+    {
+      "name": "little-shop",
+      "label": "Little Local Shop",
+      "palette": "lilac",
+      "file": "compositions/lilac/little-shop.svg"
+    },
+    {
+      "name": "garden-party",
+      "label": "Garden Party",
+      "palette": "lilac",
+      "file": "compositions/lilac/garden-party.svg"
+    },
+    {
+      "name": "sticker-club",
+      "label": "Sticker Club",
+      "palette": "mustard",
+      "file": "compositions/mustard/sticker-club.svg"
+    },
+    {
+      "name": "sketchbook",
+      "label": "Sketchbook Stories",
+      "palette": "mustard",
+      "file": "compositions/mustard/sketchbook.svg"
+    },
+    {
+      "name": "everyday",
+      "label": "Everyday Characters",
+      "palette": "mustard",
+      "file": "compositions/mustard/everyday.svg"
+    },
+    {
+      "name": "blue-ink",
+      "label": "Blue Ink Journal",
+      "palette": "mustard",
+      "file": "compositions/mustard/blue-ink.svg"
+    },
+    {
+      "name": "little-shop",
+      "label": "Little Local Shop",
+      "palette": "mustard",
+      "file": "compositions/mustard/little-shop.svg"
+    },
+    {
+      "name": "garden-party",
+      "label": "Garden Party",
+      "palette": "mustard",
+      "file": "compositions/mustard/garden-party.svg"
+    },
+    {
+      "name": "sticker-club",
+      "label": "Sticker Club",
+      "palette": "rose",
+      "file": "compositions/rose/sticker-club.svg"
+    },
+    {
+      "name": "sketchbook",
+      "label": "Sketchbook Stories",
+      "palette": "rose",
+      "file": "compositions/rose/sketchbook.svg"
+    },
+    {
+      "name": "everyday",
+      "label": "Everyday Characters",
+      "palette": "rose",
+      "file": "compositions/rose/everyday.svg"
+    },
+    {
+      "name": "blue-ink",
+      "label": "Blue Ink Journal",
+      "palette": "rose",
+      "file": "compositions/rose/blue-ink.svg"
+    },
+    {
+      "name": "little-shop",
+      "label": "Little Local Shop",
+      "palette": "rose",
+      "file": "compositions/rose/little-shop.svg"
+    },
+    {
+      "name": "garden-party",
+      "label": "Garden Party",
+      "palette": "rose",
+      "file": "compositions/rose/garden-party.svg"
+    },
+    {
+      "name": "sticker-club",
+      "label": "Sticker Club",
+      "palette": "forest",
+      "file": "compositions/forest/sticker-club.svg"
+    },
+    {
+      "name": "sketchbook",
+      "label": "Sketchbook Stories",
+      "palette": "forest",
+      "file": "compositions/forest/sketchbook.svg"
+    },
+    {
+      "name": "everyday",
+      "label": "Everyday Characters",
+      "palette": "forest",
+      "file": "compositions/forest/everyday.svg"
+    },
+    {
+      "name": "blue-ink",
+      "label": "Blue Ink Journal",
+      "palette": "forest",
+      "file": "compositions/forest/blue-ink.svg"
+    },
+    {
+      "name": "little-shop",
+      "label": "Little Local Shop",
+      "palette": "forest",
+      "file": "compositions/forest/little-shop.svg"
+    },
+    {
+      "name": "garden-party",
+      "label": "Garden Party",
+      "palette": "forest",
+      "file": "compositions/forest/garden-party.svg"
+    },
+    {
+      "name": "sticker-club",
+      "label": "Sticker Club",
+      "palette": "sand",
+      "file": "compositions/sand/sticker-club.svg"
+    },
+    {
+      "name": "sketchbook",
+      "label": "Sketchbook Stories",
+      "palette": "sand",
+      "file": "compositions/sand/sketchbook.svg"
+    },
+    {
+      "name": "everyday",
+      "label": "Everyday Characters",
+      "palette": "sand",
+      "file": "compositions/sand/everyday.svg"
+    },
+    {
+      "name": "blue-ink",
+      "label": "Blue Ink Journal",
+      "palette": "sand",
+      "file": "compositions/sand/blue-ink.svg"
+    },
+    {
+      "name": "little-shop",
+      "label": "Little Local Shop",
+      "palette": "sand",
+      "file": "compositions/sand/little-shop.svg"
+    },
+    {
+      "name": "garden-party",
+      "label": "Garden Party",
+      "palette": "sand",
+      "file": "compositions/sand/garden-party.svg"
+    },
+    {
+      "name": "sticker-club",
+      "label": "Sticker Club",
+      "palette": "ink",
+      "file": "compositions/ink/sticker-club.svg"
+    },
+    {
+      "name": "sketchbook",
+      "label": "Sketchbook Stories",
+      "palette": "ink",
+      "file": "compositions/ink/sketchbook.svg"
+    },
+    {
+      "name": "everyday",
+      "label": "Everyday Characters",
+      "palette": "ink",
+      "file": "compositions/ink/everyday.svg"
+    },
+    {
+      "name": "blue-ink",
+      "label": "Blue Ink Journal",
+      "palette": "ink",
+      "file": "compositions/ink/blue-ink.svg"
+    },
+    {
+      "name": "little-shop",
+      "label": "Little Local Shop",
+      "palette": "ink",
+      "file": "compositions/ink/little-shop.svg"
+    },
+    {
+      "name": "garden-party",
+      "label": "Garden Party",
+      "palette": "ink",
+      "file": "compositions/ink/garden-party.svg"
+    },
+    {
+      "name": "sticker-club",
+      "label": "Sticker Club",
+      "palette": "berry",
+      "file": "compositions/berry/sticker-club.svg"
+    },
+    {
+      "name": "sketchbook",
+      "label": "Sketchbook Stories",
+      "palette": "berry",
+      "file": "compositions/berry/sketchbook.svg"
+    },
+    {
+      "name": "everyday",
+      "label": "Everyday Characters",
+      "palette": "berry",
+      "file": "compositions/berry/everyday.svg"
+    },
+    {
+      "name": "blue-ink",
+      "label": "Blue Ink Journal",
+      "palette": "berry",
+      "file": "compositions/berry/blue-ink.svg"
+    },
+    {
+      "name": "little-shop",
+      "label": "Little Local Shop",
+      "palette": "berry",
+      "file": "compositions/berry/little-shop.svg"
+    },
+    {
+      "name": "garden-party",
+      "label": "Garden Party",
+      "palette": "berry",
+      "file": "compositions/berry/garden-party.svg"
+    }
+  ],
+  "templates": [
+    {
+      "style": "sticker-club",
+      "kind": "hook",
+      "file": "templates/sticker-club-hook.svg"
+    },
+    {
+      "style": "sticker-club",
+      "kind": "lesson",
+      "file": "templates/sticker-club-lesson.svg"
+    },
+    {
+      "style": "sticker-club",
+      "kind": "quiz",
+      "file": "templates/sticker-club-quiz.svg"
+    },
+    {
+      "style": "sketchbook",
+      "kind": "hook",
+      "file": "templates/sketchbook-hook.svg"
+    },
+    {
+      "style": "sketchbook",
+      "kind": "lesson",
+      "file": "templates/sketchbook-lesson.svg"
+    },
+    {
+      "style": "sketchbook",
+      "kind": "quiz",
+      "file": "templates/sketchbook-quiz.svg"
+    },
+    {
+      "style": "everyday",
+      "kind": "hook",
+      "file": "templates/everyday-hook.svg"
+    },
+    {
+      "style": "everyday",
+      "kind": "lesson",
+      "file": "templates/everyday-lesson.svg"
+    },
+    {
+      "style": "everyday",
+      "kind": "quiz",
+      "file": "templates/everyday-quiz.svg"
+    },
+    {
+      "style": "blue-ink",
+      "kind": "hook",
+      "file": "templates/blue-ink-hook.svg"
+    },
+    {
+      "style": "blue-ink",
+      "kind": "lesson",
+      "file": "templates/blue-ink-lesson.svg"
+    },
+    {
+      "style": "blue-ink",
+      "kind": "quiz",
+      "file": "templates/blue-ink-quiz.svg"
+    },
+    {
+      "style": "little-shop",
+      "kind": "hook",
+      "file": "templates/little-shop-hook.svg"
+    },
+    {
+      "style": "little-shop",
+      "kind": "lesson",
+      "file": "templates/little-shop-lesson.svg"
+    },
+    {
+      "style": "little-shop",
+      "kind": "quiz",
+      "file": "templates/little-shop-quiz.svg"
+    },
+    {
+      "style": "garden-party",
+      "kind": "hook",
+      "file": "templates/garden-party-hook.svg"
+    },
+    {
+      "style": "garden-party",
+      "kind": "lesson",
+      "file": "templates/garden-party-lesson.svg"
+    },
+    {
+      "style": "garden-party",
+      "kind": "quiz",
+      "file": "templates/garden-party-quiz.svg"
+    }
+  ]
+}

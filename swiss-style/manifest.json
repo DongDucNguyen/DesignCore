@@ -1,0 +1,4137 @@
+{
+  "version": 3,
+  "edition": "Swiss Form / Meaning",
+  "styles": [
+    {
+      "id": "type-grid",
+      "name": "Focal Point",
+      "palette": "heritage",
+      "title": [],
+      "desc": "Tiêu điểm: một khối tròn có chiều sâu, dấu đỏ nhỏ và từ khóa đặt đúng tâm. Màu giấy chiếm phần lớn diện tích."
+    },
+    {
+      "id": "radial-rhythm",
+      "name": "Paper Architecture",
+      "palette": "black",
+      "title": [],
+      "desc": "Những lớp giấy mở dần tạo thành kiến trúc. Ánh sáng và bóng đổ thay thế đường giao thoa dày đặc."
+    },
+    {
+      "id": "diagonal-system",
+      "name": "Fold / Reveal",
+      "palette": "orange",
+      "title": [],
+      "desc": "Một mặt giấy gập hé mở màu đất bên dưới. Nội dung trước–sau được đặt ở hai phía của nếp gấp."
+    },
+    {
+      "id": "modular-index",
+      "name": "Sentence Anatomy",
+      "palette": "yellow",
+      "title": [],
+      "desc": "Câu nói trở thành sơ đồ gồm các thành phần. Đường dẫn, nhãn và tỷ lệ chữ giúp ý nghĩa trở thành đồ họa."
+    },
+    {
+      "id": "signal-blue",
+      "name": "Atlantic Window",
+      "palette": "cobalt",
+      "title": [],
+      "desc": "Khung cửa xanh Atlantic, mặt cong sáng và một dải chân trời. Chỉ dùng xanh trên vùng hình chính, không phủ kín mọi phần."
+    },
+    {
+      "id": "editorial-ratio",
+      "name": "Quiet Monument",
+      "palette": "forest",
+      "title": [],
+      "desc": "Một hình kiến trúc lớn, bóng dài và chú thích như trang tạp chí. Chữ có phân cấp nhưng không tranh giành với hình."
+    },
+    {
+      "id": "kinetic-type",
+      "name": "Common Ground",
+      "palette": "ocean",
+      "title": [],
+      "desc": "Hai dải băng giao nhau thành một điểm chung. Hai màu trầm với lớp trước–sau rõ ràng."
+    },
+    {
+      "id": "vertical-axis",
+      "name": "Margin Notes",
+      "palette": "olive",
+      "title": [],
+      "desc": "Nhịp trang biên tập: tiêu đề hẹp bên lề, cột đọc lớn và một mẫu vật hình học. Chữ xoay chỉ dùng cho nhãn phụ."
+    },
+    {
+      "id": "split-spectrum",
+      "name": "Transparent Thought",
+      "palette": "burgundy",
+      "title": [],
+      "desc": "Các tấm màu trong, viền mảnh và vùng giao nhau tạo chiều sâu. Rose và espresso mềm hơn cặp hồng–tím cũ."
+    },
+    {
+      "id": "concrete-poetry",
+      "name": "A Clear Route",
+      "palette": "steel",
+      "title": [],
+      "desc": "Sơ đồ tuyến đi qua các điểm: ý tưởng, từ khóa, câu nói. Mũi tên và đường dẫn có chức năng, không chỉ trang trí."
+    },
+    {
+      "id": "orbit-index",
+      "name": "Night Study",
+      "palette": "teal",
+      "title": [],
+      "desc": "Một vật thể sáng trên nền tối khoáng, cắt sáng có kiểm soát và vùng chữ lớn. Điểm nhấn đồng rất nhỏ."
+    },
+    {
+      "id": "deconstructed-grid",
+      "name": "Cut / Compose",
+      "palette": "violet",
+      "title": [],
+      "desc": "Giấy cắt, khối chữ và một đường màu duy nhất. Các mảng lệch nhau có quan hệ, tránh cảm giác ghép ngẫu nhiên."
+    }
+  ],
+  "palettes": [
+    {
+      "id": "heritage",
+      "name": "Porcelain / Vermilion",
+      "cream": "#F5F1E8",
+      "ink": "#20282A",
+      "accent": "#AD513D",
+      "blue": "#365878",
+      "muted": "#DDD5C7"
+    },
+    {
+      "id": "black",
+      "name": "Chalk / Graphite",
+      "cream": "#ECECE6",
+      "ink": "#1B2022",
+      "accent": "#7A8680",
+      "blue": "#606F78",
+      "muted": "#CDD1CD"
+    },
+    {
+      "id": "orange",
+      "name": "Linen / Burnt Sienna",
+      "cream": "#F3EDE3",
+      "ink": "#302D29",
+      "accent": "#B45C38",
+      "blue": "#5E787C",
+      "muted": "#D8C8B4"
+    },
+    {
+      "id": "yellow",
+      "name": "Ivory / Brass",
+      "cream": "#F6F2E6",
+      "ink": "#282F2E",
+      "accent": "#A18643",
+      "blue": "#6C8293",
+      "muted": "#E2D8BF"
+    },
+    {
+      "id": "cobalt",
+      "name": "Porcelain / Atlantic",
+      "cream": "#F1F3EF",
+      "ink": "#132C43",
+      "accent": "#A9694B",
+      "blue": "#2D557E",
+      "muted": "#BFCFDC"
+    },
+    {
+      "id": "forest",
+      "name": "Chalk / Evergreen",
+      "cream": "#F2F2E7",
+      "ink": "#203D35",
+      "accent": "#A46A43",
+      "blue": "#6B8D8D",
+      "muted": "#CED8C5"
+    },
+    {
+      "id": "ocean",
+      "name": "Mist / Marine",
+      "cream": "#EFF3F2",
+      "ink": "#163746",
+      "accent": "#AA7056",
+      "blue": "#466F86",
+      "muted": "#C7D7DC"
+    },
+    {
+      "id": "burgundy",
+      "name": "Rose / Espresso",
+      "cream": "#F2ECE8",
+      "ink": "#3D3032",
+      "accent": "#98616B",
+      "blue": "#77858E",
+      "muted": "#D9C8C7"
+    },
+    {
+      "id": "steel",
+      "name": "Silver / Ink",
+      "cream": "#EFF0EC",
+      "ink": "#293740",
+      "accent": "#A56048",
+      "blue": "#718A97",
+      "muted": "#CFD7D8"
+    },
+    {
+      "id": "olive",
+      "name": "Sand / Olive",
+      "cream": "#F0EDE2",
+      "ink": "#353A30",
+      "accent": "#8E7947",
+      "blue": "#768D88",
+      "muted": "#D5D2BF"
+    },
+    {
+      "id": "violet",
+      "name": "Pearl / Aubergine",
+      "cream": "#F2F0EE",
+      "ink": "#352F3D",
+      "accent": "#846C84",
+      "blue": "#7B8B9A",
+      "muted": "#D8D1DA"
+    },
+    {
+      "id": "teal",
+      "name": "Mineral / Petrol",
+      "cream": "#EEF1EA",
+      "ink": "#233D40",
+      "accent": "#A36C4D",
+      "blue": "#507A7C",
+      "muted": "#CDDAD3"
+    }
+  ],
+  "assets": [
+    {
+      "name": "disc",
+      "palette": "heritage",
+      "file": "assets/heritage/disc.svg"
+    },
+    {
+      "name": "ring",
+      "palette": "heritage",
+      "file": "assets/heritage/ring.svg"
+    },
+    {
+      "name": "concentric",
+      "palette": "heritage",
+      "file": "assets/heritage/concentric.svg"
+    },
+    {
+      "name": "orbit",
+      "palette": "heritage",
+      "file": "assets/heritage/orbit.svg"
+    },
+    {
+      "name": "quarter-circle",
+      "palette": "heritage",
+      "file": "assets/heritage/quarter-circle.svg"
+    },
+    {
+      "name": "semicircle",
+      "palette": "heritage",
+      "file": "assets/heritage/semicircle.svg"
+    },
+    {
+      "name": "split-disc",
+      "palette": "heritage",
+      "file": "assets/heritage/split-disc.svg"
+    },
+    {
+      "name": "offset-discs",
+      "palette": "heritage",
+      "file": "assets/heritage/offset-discs.svg"
+    },
+    {
+      "name": "diagonal-bars",
+      "palette": "heritage",
+      "file": "assets/heritage/diagonal-bars.svg"
+    },
+    {
+      "name": "parallel-lines",
+      "palette": "heritage",
+      "file": "assets/heritage/parallel-lines.svg"
+    },
+    {
+      "name": "vertical-bars",
+      "palette": "heritage",
+      "file": "assets/heritage/vertical-bars.svg"
+    },
+    {
+      "name": "cross-grid",
+      "palette": "heritage",
+      "file": "assets/heritage/cross-grid.svg"
+    },
+    {
+      "name": "dot-matrix",
+      "palette": "heritage",
+      "file": "assets/heritage/dot-matrix.svg"
+    },
+    {
+      "name": "halftone",
+      "palette": "heritage",
+      "file": "assets/heritage/halftone.svg"
+    },
+    {
+      "name": "checkerboard",
+      "palette": "heritage",
+      "file": "assets/heritage/checkerboard.svg"
+    },
+    {
+      "name": "modular-grid",
+      "palette": "heritage",
+      "file": "assets/heritage/modular-grid.svg"
+    },
+    {
+      "name": "step-blocks",
+      "palette": "heritage",
+      "file": "assets/heritage/step-blocks.svg"
+    },
+    {
+      "name": "staircase",
+      "palette": "heritage",
+      "file": "assets/heritage/staircase.svg"
+    },
+    {
+      "name": "nested-squares",
+      "palette": "heritage",
+      "file": "assets/heritage/nested-squares.svg"
+    },
+    {
+      "name": "offset-squares",
+      "palette": "heritage",
+      "file": "assets/heritage/offset-squares.svg"
+    },
+    {
+      "name": "triangle",
+      "palette": "heritage",
+      "file": "assets/heritage/triangle.svg"
+    },
+    {
+      "name": "triangle-grid",
+      "palette": "heritage",
+      "file": "assets/heritage/triangle-grid.svg"
+    },
+    {
+      "name": "chevrons",
+      "palette": "heritage",
+      "file": "assets/heritage/chevrons.svg"
+    },
+    {
+      "name": "arrow",
+      "palette": "heritage",
+      "file": "assets/heritage/arrow.svg"
+    },
+    {
+      "name": "cross",
+      "palette": "heritage",
+      "file": "assets/heritage/cross.svg"
+    },
+    {
+      "name": "corner-brackets",
+      "palette": "heritage",
+      "file": "assets/heritage/corner-brackets.svg"
+    },
+    {
+      "name": "rule-stack",
+      "palette": "heritage",
+      "file": "assets/heritage/rule-stack.svg"
+    },
+    {
+      "name": "baseline-grid",
+      "palette": "heritage",
+      "file": "assets/heritage/baseline-grid.svg"
+    },
+    {
+      "name": "radial-lines",
+      "palette": "heritage",
+      "file": "assets/heritage/radial-lines.svg"
+    },
+    {
+      "name": "fan",
+      "palette": "heritage",
+      "file": "assets/heritage/fan.svg"
+    },
+    {
+      "name": "wave-lines",
+      "palette": "heritage",
+      "file": "assets/heritage/wave-lines.svg"
+    },
+    {
+      "name": "sine-wave",
+      "palette": "heritage",
+      "file": "assets/heritage/sine-wave.svg"
+    },
+    {
+      "name": "ratio-blocks",
+      "palette": "heritage",
+      "file": "assets/heritage/ratio-blocks.svg"
+    },
+    {
+      "name": "column-chart",
+      "palette": "heritage",
+      "file": "assets/heritage/column-chart.svg"
+    },
+    {
+      "name": "diagonal-field",
+      "palette": "heritage",
+      "file": "assets/heritage/diagonal-field.svg"
+    },
+    {
+      "name": "registration",
+      "palette": "heritage",
+      "file": "assets/heritage/registration.svg"
+    },
+    {
+      "name": "moire-dual",
+      "palette": "heritage",
+      "file": "assets/heritage/moire-dual.svg"
+    },
+    {
+      "name": "rotated-grid",
+      "palette": "heritage",
+      "file": "assets/heritage/rotated-grid.svg"
+    },
+    {
+      "name": "interlace",
+      "palette": "heritage",
+      "file": "assets/heritage/interlace.svg"
+    },
+    {
+      "name": "broken-ring",
+      "palette": "heritage",
+      "file": "assets/heritage/broken-ring.svg"
+    },
+    {
+      "name": "bar-code",
+      "palette": "heritage",
+      "file": "assets/heritage/bar-code.svg"
+    },
+    {
+      "name": "folded-ribbon",
+      "palette": "heritage",
+      "file": "assets/heritage/folded-ribbon.svg"
+    },
+    {
+      "name": "cut-disc",
+      "palette": "heritage",
+      "file": "assets/heritage/cut-disc.svg"
+    },
+    {
+      "name": "diagonal-window",
+      "palette": "heritage",
+      "file": "assets/heritage/diagonal-window.svg"
+    },
+    {
+      "name": "stacked-arcs",
+      "palette": "heritage",
+      "file": "assets/heritage/stacked-arcs.svg"
+    },
+    {
+      "name": "offset-cross",
+      "palette": "heritage",
+      "file": "assets/heritage/offset-cross.svg"
+    },
+    {
+      "name": "corner-field",
+      "palette": "heritage",
+      "file": "assets/heritage/corner-field.svg"
+    },
+    {
+      "name": "radial-sector",
+      "palette": "heritage",
+      "file": "assets/heritage/radial-sector.svg"
+    },
+    {
+      "name": "disc",
+      "palette": "black",
+      "file": "assets/black/disc.svg"
+    },
+    {
+      "name": "ring",
+      "palette": "black",
+      "file": "assets/black/ring.svg"
+    },
+    {
+      "name": "concentric",
+      "palette": "black",
+      "file": "assets/black/concentric.svg"
+    },
+    {
+      "name": "orbit",
+      "palette": "black",
+      "file": "assets/black/orbit.svg"
+    },
+    {
+      "name": "quarter-circle",
+      "palette": "black",
+      "file": "assets/black/quarter-circle.svg"
+    },
+    {
+      "name": "semicircle",
+      "palette": "black",
+      "file": "assets/black/semicircle.svg"
+    },
+    {
+      "name": "split-disc",
+      "palette": "black",
+      "file": "assets/black/split-disc.svg"
+    },
+    {
+      "name": "offset-discs",
+      "palette": "black",
+      "file": "assets/black/offset-discs.svg"
+    },
+    {
+      "name": "diagonal-bars",
+      "palette": "black",
+      "file": "assets/black/diagonal-bars.svg"
+    },
+    {
+      "name": "parallel-lines",
+      "palette": "black",
+      "file": "assets/black/parallel-lines.svg"
+    },
+    {
+      "name": "vertical-bars",
+      "palette": "black",
+      "file": "assets/black/vertical-bars.svg"
+    },
+    {
+      "name": "cross-grid",
+      "palette": "black",
+      "file": "assets/black/cross-grid.svg"
+    },
+    {
+      "name": "dot-matrix",
+      "palette": "black",
+      "file": "assets/black/dot-matrix.svg"
+    },
+    {
+      "name": "halftone",
+      "palette": "black",
+      "file": "assets/black/halftone.svg"
+    },
+    {
+      "name": "checkerboard",
+      "palette": "black",
+      "file": "assets/black/checkerboard.svg"
+    },
+    {
+      "name": "modular-grid",
+      "palette": "black",
+      "file": "assets/black/modular-grid.svg"
+    },
+    {
+      "name": "step-blocks",
+      "palette": "black",
+      "file": "assets/black/step-blocks.svg"
+    },
+    {
+      "name": "staircase",
+      "palette": "black",
+      "file": "assets/black/staircase.svg"
+    },
+    {
+      "name": "nested-squares",
+      "palette": "black",
+      "file": "assets/black/nested-squares.svg"
+    },
+    {
+      "name": "offset-squares",
+      "palette": "black",
+      "file": "assets/black/offset-squares.svg"
+    },
+    {
+      "name": "triangle",
+      "palette": "black",
+      "file": "assets/black/triangle.svg"
+    },
+    {
+      "name": "triangle-grid",
+      "palette": "black",
+      "file": "assets/black/triangle-grid.svg"
+    },
+    {
+      "name": "chevrons",
+      "palette": "black",
+      "file": "assets/black/chevrons.svg"
+    },
+    {
+      "name": "arrow",
+      "palette": "black",
+      "file": "assets/black/arrow.svg"
+    },
+    {
+      "name": "cross",
+      "palette": "black",
+      "file": "assets/black/cross.svg"
+    },
+    {
+      "name": "corner-brackets",
+      "palette": "black",
+      "file": "assets/black/corner-brackets.svg"
+    },
+    {
+      "name": "rule-stack",
+      "palette": "black",
+      "file": "assets/black/rule-stack.svg"
+    },
+    {
+      "name": "baseline-grid",
+      "palette": "black",
+      "file": "assets/black/baseline-grid.svg"
+    },
+    {
+      "name": "radial-lines",
+      "palette": "black",
+      "file": "assets/black/radial-lines.svg"
+    },
+    {
+      "name": "fan",
+      "palette": "black",
+      "file": "assets/black/fan.svg"
+    },
+    {
+      "name": "wave-lines",
+      "palette": "black",
+      "file": "assets/black/wave-lines.svg"
+    },
+    {
+      "name": "sine-wave",
+      "palette": "black",
+      "file": "assets/black/sine-wave.svg"
+    },
+    {
+      "name": "ratio-blocks",
+      "palette": "black",
+      "file": "assets/black/ratio-blocks.svg"
+    },
+    {
+      "name": "column-chart",
+      "palette": "black",
+      "file": "assets/black/column-chart.svg"
+    },
+    {
+      "name": "diagonal-field",
+      "palette": "black",
+      "file": "assets/black/diagonal-field.svg"
+    },
+    {
+      "name": "registration",
+      "palette": "black",
+      "file": "assets/black/registration.svg"
+    },
+    {
+      "name": "moire-dual",
+      "palette": "black",
+      "file": "assets/black/moire-dual.svg"
+    },
+    {
+      "name": "rotated-grid",
+      "palette": "black",
+      "file": "assets/black/rotated-grid.svg"
+    },
+    {
+      "name": "interlace",
+      "palette": "black",
+      "file": "assets/black/interlace.svg"
+    },
+    {
+      "name": "broken-ring",
+      "palette": "black",
+      "file": "assets/black/broken-ring.svg"
+    },
+    {
+      "name": "bar-code",
+      "palette": "black",
+      "file": "assets/black/bar-code.svg"
+    },
+    {
+      "name": "folded-ribbon",
+      "palette": "black",
+      "file": "assets/black/folded-ribbon.svg"
+    },
+    {
+      "name": "cut-disc",
+      "palette": "black",
+      "file": "assets/black/cut-disc.svg"
+    },
+    {
+      "name": "diagonal-window",
+      "palette": "black",
+      "file": "assets/black/diagonal-window.svg"
+    },
+    {
+      "name": "stacked-arcs",
+      "palette": "black",
+      "file": "assets/black/stacked-arcs.svg"
+    },
+    {
+      "name": "offset-cross",
+      "palette": "black",
+      "file": "assets/black/offset-cross.svg"
+    },
+    {
+      "name": "corner-field",
+      "palette": "black",
+      "file": "assets/black/corner-field.svg"
+    },
+    {
+      "name": "radial-sector",
+      "palette": "black",
+      "file": "assets/black/radial-sector.svg"
+    },
+    {
+      "name": "disc",
+      "palette": "orange",
+      "file": "assets/orange/disc.svg"
+    },
+    {
+      "name": "ring",
+      "palette": "orange",
+      "file": "assets/orange/ring.svg"
+    },
+    {
+      "name": "concentric",
+      "palette": "orange",
+      "file": "assets/orange/concentric.svg"
+    },
+    {
+      "name": "orbit",
+      "palette": "orange",
+      "file": "assets/orange/orbit.svg"
+    },
+    {
+      "name": "quarter-circle",
+      "palette": "orange",
+      "file": "assets/orange/quarter-circle.svg"
+    },
+    {
+      "name": "semicircle",
+      "palette": "orange",
+      "file": "assets/orange/semicircle.svg"
+    },
+    {
+      "name": "split-disc",
+      "palette": "orange",
+      "file": "assets/orange/split-disc.svg"
+    },
+    {
+      "name": "offset-discs",
+      "palette": "orange",
+      "file": "assets/orange/offset-discs.svg"
+    },
+    {
+      "name": "diagonal-bars",
+      "palette": "orange",
+      "file": "assets/orange/diagonal-bars.svg"
+    },
+    {
+      "name": "parallel-lines",
+      "palette": "orange",
+      "file": "assets/orange/parallel-lines.svg"
+    },
+    {
+      "name": "vertical-bars",
+      "palette": "orange",
+      "file": "assets/orange/vertical-bars.svg"
+    },
+    {
+      "name": "cross-grid",
+      "palette": "orange",
+      "file": "assets/orange/cross-grid.svg"
+    },
+    {
+      "name": "dot-matrix",
+      "palette": "orange",
+      "file": "assets/orange/dot-matrix.svg"
+    },
+    {
+      "name": "halftone",
+      "palette": "orange",
+      "file": "assets/orange/halftone.svg"
+    },
+    {
+      "name": "checkerboard",
+      "palette": "orange",
+      "file": "assets/orange/checkerboard.svg"
+    },
+    {
+      "name": "modular-grid",
+      "palette": "orange",
+      "file": "assets/orange/modular-grid.svg"
+    },
+    {
+      "name": "step-blocks",
+      "palette": "orange",
+      "file": "assets/orange/step-blocks.svg"
+    },
+    {
+      "name": "staircase",
+      "palette": "orange",
+      "file": "assets/orange/staircase.svg"
+    },
+    {
+      "name": "nested-squares",
+      "palette": "orange",
+      "file": "assets/orange/nested-squares.svg"
+    },
+    {
+      "name": "offset-squares",
+      "palette": "orange",
+      "file": "assets/orange/offset-squares.svg"
+    },
+    {
+      "name": "triangle",
+      "palette": "orange",
+      "file": "assets/orange/triangle.svg"
+    },
+    {
+      "name": "triangle-grid",
+      "palette": "orange",
+      "file": "assets/orange/triangle-grid.svg"
+    },
+    {
+      "name": "chevrons",
+      "palette": "orange",
+      "file": "assets/orange/chevrons.svg"
+    },
+    {
+      "name": "arrow",
+      "palette": "orange",
+      "file": "assets/orange/arrow.svg"
+    },
+    {
+      "name": "cross",
+      "palette": "orange",
+      "file": "assets/orange/cross.svg"
+    },
+    {
+      "name": "corner-brackets",
+      "palette": "orange",
+      "file": "assets/orange/corner-brackets.svg"
+    },
+    {
+      "name": "rule-stack",
+      "palette": "orange",
+      "file": "assets/orange/rule-stack.svg"
+    },
+    {
+      "name": "baseline-grid",
+      "palette": "orange",
+      "file": "assets/orange/baseline-grid.svg"
+    },
+    {
+      "name": "radial-lines",
+      "palette": "orange",
+      "file": "assets/orange/radial-lines.svg"
+    },
+    {
+      "name": "fan",
+      "palette": "orange",
+      "file": "assets/orange/fan.svg"
+    },
+    {
+      "name": "wave-lines",
+      "palette": "orange",
+      "file": "assets/orange/wave-lines.svg"
+    },
+    {
+      "name": "sine-wave",
+      "palette": "orange",
+      "file": "assets/orange/sine-wave.svg"
+    },
+    {
+      "name": "ratio-blocks",
+      "palette": "orange",
+      "file": "assets/orange/ratio-blocks.svg"
+    },
+    {
+      "name": "column-chart",
+      "palette": "orange",
+      "file": "assets/orange/column-chart.svg"
+    },
+    {
+      "name": "diagonal-field",
+      "palette": "orange",
+      "file": "assets/orange/diagonal-field.svg"
+    },
+    {
+      "name": "registration",
+      "palette": "orange",
+      "file": "assets/orange/registration.svg"
+    },
+    {
+      "name": "moire-dual",
+      "palette": "orange",
+      "file": "assets/orange/moire-dual.svg"
+    },
+    {
+      "name": "rotated-grid",
+      "palette": "orange",
+      "file": "assets/orange/rotated-grid.svg"
+    },
+    {
+      "name": "interlace",
+      "palette": "orange",
+      "file": "assets/orange/interlace.svg"
+    },
+    {
+      "name": "broken-ring",
+      "palette": "orange",
+      "file": "assets/orange/broken-ring.svg"
+    },
+    {
+      "name": "bar-code",
+      "palette": "orange",
+      "file": "assets/orange/bar-code.svg"
+    },
+    {
+      "name": "folded-ribbon",
+      "palette": "orange",
+      "file": "assets/orange/folded-ribbon.svg"
+    },
+    {
+      "name": "cut-disc",
+      "palette": "orange",
+      "file": "assets/orange/cut-disc.svg"
+    },
+    {
+      "name": "diagonal-window",
+      "palette": "orange",
+      "file": "assets/orange/diagonal-window.svg"
+    },
+    {
+      "name": "stacked-arcs",
+      "palette": "orange",
+      "file": "assets/orange/stacked-arcs.svg"
+    },
+    {
+      "name": "offset-cross",
+      "palette": "orange",
+      "file": "assets/orange/offset-cross.svg"
+    },
+    {
+      "name": "corner-field",
+      "palette": "orange",
+      "file": "assets/orange/corner-field.svg"
+    },
+    {
+      "name": "radial-sector",
+      "palette": "orange",
+      "file": "assets/orange/radial-sector.svg"
+    },
+    {
+      "name": "disc",
+      "palette": "yellow",
+      "file": "assets/yellow/disc.svg"
+    },
+    {
+      "name": "ring",
+      "palette": "yellow",
+      "file": "assets/yellow/ring.svg"
+    },
+    {
+      "name": "concentric",
+      "palette": "yellow",
+      "file": "assets/yellow/concentric.svg"
+    },
+    {
+      "name": "orbit",
+      "palette": "yellow",
+      "file": "assets/yellow/orbit.svg"
+    },
+    {
+      "name": "quarter-circle",
+      "palette": "yellow",
+      "file": "assets/yellow/quarter-circle.svg"
+    },
+    {
+      "name": "semicircle",
+      "palette": "yellow",
+      "file": "assets/yellow/semicircle.svg"
+    },
+    {
+      "name": "split-disc",
+      "palette": "yellow",
+      "file": "assets/yellow/split-disc.svg"
+    },
+    {
+      "name": "offset-discs",
+      "palette": "yellow",
+      "file": "assets/yellow/offset-discs.svg"
+    },
+    {
+      "name": "diagonal-bars",
+      "palette": "yellow",
+      "file": "assets/yellow/diagonal-bars.svg"
+    },
+    {
+      "name": "parallel-lines",
+      "palette": "yellow",
+      "file": "assets/yellow/parallel-lines.svg"
+    },
+    {
+      "name": "vertical-bars",
+      "palette": "yellow",
+      "file": "assets/yellow/vertical-bars.svg"
+    },
+    {
+      "name": "cross-grid",
+      "palette": "yellow",
+      "file": "assets/yellow/cross-grid.svg"
+    },
+    {
+      "name": "dot-matrix",
+      "palette": "yellow",
+      "file": "assets/yellow/dot-matrix.svg"
+    },
+    {
+      "name": "halftone",
+      "palette": "yellow",
+      "file": "assets/yellow/halftone.svg"
+    },
+    {
+      "name": "checkerboard",
+      "palette": "yellow",
+      "file": "assets/yellow/checkerboard.svg"
+    },
+    {
+      "name": "modular-grid",
+      "palette": "yellow",
+      "file": "assets/yellow/modular-grid.svg"
+    },
+    {
+      "name": "step-blocks",
+      "palette": "yellow",
+      "file": "assets/yellow/step-blocks.svg"
+    },
+    {
+      "name": "staircase",
+      "palette": "yellow",
+      "file": "assets/yellow/staircase.svg"
+    },
+    {
+      "name": "nested-squares",
+      "palette": "yellow",
+      "file": "assets/yellow/nested-squares.svg"
+    },
+    {
+      "name": "offset-squares",
+      "palette": "yellow",
+      "file": "assets/yellow/offset-squares.svg"
+    },
+    {
+      "name": "triangle",
+      "palette": "yellow",
+      "file": "assets/yellow/triangle.svg"
+    },
+    {
+      "name": "triangle-grid",
+      "palette": "yellow",
+      "file": "assets/yellow/triangle-grid.svg"
+    },
+    {
+      "name": "chevrons",
+      "palette": "yellow",
+      "file": "assets/yellow/chevrons.svg"
+    },
+    {
+      "name": "arrow",
+      "palette": "yellow",
+      "file": "assets/yellow/arrow.svg"
+    },
+    {
+      "name": "cross",
+      "palette": "yellow",
+      "file": "assets/yellow/cross.svg"
+    },
+    {
+      "name": "corner-brackets",
+      "palette": "yellow",
+      "file": "assets/yellow/corner-brackets.svg"
+    },
+    {
+      "name": "rule-stack",
+      "palette": "yellow",
+      "file": "assets/yellow/rule-stack.svg"
+    },
+    {
+      "name": "baseline-grid",
+      "palette": "yellow",
+      "file": "assets/yellow/baseline-grid.svg"
+    },
+    {
+      "name": "radial-lines",
+      "palette": "yellow",
+      "file": "assets/yellow/radial-lines.svg"
+    },
+    {
+      "name": "fan",
+      "palette": "yellow",
+      "file": "assets/yellow/fan.svg"
+    },
+    {
+      "name": "wave-lines",
+      "palette": "yellow",
+      "file": "assets/yellow/wave-lines.svg"
+    },
+    {
+      "name": "sine-wave",
+      "palette": "yellow",
+      "file": "assets/yellow/sine-wave.svg"
+    },
+    {
+      "name": "ratio-blocks",
+      "palette": "yellow",
+      "file": "assets/yellow/ratio-blocks.svg"
+    },
+    {
+      "name": "column-chart",
+      "palette": "yellow",
+      "file": "assets/yellow/column-chart.svg"
+    },
+    {
+      "name": "diagonal-field",
+      "palette": "yellow",
+      "file": "assets/yellow/diagonal-field.svg"
+    },
+    {
+      "name": "registration",
+      "palette": "yellow",
+      "file": "assets/yellow/registration.svg"
+    },
+    {
+      "name": "moire-dual",
+      "palette": "yellow",
+      "file": "assets/yellow/moire-dual.svg"
+    },
+    {
+      "name": "rotated-grid",
+      "palette": "yellow",
+      "file": "assets/yellow/rotated-grid.svg"
+    },
+    {
+      "name": "interlace",
+      "palette": "yellow",
+      "file": "assets/yellow/interlace.svg"
+    },
+    {
+      "name": "broken-ring",
+      "palette": "yellow",
+      "file": "assets/yellow/broken-ring.svg"
+    },
+    {
+      "name": "bar-code",
+      "palette": "yellow",
+      "file": "assets/yellow/bar-code.svg"
+    },
+    {
+      "name": "folded-ribbon",
+      "palette": "yellow",
+      "file": "assets/yellow/folded-ribbon.svg"
+    },
+    {
+      "name": "cut-disc",
+      "palette": "yellow",
+      "file": "assets/yellow/cut-disc.svg"
+    },
+    {
+      "name": "diagonal-window",
+      "palette": "yellow",
+      "file": "assets/yellow/diagonal-window.svg"
+    },
+    {
+      "name": "stacked-arcs",
+      "palette": "yellow",
+      "file": "assets/yellow/stacked-arcs.svg"
+    },
+    {
+      "name": "offset-cross",
+      "palette": "yellow",
+      "file": "assets/yellow/offset-cross.svg"
+    },
+    {
+      "name": "corner-field",
+      "palette": "yellow",
+      "file": "assets/yellow/corner-field.svg"
+    },
+    {
+      "name": "radial-sector",
+      "palette": "yellow",
+      "file": "assets/yellow/radial-sector.svg"
+    },
+    {
+      "name": "disc",
+      "palette": "cobalt",
+      "file": "assets/cobalt/disc.svg"
+    },
+    {
+      "name": "ring",
+      "palette": "cobalt",
+      "file": "assets/cobalt/ring.svg"
+    },
+    {
+      "name": "concentric",
+      "palette": "cobalt",
+      "file": "assets/cobalt/concentric.svg"
+    },
+    {
+      "name": "orbit",
+      "palette": "cobalt",
+      "file": "assets/cobalt/orbit.svg"
+    },
+    {
+      "name": "quarter-circle",
+      "palette": "cobalt",
+      "file": "assets/cobalt/quarter-circle.svg"
+    },
+    {
+      "name": "semicircle",
+      "palette": "cobalt",
+      "file": "assets/cobalt/semicircle.svg"
+    },
+    {
+      "name": "split-disc",
+      "palette": "cobalt",
+      "file": "assets/cobalt/split-disc.svg"
+    },
+    {
+      "name": "offset-discs",
+      "palette": "cobalt",
+      "file": "assets/cobalt/offset-discs.svg"
+    },
+    {
+      "name": "diagonal-bars",
+      "palette": "cobalt",
+      "file": "assets/cobalt/diagonal-bars.svg"
+    },
+    {
+      "name": "parallel-lines",
+      "palette": "cobalt",
+      "file": "assets/cobalt/parallel-lines.svg"
+    },
+    {
+      "name": "vertical-bars",
+      "palette": "cobalt",
+      "file": "assets/cobalt/vertical-bars.svg"
+    },
+    {
+      "name": "cross-grid",
+      "palette": "cobalt",
+      "file": "assets/cobalt/cross-grid.svg"
+    },
+    {
+      "name": "dot-matrix",
+      "palette": "cobalt",
+      "file": "assets/cobalt/dot-matrix.svg"
+    },
+    {
+      "name": "halftone",
+      "palette": "cobalt",
+      "file": "assets/cobalt/halftone.svg"
+    },
+    {
+      "name": "checkerboard",
+      "palette": "cobalt",
+      "file": "assets/cobalt/checkerboard.svg"
+    },
+    {
+      "name": "modular-grid",
+      "palette": "cobalt",
+      "file": "assets/cobalt/modular-grid.svg"
+    },
+    {
+      "name": "step-blocks",
+      "palette": "cobalt",
+      "file": "assets/cobalt/step-blocks.svg"
+    },
+    {
+      "name": "staircase",
+      "palette": "cobalt",
+      "file": "assets/cobalt/staircase.svg"
+    },
+    {
+      "name": "nested-squares",
+      "palette": "cobalt",
+      "file": "assets/cobalt/nested-squares.svg"
+    },
+    {
+      "name": "offset-squares",
+      "palette": "cobalt",
+      "file": "assets/cobalt/offset-squares.svg"
+    },
+    {
+      "name": "triangle",
+      "palette": "cobalt",
+      "file": "assets/cobalt/triangle.svg"
+    },
+    {
+      "name": "triangle-grid",
+      "palette": "cobalt",
+      "file": "assets/cobalt/triangle-grid.svg"
+    },
+    {
+      "name": "chevrons",
+      "palette": "cobalt",
+      "file": "assets/cobalt/chevrons.svg"
+    },
+    {
+      "name": "arrow",
+      "palette": "cobalt",
+      "file": "assets/cobalt/arrow.svg"
+    },
+    {
+      "name": "cross",
+      "palette": "cobalt",
+      "file": "assets/cobalt/cross.svg"
+    },
+    {
+      "name": "corner-brackets",
+      "palette": "cobalt",
+      "file": "assets/cobalt/corner-brackets.svg"
+    },
+    {
+      "name": "rule-stack",
+      "palette": "cobalt",
+      "file": "assets/cobalt/rule-stack.svg"
+    },
+    {
+      "name": "baseline-grid",
+      "palette": "cobalt",
+      "file": "assets/cobalt/baseline-grid.svg"
+    },
+    {
+      "name": "radial-lines",
+      "palette": "cobalt",
+      "file": "assets/cobalt/radial-lines.svg"
+    },
+    {
+      "name": "fan",
+      "palette": "cobalt",
+      "file": "assets/cobalt/fan.svg"
+    },
+    {
+      "name": "wave-lines",
+      "palette": "cobalt",
+      "file": "assets/cobalt/wave-lines.svg"
+    },
+    {
+      "name": "sine-wave",
+      "palette": "cobalt",
+      "file": "assets/cobalt/sine-wave.svg"
+    },
+    {
+      "name": "ratio-blocks",
+      "palette": "cobalt",
+      "file": "assets/cobalt/ratio-blocks.svg"
+    },
+    {
+      "name": "column-chart",
+      "palette": "cobalt",
+      "file": "assets/cobalt/column-chart.svg"
+    },
+    {
+      "name": "diagonal-field",
+      "palette": "cobalt",
+      "file": "assets/cobalt/diagonal-field.svg"
+    },
+    {
+      "name": "registration",
+      "palette": "cobalt",
+      "file": "assets/cobalt/registration.svg"
+    },
+    {
+      "name": "moire-dual",
+      "palette": "cobalt",
+      "file": "assets/cobalt/moire-dual.svg"
+    },
+    {
+      "name": "rotated-grid",
+      "palette": "cobalt",
+      "file": "assets/cobalt/rotated-grid.svg"
+    },
+    {
+      "name": "interlace",
+      "palette": "cobalt",
+      "file": "assets/cobalt/interlace.svg"
+    },
+    {
+      "name": "broken-ring",
+      "palette": "cobalt",
+      "file": "assets/cobalt/broken-ring.svg"
+    },
+    {
+      "name": "bar-code",
+      "palette": "cobalt",
+      "file": "assets/cobalt/bar-code.svg"
+    },
+    {
+      "name": "folded-ribbon",
+      "palette": "cobalt",
+      "file": "assets/cobalt/folded-ribbon.svg"
+    },
+    {
+      "name": "cut-disc",
+      "palette": "cobalt",
+      "file": "assets/cobalt/cut-disc.svg"
+    },
+    {
+      "name": "diagonal-window",
+      "palette": "cobalt",
+      "file": "assets/cobalt/diagonal-window.svg"
+    },
+    {
+      "name": "stacked-arcs",
+      "palette": "cobalt",
+      "file": "assets/cobalt/stacked-arcs.svg"
+    },
+    {
+      "name": "offset-cross",
+      "palette": "cobalt",
+      "file": "assets/cobalt/offset-cross.svg"
+    },
+    {
+      "name": "corner-field",
+      "palette": "cobalt",
+      "file": "assets/cobalt/corner-field.svg"
+    },
+    {
+      "name": "radial-sector",
+      "palette": "cobalt",
+      "file": "assets/cobalt/radial-sector.svg"
+    },
+    {
+      "name": "disc",
+      "palette": "forest",
+      "file": "assets/forest/disc.svg"
+    },
+    {
+      "name": "ring",
+      "palette": "forest",
+      "file": "assets/forest/ring.svg"
+    },
+    {
+      "name": "concentric",
+      "palette": "forest",
+      "file": "assets/forest/concentric.svg"
+    },
+    {
+      "name": "orbit",
+      "palette": "forest",
+      "file": "assets/forest/orbit.svg"
+    },
+    {
+      "name": "quarter-circle",
+      "palette": "forest",
+      "file": "assets/forest/quarter-circle.svg"
+    },
+    {
+      "name": "semicircle",
+      "palette": "forest",
+      "file": "assets/forest/semicircle.svg"
+    },
+    {
+      "name": "split-disc",
+      "palette": "forest",
+      "file": "assets/forest/split-disc.svg"
+    },
+    {
+      "name": "offset-discs",
+      "palette": "forest",
+      "file": "assets/forest/offset-discs.svg"
+    },
+    {
+      "name": "diagonal-bars",
+      "palette": "forest",
+      "file": "assets/forest/diagonal-bars.svg"
+    },
+    {
+      "name": "parallel-lines",
+      "palette": "forest",
+      "file": "assets/forest/parallel-lines.svg"
+    },
+    {
+      "name": "vertical-bars",
+      "palette": "forest",
+      "file": "assets/forest/vertical-bars.svg"
+    },
+    {
+      "name": "cross-grid",
+      "palette": "forest",
+      "file": "assets/forest/cross-grid.svg"
+    },
+    {
+      "name": "dot-matrix",
+      "palette": "forest",
+      "file": "assets/forest/dot-matrix.svg"
+    },
+    {
+      "name": "halftone",
+      "palette": "forest",
+      "file": "assets/forest/halftone.svg"
+    },
+    {
+      "name": "checkerboard",
+      "palette": "forest",
+      "file": "assets/forest/checkerboard.svg"
+    },
+    {
+      "name": "modular-grid",
+      "palette": "forest",
+      "file": "assets/forest/modular-grid.svg"
+    },
+    {
+      "name": "step-blocks",
+      "palette": "forest",
+      "file": "assets/forest/step-blocks.svg"
+    },
+    {
+      "name": "staircase",
+      "palette": "forest",
+      "file": "assets/forest/staircase.svg"
+    },
+    {
+      "name": "nested-squares",
+      "palette": "forest",
+      "file": "assets/forest/nested-squares.svg"
+    },
+    {
+      "name": "offset-squares",
+      "palette": "forest",
+      "file": "assets/forest/offset-squares.svg"
+    },
+    {
+      "name": "triangle",
+      "palette": "forest",
+      "file": "assets/forest/triangle.svg"
+    },
+    {
+      "name": "triangle-grid",
+      "palette": "forest",
+      "file": "assets/forest/triangle-grid.svg"
+    },
+    {
+      "name": "chevrons",
+      "palette": "forest",
+      "file": "assets/forest/chevrons.svg"
+    },
+    {
+      "name": "arrow",
+      "palette": "forest",
+      "file": "assets/forest/arrow.svg"
+    },
+    {
+      "name": "cross",
+      "palette": "forest",
+      "file": "assets/forest/cross.svg"
+    },
+    {
+      "name": "corner-brackets",
+      "palette": "forest",
+      "file": "assets/forest/corner-brackets.svg"
+    },
+    {
+      "name": "rule-stack",
+      "palette": "forest",
+      "file": "assets/forest/rule-stack.svg"
+    },
+    {
+      "name": "baseline-grid",
+      "palette": "forest",
+      "file": "assets/forest/baseline-grid.svg"
+    },
+    {
+      "name": "radial-lines",
+      "palette": "forest",
+      "file": "assets/forest/radial-lines.svg"
+    },
+    {
+      "name": "fan",
+      "palette": "forest",
+      "file": "assets/forest/fan.svg"
+    },
+    {
+      "name": "wave-lines",
+      "palette": "forest",
+      "file": "assets/forest/wave-lines.svg"
+    },
+    {
+      "name": "sine-wave",
+      "palette": "forest",
+      "file": "assets/forest/sine-wave.svg"
+    },
+    {
+      "name": "ratio-blocks",
+      "palette": "forest",
+      "file": "assets/forest/ratio-blocks.svg"
+    },
+    {
+      "name": "column-chart",
+      "palette": "forest",
+      "file": "assets/forest/column-chart.svg"
+    },
+    {
+      "name": "diagonal-field",
+      "palette": "forest",
+      "file": "assets/forest/diagonal-field.svg"
+    },
+    {
+      "name": "registration",
+      "palette": "forest",
+      "file": "assets/forest/registration.svg"
+    },
+    {
+      "name": "moire-dual",
+      "palette": "forest",
+      "file": "assets/forest/moire-dual.svg"
+    },
+    {
+      "name": "rotated-grid",
+      "palette": "forest",
+      "file": "assets/forest/rotated-grid.svg"
+    },
+    {
+      "name": "interlace",
+      "palette": "forest",
+      "file": "assets/forest/interlace.svg"
+    },
+    {
+      "name": "broken-ring",
+      "palette": "forest",
+      "file": "assets/forest/broken-ring.svg"
+    },
+    {
+      "name": "bar-code",
+      "palette": "forest",
+      "file": "assets/forest/bar-code.svg"
+    },
+    {
+      "name": "folded-ribbon",
+      "palette": "forest",
+      "file": "assets/forest/folded-ribbon.svg"
+    },
+    {
+      "name": "cut-disc",
+      "palette": "forest",
+      "file": "assets/forest/cut-disc.svg"
+    },
+    {
+      "name": "diagonal-window",
+      "palette": "forest",
+      "file": "assets/forest/diagonal-window.svg"
+    },
+    {
+      "name": "stacked-arcs",
+      "palette": "forest",
+      "file": "assets/forest/stacked-arcs.svg"
+    },
+    {
+      "name": "offset-cross",
+      "palette": "forest",
+      "file": "assets/forest/offset-cross.svg"
+    },
+    {
+      "name": "corner-field",
+      "palette": "forest",
+      "file": "assets/forest/corner-field.svg"
+    },
+    {
+      "name": "radial-sector",
+      "palette": "forest",
+      "file": "assets/forest/radial-sector.svg"
+    },
+    {
+      "name": "disc",
+      "palette": "ocean",
+      "file": "assets/ocean/disc.svg"
+    },
+    {
+      "name": "ring",
+      "palette": "ocean",
+      "file": "assets/ocean/ring.svg"
+    },
+    {
+      "name": "concentric",
+      "palette": "ocean",
+      "file": "assets/ocean/concentric.svg"
+    },
+    {
+      "name": "orbit",
+      "palette": "ocean",
+      "file": "assets/ocean/orbit.svg"
+    },
+    {
+      "name": "quarter-circle",
+      "palette": "ocean",
+      "file": "assets/ocean/quarter-circle.svg"
+    },
+    {
+      "name": "semicircle",
+      "palette": "ocean",
+      "file": "assets/ocean/semicircle.svg"
+    },
+    {
+      "name": "split-disc",
+      "palette": "ocean",
+      "file": "assets/ocean/split-disc.svg"
+    },
+    {
+      "name": "offset-discs",
+      "palette": "ocean",
+      "file": "assets/ocean/offset-discs.svg"
+    },
+    {
+      "name": "diagonal-bars",
+      "palette": "ocean",
+      "file": "assets/ocean/diagonal-bars.svg"
+    },
+    {
+      "name": "parallel-lines",
+      "palette": "ocean",
+      "file": "assets/ocean/parallel-lines.svg"
+    },
+    {
+      "name": "vertical-bars",
+      "palette": "ocean",
+      "file": "assets/ocean/vertical-bars.svg"
+    },
+    {
+      "name": "cross-grid",
+      "palette": "ocean",
+      "file": "assets/ocean/cross-grid.svg"
+    },
+    {
+      "name": "dot-matrix",
+      "palette": "ocean",
+      "file": "assets/ocean/dot-matrix.svg"
+    },
+    {
+      "name": "halftone",
+      "palette": "ocean",
+      "file": "assets/ocean/halftone.svg"
+    },
+    {
+      "name": "checkerboard",
+      "palette": "ocean",
+      "file": "assets/ocean/checkerboard.svg"
+    },
+    {
+      "name": "modular-grid",
+      "palette": "ocean",
+      "file": "assets/ocean/modular-grid.svg"
+    },
+    {
+      "name": "step-blocks",
+      "palette": "ocean",
+      "file": "assets/ocean/step-blocks.svg"
+    },
+    {
+      "name": "staircase",
+      "palette": "ocean",
+      "file": "assets/ocean/staircase.svg"
+    },
+    {
+      "name": "nested-squares",
+      "palette": "ocean",
+      "file": "assets/ocean/nested-squares.svg"
+    },
+    {
+      "name": "offset-squares",
+      "palette": "ocean",
+      "file": "assets/ocean/offset-squares.svg"
+    },
+    {
+      "name": "triangle",
+      "palette": "ocean",
+      "file": "assets/ocean/triangle.svg"
+    },
+    {
+      "name": "triangle-grid",
+      "palette": "ocean",
+      "file": "assets/ocean/triangle-grid.svg"
+    },
+    {
+      "name": "chevrons",
+      "palette": "ocean",
+      "file": "assets/ocean/chevrons.svg"
+    },
+    {
+      "name": "arrow",
+      "palette": "ocean",
+      "file": "assets/ocean/arrow.svg"
+    },
+    {
+      "name": "cross",
+      "palette": "ocean",
+      "file": "assets/ocean/cross.svg"
+    },
+    {
+      "name": "corner-brackets",
+      "palette": "ocean",
+      "file": "assets/ocean/corner-brackets.svg"
+    },
+    {
+      "name": "rule-stack",
+      "palette": "ocean",
+      "file": "assets/ocean/rule-stack.svg"
+    },
+    {
+      "name": "baseline-grid",
+      "palette": "ocean",
+      "file": "assets/ocean/baseline-grid.svg"
+    },
+    {
+      "name": "radial-lines",
+      "palette": "ocean",
+      "file": "assets/ocean/radial-lines.svg"
+    },
+    {
+      "name": "fan",
+      "palette": "ocean",
+      "file": "assets/ocean/fan.svg"
+    },
+    {
+      "name": "wave-lines",
+      "palette": "ocean",
+      "file": "assets/ocean/wave-lines.svg"
+    },
+    {
+      "name": "sine-wave",
+      "palette": "ocean",
+      "file": "assets/ocean/sine-wave.svg"
+    },
+    {
+      "name": "ratio-blocks",
+      "palette": "ocean",
+      "file": "assets/ocean/ratio-blocks.svg"
+    },
+    {
+      "name": "column-chart",
+      "palette": "ocean",
+      "file": "assets/ocean/column-chart.svg"
+    },
+    {
+      "name": "diagonal-field",
+      "palette": "ocean",
+      "file": "assets/ocean/diagonal-field.svg"
+    },
+    {
+      "name": "registration",
+      "palette": "ocean",
+      "file": "assets/ocean/registration.svg"
+    },
+    {
+      "name": "moire-dual",
+      "palette": "ocean",
+      "file": "assets/ocean/moire-dual.svg"
+    },
+    {
+      "name": "rotated-grid",
+      "palette": "ocean",
+      "file": "assets/ocean/rotated-grid.svg"
+    },
+    {
+      "name": "interlace",
+      "palette": "ocean",
+      "file": "assets/ocean/interlace.svg"
+    },
+    {
+      "name": "broken-ring",
+      "palette": "ocean",
+      "file": "assets/ocean/broken-ring.svg"
+    },
+    {
+      "name": "bar-code",
+      "palette": "ocean",
+      "file": "assets/ocean/bar-code.svg"
+    },
+    {
+      "name": "folded-ribbon",
+      "palette": "ocean",
+      "file": "assets/ocean/folded-ribbon.svg"
+    },
+    {
+      "name": "cut-disc",
+      "palette": "ocean",
+      "file": "assets/ocean/cut-disc.svg"
+    },
+    {
+      "name": "diagonal-window",
+      "palette": "ocean",
+      "file": "assets/ocean/diagonal-window.svg"
+    },
+    {
+      "name": "stacked-arcs",
+      "palette": "ocean",
+      "file": "assets/ocean/stacked-arcs.svg"
+    },
+    {
+      "name": "offset-cross",
+      "palette": "ocean",
+      "file": "assets/ocean/offset-cross.svg"
+    },
+    {
+      "name": "corner-field",
+      "palette": "ocean",
+      "file": "assets/ocean/corner-field.svg"
+    },
+    {
+      "name": "radial-sector",
+      "palette": "ocean",
+      "file": "assets/ocean/radial-sector.svg"
+    },
+    {
+      "name": "disc",
+      "palette": "burgundy",
+      "file": "assets/burgundy/disc.svg"
+    },
+    {
+      "name": "ring",
+      "palette": "burgundy",
+      "file": "assets/burgundy/ring.svg"
+    },
+    {
+      "name": "concentric",
+      "palette": "burgundy",
+      "file": "assets/burgundy/concentric.svg"
+    },
+    {
+      "name": "orbit",
+      "palette": "burgundy",
+      "file": "assets/burgundy/orbit.svg"
+    },
+    {
+      "name": "quarter-circle",
+      "palette": "burgundy",
+      "file": "assets/burgundy/quarter-circle.svg"
+    },
+    {
+      "name": "semicircle",
+      "palette": "burgundy",
+      "file": "assets/burgundy/semicircle.svg"
+    },
+    {
+      "name": "split-disc",
+      "palette": "burgundy",
+      "file": "assets/burgundy/split-disc.svg"
+    },
+    {
+      "name": "offset-discs",
+      "palette": "burgundy",
+      "file": "assets/burgundy/offset-discs.svg"
+    },
+    {
+      "name": "diagonal-bars",
+      "palette": "burgundy",
+      "file": "assets/burgundy/diagonal-bars.svg"
+    },
+    {
+      "name": "parallel-lines",
+      "palette": "burgundy",
+      "file": "assets/burgundy/parallel-lines.svg"
+    },
+    {
+      "name": "vertical-bars",
+      "palette": "burgundy",
+      "file": "assets/burgundy/vertical-bars.svg"
+    },
+    {
+      "name": "cross-grid",
+      "palette": "burgundy",
+      "file": "assets/burgundy/cross-grid.svg"
+    },
+    {
+      "name": "dot-matrix",
+      "palette": "burgundy",
+      "file": "assets/burgundy/dot-matrix.svg"
+    },
+    {
+      "name": "halftone",
+      "palette": "burgundy",
+      "file": "assets/burgundy/halftone.svg"
+    },
+    {
+      "name": "checkerboard",
+      "palette": "burgundy",
+      "file": "assets/burgundy/checkerboard.svg"
+    },
+    {
+      "name": "modular-grid",
+      "palette": "burgundy",
+      "file": "assets/burgundy/modular-grid.svg"
+    },
+    {
+      "name": "step-blocks",
+      "palette": "burgundy",
+      "file": "assets/burgundy/step-blocks.svg"
+    },
+    {
+      "name": "staircase",
+      "palette": "burgundy",
+      "file": "assets/burgundy/staircase.svg"
+    },
+    {
+      "name": "nested-squares",
+      "palette": "burgundy",
+      "file": "assets/burgundy/nested-squares.svg"
+    },
+    {
+      "name": "offset-squares",
+      "palette": "burgundy",
+      "file": "assets/burgundy/offset-squares.svg"
+    },
+    {
+      "name": "triangle",
+      "palette": "burgundy",
+      "file": "assets/burgundy/triangle.svg"
+    },
+    {
+      "name": "triangle-grid",
+      "palette": "burgundy",
+      "file": "assets/burgundy/triangle-grid.svg"
+    },
+    {
+      "name": "chevrons",
+      "palette": "burgundy",
+      "file": "assets/burgundy/chevrons.svg"
+    },
+    {
+      "name": "arrow",
+      "palette": "burgundy",
+      "file": "assets/burgundy/arrow.svg"
+    },
+    {
+      "name": "cross",
+      "palette": "burgundy",
+      "file": "assets/burgundy/cross.svg"
+    },
+    {
+      "name": "corner-brackets",
+      "palette": "burgundy",
+      "file": "assets/burgundy/corner-brackets.svg"
+    },
+    {
+      "name": "rule-stack",
+      "palette": "burgundy",
+      "file": "assets/burgundy/rule-stack.svg"
+    },
+    {
+      "name": "baseline-grid",
+      "palette": "burgundy",
+      "file": "assets/burgundy/baseline-grid.svg"
+    },
+    {
+      "name": "radial-lines",
+      "palette": "burgundy",
+      "file": "assets/burgundy/radial-lines.svg"
+    },
+    {
+      "name": "fan",
+      "palette": "burgundy",
+      "file": "assets/burgundy/fan.svg"
+    },
+    {
+      "name": "wave-lines",
+      "palette": "burgundy",
+      "file": "assets/burgundy/wave-lines.svg"
+    },
+    {
+      "name": "sine-wave",
+      "palette": "burgundy",
+      "file": "assets/burgundy/sine-wave.svg"
+    },
+    {
+      "name": "ratio-blocks",
+      "palette": "burgundy",
+      "file": "assets/burgundy/ratio-blocks.svg"
+    },
+    {
+      "name": "column-chart",
+      "palette": "burgundy",
+      "file": "assets/burgundy/column-chart.svg"
+    },
+    {
+      "name": "diagonal-field",
+      "palette": "burgundy",
+      "file": "assets/burgundy/diagonal-field.svg"
+    },
+    {
+      "name": "registration",
+      "palette": "burgundy",
+      "file": "assets/burgundy/registration.svg"
+    },
+    {
+      "name": "moire-dual",
+      "palette": "burgundy",
+      "file": "assets/burgundy/moire-dual.svg"
+    },
+    {
+      "name": "rotated-grid",
+      "palette": "burgundy",
+      "file": "assets/burgundy/rotated-grid.svg"
+    },
+    {
+      "name": "interlace",
+      "palette": "burgundy",
+      "file": "assets/burgundy/interlace.svg"
+    },
+    {
+      "name": "broken-ring",
+      "palette": "burgundy",
+      "file": "assets/burgundy/broken-ring.svg"
+    },
+    {
+      "name": "bar-code",
+      "palette": "burgundy",
+      "file": "assets/burgundy/bar-code.svg"
+    },
+    {
+      "name": "folded-ribbon",
+      "palette": "burgundy",
+      "file": "assets/burgundy/folded-ribbon.svg"
+    },
+    {
+      "name": "cut-disc",
+      "palette": "burgundy",
+      "file": "assets/burgundy/cut-disc.svg"
+    },
+    {
+      "name": "diagonal-window",
+      "palette": "burgundy",
+      "file": "assets/burgundy/diagonal-window.svg"
+    },
+    {
+      "name": "stacked-arcs",
+      "palette": "burgundy",
+      "file": "assets/burgundy/stacked-arcs.svg"
+    },
+    {
+      "name": "offset-cross",
+      "palette": "burgundy",
+      "file": "assets/burgundy/offset-cross.svg"
+    },
+    {
+      "name": "corner-field",
+      "palette": "burgundy",
+      "file": "assets/burgundy/corner-field.svg"
+    },
+    {
+      "name": "radial-sector",
+      "palette": "burgundy",
+      "file": "assets/burgundy/radial-sector.svg"
+    },
+    {
+      "name": "disc",
+      "palette": "steel",
+      "file": "assets/steel/disc.svg"
+    },
+    {
+      "name": "ring",
+      "palette": "steel",
+      "file": "assets/steel/ring.svg"
+    },
+    {
+      "name": "concentric",
+      "palette": "steel",
+      "file": "assets/steel/concentric.svg"
+    },
+    {
+      "name": "orbit",
+      "palette": "steel",
+      "file": "assets/steel/orbit.svg"
+    },
+    {
+      "name": "quarter-circle",
+      "palette": "steel",
+      "file": "assets/steel/quarter-circle.svg"
+    },
+    {
+      "name": "semicircle",
+      "palette": "steel",
+      "file": "assets/steel/semicircle.svg"
+    },
+    {
+      "name": "split-disc",
+      "palette": "steel",
+      "file": "assets/steel/split-disc.svg"
+    },
+    {
+      "name": "offset-discs",
+      "palette": "steel",
+      "file": "assets/steel/offset-discs.svg"
+    },
+    {
+      "name": "diagonal-bars",
+      "palette": "steel",
+      "file": "assets/steel/diagonal-bars.svg"
+    },
+    {
+      "name": "parallel-lines",
+      "palette": "steel",
+      "file": "assets/steel/parallel-lines.svg"
+    },
+    {
+      "name": "vertical-bars",
+      "palette": "steel",
+      "file": "assets/steel/vertical-bars.svg"
+    },
+    {
+      "name": "cross-grid",
+      "palette": "steel",
+      "file": "assets/steel/cross-grid.svg"
+    },
+    {
+      "name": "dot-matrix",
+      "palette": "steel",
+      "file": "assets/steel/dot-matrix.svg"
+    },
+    {
+      "name": "halftone",
+      "palette": "steel",
+      "file": "assets/steel/halftone.svg"
+    },
+    {
+      "name": "checkerboard",
+      "palette": "steel",
+      "file": "assets/steel/checkerboard.svg"
+    },
+    {
+      "name": "modular-grid",
+      "palette": "steel",
+      "file": "assets/steel/modular-grid.svg"
+    },
+    {
+      "name": "step-blocks",
+      "palette": "steel",
+      "file": "assets/steel/step-blocks.svg"
+    },
+    {
+      "name": "staircase",
+      "palette": "steel",
+      "file": "assets/steel/staircase.svg"
+    },
+    {
+      "name": "nested-squares",
+      "palette": "steel",
+      "file": "assets/steel/nested-squares.svg"
+    },
+    {
+      "name": "offset-squares",
+      "palette": "steel",
+      "file": "assets/steel/offset-squares.svg"
+    },
+    {
+      "name": "triangle",
+      "palette": "steel",
+      "file": "assets/steel/triangle.svg"
+    },
+    {
+      "name": "triangle-grid",
+      "palette": "steel",
+      "file": "assets/steel/triangle-grid.svg"
+    },
+    {
+      "name": "chevrons",
+      "palette": "steel",
+      "file": "assets/steel/chevrons.svg"
+    },
+    {
+      "name": "arrow",
+      "palette": "steel",
+      "file": "assets/steel/arrow.svg"
+    },
+    {
+      "name": "cross",
+      "palette": "steel",
+      "file": "assets/steel/cross.svg"
+    },
+    {
+      "name": "corner-brackets",
+      "palette": "steel",
+      "file": "assets/steel/corner-brackets.svg"
+    },
+    {
+      "name": "rule-stack",
+      "palette": "steel",
+      "file": "assets/steel/rule-stack.svg"
+    },
+    {
+      "name": "baseline-grid",
+      "palette": "steel",
+      "file": "assets/steel/baseline-grid.svg"
+    },
+    {
+      "name": "radial-lines",
+      "palette": "steel",
+      "file": "assets/steel/radial-lines.svg"
+    },
+    {
+      "name": "fan",
+      "palette": "steel",
+      "file": "assets/steel/fan.svg"
+    },
+    {
+      "name": "wave-lines",
+      "palette": "steel",
+      "file": "assets/steel/wave-lines.svg"
+    },
+    {
+      "name": "sine-wave",
+      "palette": "steel",
+      "file": "assets/steel/sine-wave.svg"
+    },
+    {
+      "name": "ratio-blocks",
+      "palette": "steel",
+      "file": "assets/steel/ratio-blocks.svg"
+    },
+    {
+      "name": "column-chart",
+      "palette": "steel",
+      "file": "assets/steel/column-chart.svg"
+    },
+    {
+      "name": "diagonal-field",
+      "palette": "steel",
+      "file": "assets/steel/diagonal-field.svg"
+    },
+    {
+      "name": "registration",
+      "palette": "steel",
+      "file": "assets/steel/registration.svg"
+    },
+    {
+      "name": "moire-dual",
+      "palette": "steel",
+      "file": "assets/steel/moire-dual.svg"
+    },
+    {
+      "name": "rotated-grid",
+      "palette": "steel",
+      "file": "assets/steel/rotated-grid.svg"
+    },
+    {
+      "name": "interlace",
+      "palette": "steel",
+      "file": "assets/steel/interlace.svg"
+    },
+    {
+      "name": "broken-ring",
+      "palette": "steel",
+      "file": "assets/steel/broken-ring.svg"
+    },
+    {
+      "name": "bar-code",
+      "palette": "steel",
+      "file": "assets/steel/bar-code.svg"
+    },
+    {
+      "name": "folded-ribbon",
+      "palette": "steel",
+      "file": "assets/steel/folded-ribbon.svg"
+    },
+    {
+      "name": "cut-disc",
+      "palette": "steel",
+      "file": "assets/steel/cut-disc.svg"
+    },
+    {
+      "name": "diagonal-window",
+      "palette": "steel",
+      "file": "assets/steel/diagonal-window.svg"
+    },
+    {
+      "name": "stacked-arcs",
+      "palette": "steel",
+      "file": "assets/steel/stacked-arcs.svg"
+    },
+    {
+      "name": "offset-cross",
+      "palette": "steel",
+      "file": "assets/steel/offset-cross.svg"
+    },
+    {
+      "name": "corner-field",
+      "palette": "steel",
+      "file": "assets/steel/corner-field.svg"
+    },
+    {
+      "name": "radial-sector",
+      "palette": "steel",
+      "file": "assets/steel/radial-sector.svg"
+    },
+    {
+      "name": "disc",
+      "palette": "olive",
+      "file": "assets/olive/disc.svg"
+    },
+    {
+      "name": "ring",
+      "palette": "olive",
+      "file": "assets/olive/ring.svg"
+    },
+    {
+      "name": "concentric",
+      "palette": "olive",
+      "file": "assets/olive/concentric.svg"
+    },
+    {
+      "name": "orbit",
+      "palette": "olive",
+      "file": "assets/olive/orbit.svg"
+    },
+    {
+      "name": "quarter-circle",
+      "palette": "olive",
+      "file": "assets/olive/quarter-circle.svg"
+    },
+    {
+      "name": "semicircle",
+      "palette": "olive",
+      "file": "assets/olive/semicircle.svg"
+    },
+    {
+      "name": "split-disc",
+      "palette": "olive",
+      "file": "assets/olive/split-disc.svg"
+    },
+    {
+      "name": "offset-discs",
+      "palette": "olive",
+      "file": "assets/olive/offset-discs.svg"
+    },
+    {
+      "name": "diagonal-bars",
+      "palette": "olive",
+      "file": "assets/olive/diagonal-bars.svg"
+    },
+    {
+      "name": "parallel-lines",
+      "palette": "olive",
+      "file": "assets/olive/parallel-lines.svg"
+    },
+    {
+      "name": "vertical-bars",
+      "palette": "olive",
+      "file": "assets/olive/vertical-bars.svg"
+    },
+    {
+      "name": "cross-grid",
+      "palette": "olive",
+      "file": "assets/olive/cross-grid.svg"
+    },
+    {
+      "name": "dot-matrix",
+      "palette": "olive",
+      "file": "assets/olive/dot-matrix.svg"
+    },
+    {
+      "name": "halftone",
+      "palette": "olive",
+      "file": "assets/olive/halftone.svg"
+    },
+    {
+      "name": "checkerboard",
+      "palette": "olive",
+      "file": "assets/olive/checkerboard.svg"
+    },
+    {
+      "name": "modular-grid",
+      "palette": "olive",
+      "file": "assets/olive/modular-grid.svg"
+    },
+    {
+      "name": "step-blocks",
+      "palette": "olive",
+      "file": "assets/olive/step-blocks.svg"
+    },
+    {
+      "name": "staircase",
+      "palette": "olive",
+      "file": "assets/olive/staircase.svg"
+    },
+    {
+      "name": "nested-squares",
+      "palette": "olive",
+      "file": "assets/olive/nested-squares.svg"
+    },
+    {
+      "name": "offset-squares",
+      "palette": "olive",
+      "file": "assets/olive/offset-squares.svg"
+    },
+    {
+      "name": "triangle",
+      "palette": "olive",
+      "file": "assets/olive/triangle.svg"
+    },
+    {
+      "name": "triangle-grid",
+      "palette": "olive",
+      "file": "assets/olive/triangle-grid.svg"
+    },
+    {
+      "name": "chevrons",
+      "palette": "olive",
+      "file": "assets/olive/chevrons.svg"
+    },
+    {
+      "name": "arrow",
+      "palette": "olive",
+      "file": "assets/olive/arrow.svg"
+    },
+    {
+      "name": "cross",
+      "palette": "olive",
+      "file": "assets/olive/cross.svg"
+    },
+    {
+      "name": "corner-brackets",
+      "palette": "olive",
+      "file": "assets/olive/corner-brackets.svg"
+    },
+    {
+      "name": "rule-stack",
+      "palette": "olive",
+      "file": "assets/olive/rule-stack.svg"
+    },
+    {
+      "name": "baseline-grid",
+      "palette": "olive",
+      "file": "assets/olive/baseline-grid.svg"
+    },
+    {
+      "name": "radial-lines",
+      "palette": "olive",
+      "file": "assets/olive/radial-lines.svg"
+    },
+    {
+      "name": "fan",
+      "palette": "olive",
+      "file": "assets/olive/fan.svg"
+    },
+    {
+      "name": "wave-lines",
+      "palette": "olive",
+      "file": "assets/olive/wave-lines.svg"
+    },
+    {
+      "name": "sine-wave",
+      "palette": "olive",
+      "file": "assets/olive/sine-wave.svg"
+    },
+    {
+      "name": "ratio-blocks",
+      "palette": "olive",
+      "file": "assets/olive/ratio-blocks.svg"
+    },
+    {
+      "name": "column-chart",
+      "palette": "olive",
+      "file": "assets/olive/column-chart.svg"
+    },
+    {
+      "name": "diagonal-field",
+      "palette": "olive",
+      "file": "assets/olive/diagonal-field.svg"
+    },
+    {
+      "name": "registration",
+      "palette": "olive",
+      "file": "assets/olive/registration.svg"
+    },
+    {
+      "name": "moire-dual",
+      "palette": "olive",
+      "file": "assets/olive/moire-dual.svg"
+    },
+    {
+      "name": "rotated-grid",
+      "palette": "olive",
+      "file": "assets/olive/rotated-grid.svg"
+    },
+    {
+      "name": "interlace",
+      "palette": "olive",
+      "file": "assets/olive/interlace.svg"
+    },
+    {
+      "name": "broken-ring",
+      "palette": "olive",
+      "file": "assets/olive/broken-ring.svg"
+    },
+    {
+      "name": "bar-code",
+      "palette": "olive",
+      "file": "assets/olive/bar-code.svg"
+    },
+    {
+      "name": "folded-ribbon",
+      "palette": "olive",
+      "file": "assets/olive/folded-ribbon.svg"
+    },
+    {
+      "name": "cut-disc",
+      "palette": "olive",
+      "file": "assets/olive/cut-disc.svg"
+    },
+    {
+      "name": "diagonal-window",
+      "palette": "olive",
+      "file": "assets/olive/diagonal-window.svg"
+    },
+    {
+      "name": "stacked-arcs",
+      "palette": "olive",
+      "file": "assets/olive/stacked-arcs.svg"
+    },
+    {
+      "name": "offset-cross",
+      "palette": "olive",
+      "file": "assets/olive/offset-cross.svg"
+    },
+    {
+      "name": "corner-field",
+      "palette": "olive",
+      "file": "assets/olive/corner-field.svg"
+    },
+    {
+      "name": "radial-sector",
+      "palette": "olive",
+      "file": "assets/olive/radial-sector.svg"
+    },
+    {
+      "name": "disc",
+      "palette": "violet",
+      "file": "assets/violet/disc.svg"
+    },
+    {
+      "name": "ring",
+      "palette": "violet",
+      "file": "assets/violet/ring.svg"
+    },
+    {
+      "name": "concentric",
+      "palette": "violet",
+      "file": "assets/violet/concentric.svg"
+    },
+    {
+      "name": "orbit",
+      "palette": "violet",
+      "file": "assets/violet/orbit.svg"
+    },
+    {
+      "name": "quarter-circle",
+      "palette": "violet",
+      "file": "assets/violet/quarter-circle.svg"
+    },
+    {
+      "name": "semicircle",
+      "palette": "violet",
+      "file": "assets/violet/semicircle.svg"
+    },
+    {
+      "name": "split-disc",
+      "palette": "violet",
+      "file": "assets/violet/split-disc.svg"
+    },
+    {
+      "name": "offset-discs",
+      "palette": "violet",
+      "file": "assets/violet/offset-discs.svg"
+    },
+    {
+      "name": "diagonal-bars",
+      "palette": "violet",
+      "file": "assets/violet/diagonal-bars.svg"
+    },
+    {
+      "name": "parallel-lines",
+      "palette": "violet",
+      "file": "assets/violet/parallel-lines.svg"
+    },
+    {
+      "name": "vertical-bars",
+      "palette": "violet",
+      "file": "assets/violet/vertical-bars.svg"
+    },
+    {
+      "name": "cross-grid",
+      "palette": "violet",
+      "file": "assets/violet/cross-grid.svg"
+    },
+    {
+      "name": "dot-matrix",
+      "palette": "violet",
+      "file": "assets/violet/dot-matrix.svg"
+    },
+    {
+      "name": "halftone",
+      "palette": "violet",
+      "file": "assets/violet/halftone.svg"
+    },
+    {
+      "name": "checkerboard",
+      "palette": "violet",
+      "file": "assets/violet/checkerboard.svg"
+    },
+    {
+      "name": "modular-grid",
+      "palette": "violet",
+      "file": "assets/violet/modular-grid.svg"
+    },
+    {
+      "name": "step-blocks",
+      "palette": "violet",
+      "file": "assets/violet/step-blocks.svg"
+    },
+    {
+      "name": "staircase",
+      "palette": "violet",
+      "file": "assets/violet/staircase.svg"
+    },
+    {
+      "name": "nested-squares",
+      "palette": "violet",
+      "file": "assets/violet/nested-squares.svg"
+    },
+    {
+      "name": "offset-squares",
+      "palette": "violet",
+      "file": "assets/violet/offset-squares.svg"
+    },
+    {
+      "name": "triangle",
+      "palette": "violet",
+      "file": "assets/violet/triangle.svg"
+    },
+    {
+      "name": "triangle-grid",
+      "palette": "violet",
+      "file": "assets/violet/triangle-grid.svg"
+    },
+    {
+      "name": "chevrons",
+      "palette": "violet",
+      "file": "assets/violet/chevrons.svg"
+    },
+    {
+      "name": "arrow",
+      "palette": "violet",
+      "file": "assets/violet/arrow.svg"
+    },
+    {
+      "name": "cross",
+      "palette": "violet",
+      "file": "assets/violet/cross.svg"
+    },
+    {
+      "name": "corner-brackets",
+      "palette": "violet",
+      "file": "assets/violet/corner-brackets.svg"
+    },
+    {
+      "name": "rule-stack",
+      "palette": "violet",
+      "file": "assets/violet/rule-stack.svg"
+    },
+    {
+      "name": "baseline-grid",
+      "palette": "violet",
+      "file": "assets/violet/baseline-grid.svg"
+    },
+    {
+      "name": "radial-lines",
+      "palette": "violet",
+      "file": "assets/violet/radial-lines.svg"
+    },
+    {
+      "name": "fan",
+      "palette": "violet",
+      "file": "assets/violet/fan.svg"
+    },
+    {
+      "name": "wave-lines",
+      "palette": "violet",
+      "file": "assets/violet/wave-lines.svg"
+    },
+    {
+      "name": "sine-wave",
+      "palette": "violet",
+      "file": "assets/violet/sine-wave.svg"
+    },
+    {
+      "name": "ratio-blocks",
+      "palette": "violet",
+      "file": "assets/violet/ratio-blocks.svg"
+    },
+    {
+      "name": "column-chart",
+      "palette": "violet",
+      "file": "assets/violet/column-chart.svg"
+    },
+    {
+      "name": "diagonal-field",
+      "palette": "violet",
+      "file": "assets/violet/diagonal-field.svg"
+    },
+    {
+      "name": "registration",
+      "palette": "violet",
+      "file": "assets/violet/registration.svg"
+    },
+    {
+      "name": "moire-dual",
+      "palette": "violet",
+      "file": "assets/violet/moire-dual.svg"
+    },
+    {
+      "name": "rotated-grid",
+      "palette": "violet",
+      "file": "assets/violet/rotated-grid.svg"
+    },
+    {
+      "name": "interlace",
+      "palette": "violet",
+      "file": "assets/violet/interlace.svg"
+    },
+    {
+      "name": "broken-ring",
+      "palette": "violet",
+      "file": "assets/violet/broken-ring.svg"
+    },
+    {
+      "name": "bar-code",
+      "palette": "violet",
+      "file": "assets/violet/bar-code.svg"
+    },
+    {
+      "name": "folded-ribbon",
+      "palette": "violet",
+      "file": "assets/violet/folded-ribbon.svg"
+    },
+    {
+      "name": "cut-disc",
+      "palette": "violet",
+      "file": "assets/violet/cut-disc.svg"
+    },
+    {
+      "name": "diagonal-window",
+      "palette": "violet",
+      "file": "assets/violet/diagonal-window.svg"
+    },
+    {
+      "name": "stacked-arcs",
+      "palette": "violet",
+      "file": "assets/violet/stacked-arcs.svg"
+    },
+    {
+      "name": "offset-cross",
+      "palette": "violet",
+      "file": "assets/violet/offset-cross.svg"
+    },
+    {
+      "name": "corner-field",
+      "palette": "violet",
+      "file": "assets/violet/corner-field.svg"
+    },
+    {
+      "name": "radial-sector",
+      "palette": "violet",
+      "file": "assets/violet/radial-sector.svg"
+    },
+    {
+      "name": "disc",
+      "palette": "teal",
+      "file": "assets/teal/disc.svg"
+    },
+    {
+      "name": "ring",
+      "palette": "teal",
+      "file": "assets/teal/ring.svg"
+    },
+    {
+      "name": "concentric",
+      "palette": "teal",
+      "file": "assets/teal/concentric.svg"
+    },
+    {
+      "name": "orbit",
+      "palette": "teal",
+      "file": "assets/teal/orbit.svg"
+    },
+    {
+      "name": "quarter-circle",
+      "palette": "teal",
+      "file": "assets/teal/quarter-circle.svg"
+    },
+    {
+      "name": "semicircle",
+      "palette": "teal",
+      "file": "assets/teal/semicircle.svg"
+    },
+    {
+      "name": "split-disc",
+      "palette": "teal",
+      "file": "assets/teal/split-disc.svg"
+    },
+    {
+      "name": "offset-discs",
+      "palette": "teal",
+      "file": "assets/teal/offset-discs.svg"
+    },
+    {
+      "name": "diagonal-bars",
+      "palette": "teal",
+      "file": "assets/teal/diagonal-bars.svg"
+    },
+    {
+      "name": "parallel-lines",
+      "palette": "teal",
+      "file": "assets/teal/parallel-lines.svg"
+    },
+    {
+      "name": "vertical-bars",
+      "palette": "teal",
+      "file": "assets/teal/vertical-bars.svg"
+    },
+    {
+      "name": "cross-grid",
+      "palette": "teal",
+      "file": "assets/teal/cross-grid.svg"
+    },
+    {
+      "name": "dot-matrix",
+      "palette": "teal",
+      "file": "assets/teal/dot-matrix.svg"
+    },
+    {
+      "name": "halftone",
+      "palette": "teal",
+      "file": "assets/teal/halftone.svg"
+    },
+    {
+      "name": "checkerboard",
+      "palette": "teal",
+      "file": "assets/teal/checkerboard.svg"
+    },
+    {
+      "name": "modular-grid",
+      "palette": "teal",
+      "file": "assets/teal/modular-grid.svg"
+    },
+    {
+      "name": "step-blocks",
+      "palette": "teal",
+      "file": "assets/teal/step-blocks.svg"
+    },
+    {
+      "name": "staircase",
+      "palette": "teal",
+      "file": "assets/teal/staircase.svg"
+    },
+    {
+      "name": "nested-squares",
+      "palette": "teal",
+      "file": "assets/teal/nested-squares.svg"
+    },
+    {
+      "name": "offset-squares",
+      "palette": "teal",
+      "file": "assets/teal/offset-squares.svg"
+    },
+    {
+      "name": "triangle",
+      "palette": "teal",
+      "file": "assets/teal/triangle.svg"
+    },
+    {
+      "name": "triangle-grid",
+      "palette": "teal",
+      "file": "assets/teal/triangle-grid.svg"
+    },
+    {
+      "name": "chevrons",
+      "palette": "teal",
+      "file": "assets/teal/chevrons.svg"
+    },
+    {
+      "name": "arrow",
+      "palette": "teal",
+      "file": "assets/teal/arrow.svg"
+    },
+    {
+      "name": "cross",
+      "palette": "teal",
+      "file": "assets/teal/cross.svg"
+    },
+    {
+      "name": "corner-brackets",
+      "palette": "teal",
+      "file": "assets/teal/corner-brackets.svg"
+    },
+    {
+      "name": "rule-stack",
+      "palette": "teal",
+      "file": "assets/teal/rule-stack.svg"
+    },
+    {
+      "name": "baseline-grid",
+      "palette": "teal",
+      "file": "assets/teal/baseline-grid.svg"
+    },
+    {
+      "name": "radial-lines",
+      "palette": "teal",
+      "file": "assets/teal/radial-lines.svg"
+    },
+    {
+      "name": "fan",
+      "palette": "teal",
+      "file": "assets/teal/fan.svg"
+    },
+    {
+      "name": "wave-lines",
+      "palette": "teal",
+      "file": "assets/teal/wave-lines.svg"
+    },
+    {
+      "name": "sine-wave",
+      "palette": "teal",
+      "file": "assets/teal/sine-wave.svg"
+    },
+    {
+      "name": "ratio-blocks",
+      "palette": "teal",
+      "file": "assets/teal/ratio-blocks.svg"
+    },
+    {
+      "name": "column-chart",
+      "palette": "teal",
+      "file": "assets/teal/column-chart.svg"
+    },
+    {
+      "name": "diagonal-field",
+      "palette": "teal",
+      "file": "assets/teal/diagonal-field.svg"
+    },
+    {
+      "name": "registration",
+      "palette": "teal",
+      "file": "assets/teal/registration.svg"
+    },
+    {
+      "name": "moire-dual",
+      "palette": "teal",
+      "file": "assets/teal/moire-dual.svg"
+    },
+    {
+      "name": "rotated-grid",
+      "palette": "teal",
+      "file": "assets/teal/rotated-grid.svg"
+    },
+    {
+      "name": "interlace",
+      "palette": "teal",
+      "file": "assets/teal/interlace.svg"
+    },
+    {
+      "name": "broken-ring",
+      "palette": "teal",
+      "file": "assets/teal/broken-ring.svg"
+    },
+    {
+      "name": "bar-code",
+      "palette": "teal",
+      "file": "assets/teal/bar-code.svg"
+    },
+    {
+      "name": "folded-ribbon",
+      "palette": "teal",
+      "file": "assets/teal/folded-ribbon.svg"
+    },
+    {
+      "name": "cut-disc",
+      "palette": "teal",
+      "file": "assets/teal/cut-disc.svg"
+    },
+    {
+      "name": "diagonal-window",
+      "palette": "teal",
+      "file": "assets/teal/diagonal-window.svg"
+    },
+    {
+      "name": "stacked-arcs",
+      "palette": "teal",
+      "file": "assets/teal/stacked-arcs.svg"
+    },
+    {
+      "name": "offset-cross",
+      "palette": "teal",
+      "file": "assets/teal/offset-cross.svg"
+    },
+    {
+      "name": "corner-field",
+      "palette": "teal",
+      "file": "assets/teal/corner-field.svg"
+    },
+    {
+      "name": "radial-sector",
+      "palette": "teal",
+      "file": "assets/teal/radial-sector.svg"
+    }
+  ],
+  "compositions": [
+    {
+      "name": "type-grid",
+      "label": "Focal Point",
+      "palette": "heritage",
+      "file": "compositions/heritage/type-grid.svg"
+    },
+    {
+      "name": "radial-rhythm",
+      "label": "Paper Architecture",
+      "palette": "heritage",
+      "file": "compositions/heritage/radial-rhythm.svg"
+    },
+    {
+      "name": "diagonal-system",
+      "label": "Fold / Reveal",
+      "palette": "heritage",
+      "file": "compositions/heritage/diagonal-system.svg"
+    },
+    {
+      "name": "modular-index",
+      "label": "Sentence Anatomy",
+      "palette": "heritage",
+      "file": "compositions/heritage/modular-index.svg"
+    },
+    {
+      "name": "signal-blue",
+      "label": "Atlantic Window",
+      "palette": "heritage",
+      "file": "compositions/heritage/signal-blue.svg"
+    },
+    {
+      "name": "editorial-ratio",
+      "label": "Quiet Monument",
+      "palette": "heritage",
+      "file": "compositions/heritage/editorial-ratio.svg"
+    },
+    {
+      "name": "kinetic-type",
+      "label": "Common Ground",
+      "palette": "heritage",
+      "file": "compositions/heritage/kinetic-type.svg"
+    },
+    {
+      "name": "vertical-axis",
+      "label": "Margin Notes",
+      "palette": "heritage",
+      "file": "compositions/heritage/vertical-axis.svg"
+    },
+    {
+      "name": "split-spectrum",
+      "label": "Transparent Thought",
+      "palette": "heritage",
+      "file": "compositions/heritage/split-spectrum.svg"
+    },
+    {
+      "name": "concrete-poetry",
+      "label": "A Clear Route",
+      "palette": "heritage",
+      "file": "compositions/heritage/concrete-poetry.svg"
+    },
+    {
+      "name": "orbit-index",
+      "label": "Night Study",
+      "palette": "heritage",
+      "file": "compositions/heritage/orbit-index.svg"
+    },
+    {
+      "name": "deconstructed-grid",
+      "label": "Cut / Compose",
+      "palette": "heritage",
+      "file": "compositions/heritage/deconstructed-grid.svg"
+    },
+    {
+      "name": "type-grid",
+      "label": "Focal Point",
+      "palette": "black",
+      "file": "compositions/black/type-grid.svg"
+    },
+    {
+      "name": "radial-rhythm",
+      "label": "Paper Architecture",
+      "palette": "black",
+      "file": "compositions/black/radial-rhythm.svg"
+    },
+    {
+      "name": "diagonal-system",
+      "label": "Fold / Reveal",
+      "palette": "black",
+      "file": "compositions/black/diagonal-system.svg"
+    },
+    {
+      "name": "modular-index",
+      "label": "Sentence Anatomy",
+      "palette": "black",
+      "file": "compositions/black/modular-index.svg"
+    },
+    {
+      "name": "signal-blue",
+      "label": "Atlantic Window",
+      "palette": "black",
+      "file": "compositions/black/signal-blue.svg"
+    },
+    {
+      "name": "editorial-ratio",
+      "label": "Quiet Monument",
+      "palette": "black",
+      "file": "compositions/black/editorial-ratio.svg"
+    },
+    {
+      "name": "kinetic-type",
+      "label": "Common Ground",
+      "palette": "black",
+      "file": "compositions/black/kinetic-type.svg"
+    },
+    {
+      "name": "vertical-axis",
+      "label": "Margin Notes",
+      "palette": "black",
+      "file": "compositions/black/vertical-axis.svg"
+    },
+    {
+      "name": "split-spectrum",
+      "label": "Transparent Thought",
+      "palette": "black",
+      "file": "compositions/black/split-spectrum.svg"
+    },
+    {
+      "name": "concrete-poetry",
+      "label": "A Clear Route",
+      "palette": "black",
+      "file": "compositions/black/concrete-poetry.svg"
+    },
+    {
+      "name": "orbit-index",
+      "label": "Night Study",
+      "palette": "black",
+      "file": "compositions/black/orbit-index.svg"
+    },
+    {
+      "name": "deconstructed-grid",
+      "label": "Cut / Compose",
+      "palette": "black",
+      "file": "compositions/black/deconstructed-grid.svg"
+    },
+    {
+      "name": "type-grid",
+      "label": "Focal Point",
+      "palette": "orange",
+      "file": "compositions/orange/type-grid.svg"
+    },
+    {
+      "name": "radial-rhythm",
+      "label": "Paper Architecture",
+      "palette": "orange",
+      "file": "compositions/orange/radial-rhythm.svg"
+    },
+    {
+      "name": "diagonal-system",
+      "label": "Fold / Reveal",
+      "palette": "orange",
+      "file": "compositions/orange/diagonal-system.svg"
+    },
+    {
+      "name": "modular-index",
+      "label": "Sentence Anatomy",
+      "palette": "orange",
+      "file": "compositions/orange/modular-index.svg"
+    },
+    {
+      "name": "signal-blue",
+      "label": "Atlantic Window",
+      "palette": "orange",
+      "file": "compositions/orange/signal-blue.svg"
+    },
+    {
+      "name": "editorial-ratio",
+      "label": "Quiet Monument",
+      "palette": "orange",
+      "file": "compositions/orange/editorial-ratio.svg"
+    },
+    {
+      "name": "kinetic-type",
+      "label": "Common Ground",
+      "palette": "orange",
+      "file": "compositions/orange/kinetic-type.svg"
+    },
+    {
+      "name": "vertical-axis",
+      "label": "Margin Notes",
+      "palette": "orange",
+      "file": "compositions/orange/vertical-axis.svg"
+    },
+    {
+      "name": "split-spectrum",
+      "label": "Transparent Thought",
+      "palette": "orange",
+      "file": "compositions/orange/split-spectrum.svg"
+    },
+    {
+      "name": "concrete-poetry",
+      "label": "A Clear Route",
+      "palette": "orange",
+      "file": "compositions/orange/concrete-poetry.svg"
+    },
+    {
+      "name": "orbit-index",
+      "label": "Night Study",
+      "palette": "orange",
+      "file": "compositions/orange/orbit-index.svg"
+    },
+    {
+      "name": "deconstructed-grid",
+      "label": "Cut / Compose",
+      "palette": "orange",
+      "file": "compositions/orange/deconstructed-grid.svg"
+    },
+    {
+      "name": "type-grid",
+      "label": "Focal Point",
+      "palette": "yellow",
+      "file": "compositions/yellow/type-grid.svg"
+    },
+    {
+      "name": "radial-rhythm",
+      "label": "Paper Architecture",
+      "palette": "yellow",
+      "file": "compositions/yellow/radial-rhythm.svg"
+    },
+    {
+      "name": "diagonal-system",
+      "label": "Fold / Reveal",
+      "palette": "yellow",
+      "file": "compositions/yellow/diagonal-system.svg"
+    },
+    {
+      "name": "modular-index",
+      "label": "Sentence Anatomy",
+      "palette": "yellow",
+      "file": "compositions/yellow/modular-index.svg"
+    },
+    {
+      "name": "signal-blue",
+      "label": "Atlantic Window",
+      "palette": "yellow",
+      "file": "compositions/yellow/signal-blue.svg"
+    },
+    {
+      "name": "editorial-ratio",
+      "label": "Quiet Monument",
+      "palette": "yellow",
+      "file": "compositions/yellow/editorial-ratio.svg"
+    },
+    {
+      "name": "kinetic-type",
+      "label": "Common Ground",
+      "palette": "yellow",
+      "file": "compositions/yellow/kinetic-type.svg"
+    },
+    {
+      "name": "vertical-axis",
+      "label": "Margin Notes",
+      "palette": "yellow",
+      "file": "compositions/yellow/vertical-axis.svg"
+    },
+    {
+      "name": "split-spectrum",
+      "label": "Transparent Thought",
+      "palette": "yellow",
+      "file": "compositions/yellow/split-spectrum.svg"
+    },
+    {
+      "name": "concrete-poetry",
+      "label": "A Clear Route",
+      "palette": "yellow",
+      "file": "compositions/yellow/concrete-poetry.svg"
+    },
+    {
+      "name": "orbit-index",
+      "label": "Night Study",
+      "palette": "yellow",
+      "file": "compositions/yellow/orbit-index.svg"
+    },
+    {
+      "name": "deconstructed-grid",
+      "label": "Cut / Compose",
+      "palette": "yellow",
+      "file": "compositions/yellow/deconstructed-grid.svg"
+    },
+    {
+      "name": "type-grid",
+      "label": "Focal Point",
+      "palette": "cobalt",
+      "file": "compositions/cobalt/type-grid.svg"
+    },
+    {
+      "name": "radial-rhythm",
+      "label": "Paper Architecture",
+      "palette": "cobalt",
+      "file": "compositions/cobalt/radial-rhythm.svg"
+    },
+    {
+      "name": "diagonal-system",
+      "label": "Fold / Reveal",
+      "palette": "cobalt",
+      "file": "compositions/cobalt/diagonal-system.svg"
+    },
+    {
+      "name": "modular-index",
+      "label": "Sentence Anatomy",
+      "palette": "cobalt",
+      "file": "compositions/cobalt/modular-index.svg"
+    },
+    {
+      "name": "signal-blue",
+      "label": "Atlantic Window",
+      "palette": "cobalt",
+      "file": "compositions/cobalt/signal-blue.svg"
+    },
+    {
+      "name": "editorial-ratio",
+      "label": "Quiet Monument",
+      "palette": "cobalt",
+      "file": "compositions/cobalt/editorial-ratio.svg"
+    },
+    {
+      "name": "kinetic-type",
+      "label": "Common Ground",
+      "palette": "cobalt",
+      "file": "compositions/cobalt/kinetic-type.svg"
+    },
+    {
+      "name": "vertical-axis",
+      "label": "Margin Notes",
+      "palette": "cobalt",
+      "file": "compositions/cobalt/vertical-axis.svg"
+    },
+    {
+      "name": "split-spectrum",
+      "label": "Transparent Thought",
+      "palette": "cobalt",
+      "file": "compositions/cobalt/split-spectrum.svg"
+    },
+    {
+      "name": "concrete-poetry",
+      "label": "A Clear Route",
+      "palette": "cobalt",
+      "file": "compositions/cobalt/concrete-poetry.svg"
+    },
+    {
+      "name": "orbit-index",
+      "label": "Night Study",
+      "palette": "cobalt",
+      "file": "compositions/cobalt/orbit-index.svg"
+    },
+    {
+      "name": "deconstructed-grid",
+      "label": "Cut / Compose",
+      "palette": "cobalt",
+      "file": "compositions/cobalt/deconstructed-grid.svg"
+    },
+    {
+      "name": "type-grid",
+      "label": "Focal Point",
+      "palette": "forest",
+      "file": "compositions/forest/type-grid.svg"
+    },
+    {
+      "name": "radial-rhythm",
+      "label": "Paper Architecture",
+      "palette": "forest",
+      "file": "compositions/forest/radial-rhythm.svg"
+    },
+    {
+      "name": "diagonal-system",
+      "label": "Fold / Reveal",
+      "palette": "forest",
+      "file": "compositions/forest/diagonal-system.svg"
+    },
+    {
+      "name": "modular-index",
+      "label": "Sentence Anatomy",
+      "palette": "forest",
+      "file": "compositions/forest/modular-index.svg"
+    },
+    {
+      "name": "signal-blue",
+      "label": "Atlantic Window",
+      "palette": "forest",
+      "file": "compositions/forest/signal-blue.svg"
+    },
+    {
+      "name": "editorial-ratio",
+      "label": "Quiet Monument",
+      "palette": "forest",
+      "file": "compositions/forest/editorial-ratio.svg"
+    },
+    {
+      "name": "kinetic-type",
+      "label": "Common Ground",
+      "palette": "forest",
+      "file": "compositions/forest/kinetic-type.svg"
+    },
+    {
+      "name": "vertical-axis",
+      "label": "Margin Notes",
+      "palette": "forest",
+      "file": "compositions/forest/vertical-axis.svg"
+    },
+    {
+      "name": "split-spectrum",
+      "label": "Transparent Thought",
+      "palette": "forest",
+      "file": "compositions/forest/split-spectrum.svg"
+    },
+    {
+      "name": "concrete-poetry",
+      "label": "A Clear Route",
+      "palette": "forest",
+      "file": "compositions/forest/concrete-poetry.svg"
+    },
+    {
+      "name": "orbit-index",
+      "label": "Night Study",
+      "palette": "forest",
+      "file": "compositions/forest/orbit-index.svg"
+    },
+    {
+      "name": "deconstructed-grid",
+      "label": "Cut / Compose",
+      "palette": "forest",
+      "file": "compositions/forest/deconstructed-grid.svg"
+    },
+    {
+      "name": "type-grid",
+      "label": "Focal Point",
+      "palette": "ocean",
+      "file": "compositions/ocean/type-grid.svg"
+    },
+    {
+      "name": "radial-rhythm",
+      "label": "Paper Architecture",
+      "palette": "ocean",
+      "file": "compositions/ocean/radial-rhythm.svg"
+    },
+    {
+      "name": "diagonal-system",
+      "label": "Fold / Reveal",
+      "palette": "ocean",
+      "file": "compositions/ocean/diagonal-system.svg"
+    },
+    {
+      "name": "modular-index",
+      "label": "Sentence Anatomy",
+      "palette": "ocean",
+      "file": "compositions/ocean/modular-index.svg"
+    },
+    {
+      "name": "signal-blue",
+      "label": "Atlantic Window",
+      "palette": "ocean",
+      "file": "compositions/ocean/signal-blue.svg"
+    },
+    {
+      "name": "editorial-ratio",
+      "label": "Quiet Monument",
+      "palette": "ocean",
+      "file": "compositions/ocean/editorial-ratio.svg"
+    },
+    {
+      "name": "kinetic-type",
+      "label": "Common Ground",
+      "palette": "ocean",
+      "file": "compositions/ocean/kinetic-type.svg"
+    },
+    {
+      "name": "vertical-axis",
+      "label": "Margin Notes",
+      "palette": "ocean",
+      "file": "compositions/ocean/vertical-axis.svg"
+    },
+    {
+      "name": "split-spectrum",
+      "label": "Transparent Thought",
+      "palette": "ocean",
+      "file": "compositions/ocean/split-spectrum.svg"
+    },
+    {
+      "name": "concrete-poetry",
+      "label": "A Clear Route",
+      "palette": "ocean",
+      "file": "compositions/ocean/concrete-poetry.svg"
+    },
+    {
+      "name": "orbit-index",
+      "label": "Night Study",
+      "palette": "ocean",
+      "file": "compositions/ocean/orbit-index.svg"
+    },
+    {
+      "name": "deconstructed-grid",
+      "label": "Cut / Compose",
+      "palette": "ocean",
+      "file": "compositions/ocean/deconstructed-grid.svg"
+    },
+    {
+      "name": "type-grid",
+      "label": "Focal Point",
+      "palette": "burgundy",
+      "file": "compositions/burgundy/type-grid.svg"
+    },
+    {
+      "name": "radial-rhythm",
+      "label": "Paper Architecture",
+      "palette": "burgundy",
+      "file": "compositions/burgundy/radial-rhythm.svg"
+    },
+    {
+      "name": "diagonal-system",
+      "label": "Fold / Reveal",
+      "palette": "burgundy",
+      "file": "compositions/burgundy/diagonal-system.svg"
+    },
+    {
+      "name": "modular-index",
+      "label": "Sentence Anatomy",
+      "palette": "burgundy",
+      "file": "compositions/burgundy/modular-index.svg"
+    },
+    {
+      "name": "signal-blue",
+      "label": "Atlantic Window",
+      "palette": "burgundy",
+      "file": "compositions/burgundy/signal-blue.svg"
+    },
+    {
+      "name": "editorial-ratio",
+      "label": "Quiet Monument",
+      "palette": "burgundy",
+      "file": "compositions/burgundy/editorial-ratio.svg"
+    },
+    {
+      "name": "kinetic-type",
+      "label": "Common Ground",
+      "palette": "burgundy",
+      "file": "compositions/burgundy/kinetic-type.svg"
+    },
+    {
+      "name": "vertical-axis",
+      "label": "Margin Notes",
+      "palette": "burgundy",
+      "file": "compositions/burgundy/vertical-axis.svg"
+    },
+    {
+      "name": "split-spectrum",
+      "label": "Transparent Thought",
+      "palette": "burgundy",
+      "file": "compositions/burgundy/split-spectrum.svg"
+    },
+    {
+      "name": "concrete-poetry",
+      "label": "A Clear Route",
+      "palette": "burgundy",
+      "file": "compositions/burgundy/concrete-poetry.svg"
+    },
+    {
+      "name": "orbit-index",
+      "label": "Night Study",
+      "palette": "burgundy",
+      "file": "compositions/burgundy/orbit-index.svg"
+    },
+    {
+      "name": "deconstructed-grid",
+      "label": "Cut / Compose",
+      "palette": "burgundy",
+      "file": "compositions/burgundy/deconstructed-grid.svg"
+    },
+    {
+      "name": "type-grid",
+      "label": "Focal Point",
+      "palette": "steel",
+      "file": "compositions/steel/type-grid.svg"
+    },
+    {
+      "name": "radial-rhythm",
+      "label": "Paper Architecture",
+      "palette": "steel",
+      "file": "compositions/steel/radial-rhythm.svg"
+    },
+    {
+      "name": "diagonal-system",
+      "label": "Fold / Reveal",
+      "palette": "steel",
+      "file": "compositions/steel/diagonal-system.svg"
+    },
+    {
+      "name": "modular-index",
+      "label": "Sentence Anatomy",
+      "palette": "steel",
+      "file": "compositions/steel/modular-index.svg"
+    },
+    {
+      "name": "signal-blue",
+      "label": "Atlantic Window",
+      "palette": "steel",
+      "file": "compositions/steel/signal-blue.svg"
+    },
+    {
+      "name": "editorial-ratio",
+      "label": "Quiet Monument",
+      "palette": "steel",
+      "file": "compositions/steel/editorial-ratio.svg"
+    },
+    {
+      "name": "kinetic-type",
+      "label": "Common Ground",
+      "palette": "steel",
+      "file": "compositions/steel/kinetic-type.svg"
+    },
+    {
+      "name": "vertical-axis",
+      "label": "Margin Notes",
+      "palette": "steel",
+      "file": "compositions/steel/vertical-axis.svg"
+    },
+    {
+      "name": "split-spectrum",
+      "label": "Transparent Thought",
+      "palette": "steel",
+      "file": "compositions/steel/split-spectrum.svg"
+    },
+    {
+      "name": "concrete-poetry",
+      "label": "A Clear Route",
+      "palette": "steel",
+      "file": "compositions/steel/concrete-poetry.svg"
+    },
+    {
+      "name": "orbit-index",
+      "label": "Night Study",
+      "palette": "steel",
+      "file": "compositions/steel/orbit-index.svg"
+    },
+    {
+      "name": "deconstructed-grid",
+      "label": "Cut / Compose",
+      "palette": "steel",
+      "file": "compositions/steel/deconstructed-grid.svg"
+    },
+    {
+      "name": "type-grid",
+      "label": "Focal Point",
+      "palette": "olive",
+      "file": "compositions/olive/type-grid.svg"
+    },
+    {
+      "name": "radial-rhythm",
+      "label": "Paper Architecture",
+      "palette": "olive",
+      "file": "compositions/olive/radial-rhythm.svg"
+    },
+    {
+      "name": "diagonal-system",
+      "label": "Fold / Reveal",
+      "palette": "olive",
+      "file": "compositions/olive/diagonal-system.svg"
+    },
+    {
+      "name": "modular-index",
+      "label": "Sentence Anatomy",
+      "palette": "olive",
+      "file": "compositions/olive/modular-index.svg"
+    },
+    {
+      "name": "signal-blue",
+      "label": "Atlantic Window",
+      "palette": "olive",
+      "file": "compositions/olive/signal-blue.svg"
+    },
+    {
+      "name": "editorial-ratio",
+      "label": "Quiet Monument",
+      "palette": "olive",
+      "file": "compositions/olive/editorial-ratio.svg"
+    },
+    {
+      "name": "kinetic-type",
+      "label": "Common Ground",
+      "palette": "olive",
+      "file": "compositions/olive/kinetic-type.svg"
+    },
+    {
+      "name": "vertical-axis",
+      "label": "Margin Notes",
+      "palette": "olive",
+      "file": "compositions/olive/vertical-axis.svg"
+    },
+    {
+      "name": "split-spectrum",
+      "label": "Transparent Thought",
+      "palette": "olive",
+      "file": "compositions/olive/split-spectrum.svg"
+    },
+    {
+      "name": "concrete-poetry",
+      "label": "A Clear Route",
+      "palette": "olive",
+      "file": "compositions/olive/concrete-poetry.svg"
+    },
+    {
+      "name": "orbit-index",
+      "label": "Night Study",
+      "palette": "olive",
+      "file": "compositions/olive/orbit-index.svg"
+    },
+    {
+      "name": "deconstructed-grid",
+      "label": "Cut / Compose",
+      "palette": "olive",
+      "file": "compositions/olive/deconstructed-grid.svg"
+    },
+    {
+      "name": "type-grid",
+      "label": "Focal Point",
+      "palette": "violet",
+      "file": "compositions/violet/type-grid.svg"
+    },
+    {
+      "name": "radial-rhythm",
+      "label": "Paper Architecture",
+      "palette": "violet",
+      "file": "compositions/violet/radial-rhythm.svg"
+    },
+    {
+      "name": "diagonal-system",
+      "label": "Fold / Reveal",
+      "palette": "violet",
+      "file": "compositions/violet/diagonal-system.svg"
+    },
+    {
+      "name": "modular-index",
+      "label": "Sentence Anatomy",
+      "palette": "violet",
+      "file": "compositions/violet/modular-index.svg"
+    },
+    {
+      "name": "signal-blue",
+      "label": "Atlantic Window",
+      "palette": "violet",
+      "file": "compositions/violet/signal-blue.svg"
+    },
+    {
+      "name": "editorial-ratio",
+      "label": "Quiet Monument",
+      "palette": "violet",
+      "file": "compositions/violet/editorial-ratio.svg"
+    },
+    {
+      "name": "kinetic-type",
+      "label": "Common Ground",
+      "palette": "violet",
+      "file": "compositions/violet/kinetic-type.svg"
+    },
+    {
+      "name": "vertical-axis",
+      "label": "Margin Notes",
+      "palette": "violet",
+      "file": "compositions/violet/vertical-axis.svg"
+    },
+    {
+      "name": "split-spectrum",
+      "label": "Transparent Thought",
+      "palette": "violet",
+      "file": "compositions/violet/split-spectrum.svg"
+    },
+    {
+      "name": "concrete-poetry",
+      "label": "A Clear Route",
+      "palette": "violet",
+      "file": "compositions/violet/concrete-poetry.svg"
+    },
+    {
+      "name": "orbit-index",
+      "label": "Night Study",
+      "palette": "violet",
+      "file": "compositions/violet/orbit-index.svg"
+    },
+    {
+      "name": "deconstructed-grid",
+      "label": "Cut / Compose",
+      "palette": "violet",
+      "file": "compositions/violet/deconstructed-grid.svg"
+    },
+    {
+      "name": "type-grid",
+      "label": "Focal Point",
+      "palette": "teal",
+      "file": "compositions/teal/type-grid.svg"
+    },
+    {
+      "name": "radial-rhythm",
+      "label": "Paper Architecture",
+      "palette": "teal",
+      "file": "compositions/teal/radial-rhythm.svg"
+    },
+    {
+      "name": "diagonal-system",
+      "label": "Fold / Reveal",
+      "palette": "teal",
+      "file": "compositions/teal/diagonal-system.svg"
+    },
+    {
+      "name": "modular-index",
+      "label": "Sentence Anatomy",
+      "palette": "teal",
+      "file": "compositions/teal/modular-index.svg"
+    },
+    {
+      "name": "signal-blue",
+      "label": "Atlantic Window",
+      "palette": "teal",
+      "file": "compositions/teal/signal-blue.svg"
+    },
+    {
+      "name": "editorial-ratio",
+      "label": "Quiet Monument",
+      "palette": "teal",
+      "file": "compositions/teal/editorial-ratio.svg"
+    },
+    {
+      "name": "kinetic-type",
+      "label": "Common Ground",
+      "palette": "teal",
+      "file": "compositions/teal/kinetic-type.svg"
+    },
+    {
+      "name": "vertical-axis",
+      "label": "Margin Notes",
+      "palette": "teal",
+      "file": "compositions/teal/vertical-axis.svg"
+    },
+    {
+      "name": "split-spectrum",
+      "label": "Transparent Thought",
+      "palette": "teal",
+      "file": "compositions/teal/split-spectrum.svg"
+    },
+    {
+      "name": "concrete-poetry",
+      "label": "A Clear Route",
+      "palette": "teal",
+      "file": "compositions/teal/concrete-poetry.svg"
+    },
+    {
+      "name": "orbit-index",
+      "label": "Night Study",
+      "palette": "teal",
+      "file": "compositions/teal/orbit-index.svg"
+    },
+    {
+      "name": "deconstructed-grid",
+      "label": "Cut / Compose",
+      "palette": "teal",
+      "file": "compositions/teal/deconstructed-grid.svg"
+    }
+  ],
+  "templates": [
+    {
+      "style": "type-grid",
+      "kind": "hook",
+      "file": "templates/type-grid-hook.svg"
+    },
+    {
+      "style": "type-grid",
+      "kind": "lesson",
+      "file": "templates/type-grid-lesson.svg"
+    },
+    {
+      "style": "type-grid",
+      "kind": "quiz",
+      "file": "templates/type-grid-quiz.svg"
+    },
+    {
+      "style": "radial-rhythm",
+      "kind": "hook",
+      "file": "templates/radial-rhythm-hook.svg"
+    },
+    {
+      "style": "radial-rhythm",
+      "kind": "lesson",
+      "file": "templates/radial-rhythm-lesson.svg"
+    },
+    {
+      "style": "radial-rhythm",
+      "kind": "quiz",
+      "file": "templates/radial-rhythm-quiz.svg"
+    },
+    {
+      "style": "diagonal-system",
+      "kind": "hook",
+      "file": "templates/diagonal-system-hook.svg"
+    },
+    {
+      "style": "diagonal-system",
+      "kind": "lesson",
+      "file": "templates/diagonal-system-lesson.svg"
+    },
+    {
+      "style": "diagonal-system",
+      "kind": "quiz",
+      "file": "templates/diagonal-system-quiz.svg"
+    },
+    {
+      "style": "modular-index",
+      "kind": "hook",
+      "file": "templates/modular-index-hook.svg"
+    },
+    {
+      "style": "modular-index",
+      "kind": "lesson",
+      "file": "templates/modular-index-lesson.svg"
+    },
+    {
+      "style": "modular-index",
+      "kind": "quiz",
+      "file": "templates/modular-index-quiz.svg"
+    },
+    {
+      "style": "signal-blue",
+      "kind": "hook",
+      "file": "templates/signal-blue-hook.svg"
+    },
+    {
+      "style": "signal-blue",
+      "kind": "lesson",
+      "file": "templates/signal-blue-lesson.svg"
+    },
+    {
+      "style": "signal-blue",
+      "kind": "quiz",
+      "file": "templates/signal-blue-quiz.svg"
+    },
+    {
+      "style": "editorial-ratio",
+      "kind": "hook",
+      "file": "templates/editorial-ratio-hook.svg"
+    },
+    {
+      "style": "editorial-ratio",
+      "kind": "lesson",
+      "file": "templates/editorial-ratio-lesson.svg"
+    },
+    {
+      "style": "editorial-ratio",
+      "kind": "quiz",
+      "file": "templates/editorial-ratio-quiz.svg"
+    },
+    {
+      "style": "kinetic-type",
+      "kind": "hook",
+      "file": "templates/kinetic-type-hook.svg"
+    },
+    {
+      "style": "kinetic-type",
+      "kind": "lesson",
+      "file": "templates/kinetic-type-lesson.svg"
+    },
+    {
+      "style": "kinetic-type",
+      "kind": "quiz",
+      "file": "templates/kinetic-type-quiz.svg"
+    },
+    {
+      "style": "vertical-axis",
+      "kind": "hook",
+      "file": "templates/vertical-axis-hook.svg"
+    },
+    {
+      "style": "vertical-axis",
+      "kind": "lesson",
+      "file": "templates/vertical-axis-lesson.svg"
+    },
+    {
+      "style": "vertical-axis",
+      "kind": "quiz",
+      "file": "templates/vertical-axis-quiz.svg"
+    },
+    {
+      "style": "split-spectrum",
+      "kind": "hook",
+      "file": "templates/split-spectrum-hook.svg"
+    },
+    {
+      "style": "split-spectrum",
+      "kind": "lesson",
+      "file": "templates/split-spectrum-lesson.svg"
+    },
+    {
+      "style": "split-spectrum",
+      "kind": "quiz",
+      "file": "templates/split-spectrum-quiz.svg"
+    },
+    {
+      "style": "concrete-poetry",
+      "kind": "hook",
+      "file": "templates/concrete-poetry-hook.svg"
+    },
+    {
+      "style": "concrete-poetry",
+      "kind": "lesson",
+      "file": "templates/concrete-poetry-lesson.svg"
+    },
+    {
+      "style": "concrete-poetry",
+      "kind": "quiz",
+      "file": "templates/concrete-poetry-quiz.svg"
+    },
+    {
+      "style": "orbit-index",
+      "kind": "hook",
+      "file": "templates/orbit-index-hook.svg"
+    },
+    {
+      "style": "orbit-index",
+      "kind": "lesson",
+      "file": "templates/orbit-index-lesson.svg"
+    },
+    {
+      "style": "orbit-index",
+      "kind": "quiz",
+      "file": "templates/orbit-index-quiz.svg"
+    },
+    {
+      "style": "deconstructed-grid",
+      "kind": "hook",
+      "file": "templates/deconstructed-grid-hook.svg"
+    },
+    {
+      "style": "deconstructed-grid",
+      "kind": "lesson",
+      "file": "templates/deconstructed-grid-lesson.svg"
+    },
+    {
+      "style": "deconstructed-grid",
+      "kind": "quiz",
+      "file": "templates/deconstructed-grid-quiz.svg"
+    }
+  ],
+  "grid": {
+    "canvas": [
+      1080,
+      1920
+    ],
+    "note": "Twelve editorial systems. Restrained palettes, conceptual graphics, larger reading areas."
+  }
+}

@@ -1,0 +1,2868 @@
+{
+  "styles": [
+    {
+      "id": "airwaves",
+      "name": "Analog Airwaves",
+      "palette": "heritage",
+      "tag": "THE LISTENING CLUB",
+      "title": [
+        "Bật lại",
+        "điều hay."
+      ],
+      "desc": "Nhịp tròn của đĩa than, các dải in màu và cụm radio–cassette chồng lớp. Chữ lớn, bố cục lệch trục."
+    },
+    {
+      "id": "cafe-counter",
+      "name": "Corner Café",
+      "palette": "diner",
+      "tag": "WORDS BREWED DAILY",
+      "title": [
+        "Một chút chậm,",
+        "một câu hay."
+      ],
+      "desc": "Biển hiệu cà phê cân xứng, khung kép, đường viền ô cờ và tĩnh vật trên quầy. Kem giấy, xanh mint và đỏ gạch."
+    },
+    {
+      "id": "weekend-drive",
+      "name": "Weekend Drive",
+      "palette": "ocean",
+      "tag": "TAKE THE SCENIC ROUTE",
+      "title": [
+        "Đi một vòng.",
+        "Học một điều."
+      ],
+      "desc": "Áp phích du lịch với mặt trời tia, đường chân trời và xe cổ. Mảng xanh biển lớn tạo chiều sâu cho cảnh."
+    },
+    {
+      "id": "memory-desk",
+      "name": "Memory Desk",
+      "palette": "sepia",
+      "tag": "LETTERS TO TOMORROW",
+      "title": [
+        "Gửi ngày cũ,",
+        "một lời mới."
+      ],
+      "desc": "Bưu thiếp lệch góc, dấu bưu điện, giấy ghi chú và máy đánh chữ. Phân lớp giấy rõ ràng, sắc nâu sepia tiết chế."
+    },
+    {
+      "id": "picture-house",
+      "name": "Picture House",
+      "palette": "ink",
+      "tag": "THE EVERYDAY PICTURE HOUSE",
+      "title": [
+        "Một câu nói.",
+        "Cả thước phim."
+      ],
+      "desc": "Khung phim tối, ô vé, tiêu đề sáng và máy ảnh làm điểm nhấn. Kết hợp đường kẻ mảnh và nhịp lỗ phim."
+    },
+    {
+      "id": "printed-garden",
+      "name": "Heritage Press",
+      "palette": "olive",
+      "tag": "A SMALL COLLECTION OF GOOD WORDS",
+      "title": [
+        "Giữ điều cũ.",
+        "Nói điều hay."
+      ],
+      "desc": "Trang sách in cổ với góc hoa, đường trang trí và huy hiệu trung tâm. Chữ serif, màu rêu và điểm nhấn đồng."
+    }
+  ],
+  "palettes": [
+    {
+      "id": "heritage",
+      "name": "Heritage Red",
+      "cream": "#F2E4C7",
+      "ink": "#302E2A",
+      "accent": "#AB4837",
+      "blue": "#608B91",
+      "muted": "#BAA679"
+    },
+    {
+      "id": "ocean",
+      "name": "Atlantic Blue",
+      "cream": "#F1EAD8",
+      "ink": "#203C4D",
+      "accent": "#AD654D",
+      "blue": "#5A829A",
+      "muted": "#ACBCBD"
+    },
+    {
+      "id": "diner",
+      "name": "Diner Mint",
+      "cream": "#F8ECD4",
+      "ink": "#283E37",
+      "accent": "#B45542",
+      "blue": "#7B9E8A",
+      "muted": "#C7BA8F"
+    },
+    {
+      "id": "mustard",
+      "name": "Golden Hour",
+      "cream": "#F4E5C5",
+      "ink": "#443B2D",
+      "accent": "#B88331",
+      "blue": "#597B7A",
+      "muted": "#C6AF80"
+    },
+    {
+      "id": "rose",
+      "name": "Faded Rose",
+      "cream": "#F3E7DE",
+      "ink": "#503B3E",
+      "accent": "#AD7476",
+      "blue": "#718589",
+      "muted": "#C5AEA5"
+    },
+    {
+      "id": "sepia",
+      "name": "Sepia Archive",
+      "cream": "#EFE0C4",
+      "ink": "#44372B",
+      "accent": "#936141",
+      "blue": "#938D69",
+      "muted": "#BBA380"
+    },
+    {
+      "id": "ink",
+      "name": "Midnight Print",
+      "cream": "#E7E3D5",
+      "ink": "#263444",
+      "accent": "#9E5945",
+      "blue": "#647B90",
+      "muted": "#A7A394"
+    },
+    {
+      "id": "olive",
+      "name": "Olive Press",
+      "cream": "#EEE8D0",
+      "ink": "#333E32",
+      "accent": "#A76842",
+      "blue": "#7F916C",
+      "muted": "#BBB98C"
+    },
+    {
+      "id": "cocoa",
+      "name": "Cocoa & Cream",
+      "cream": "#F4E5D3",
+      "ink": "#48342D",
+      "accent": "#A56D54",
+      "blue": "#7D8D84",
+      "muted": "#B9A18B"
+    },
+    {
+      "id": "peach",
+      "name": "Peach Postcard",
+      "cream": "#F7E9D7",
+      "ink": "#4E4037",
+      "accent": "#BA7E62",
+      "blue": "#7E9E9B",
+      "muted": "#CABA96"
+    },
+    {
+      "id": "slate",
+      "name": "Slate Cinema",
+      "cream": "#E9E7DC",
+      "ink": "#303A40",
+      "accent": "#9D6251",
+      "blue": "#7A9097",
+      "muted": "#AFACA0"
+    },
+    {
+      "id": "burgundy",
+      "name": "Burgundy Club",
+      "cream": "#F0E3CD",
+      "ink": "#453236",
+      "accent": "#8E4850",
+      "blue": "#6F8C85",
+      "muted": "#B3A27C"
+    }
+  ],
+  "assets": [
+    {
+      "name": "radio",
+      "palette": "heritage",
+      "file": "assets/heritage/radio.svg"
+    },
+    {
+      "name": "cassette",
+      "palette": "heritage",
+      "file": "assets/heritage/cassette.svg"
+    },
+    {
+      "name": "vinyl",
+      "palette": "heritage",
+      "file": "assets/heritage/vinyl.svg"
+    },
+    {
+      "name": "turntable",
+      "palette": "heritage",
+      "file": "assets/heritage/turntable.svg"
+    },
+    {
+      "name": "headphones",
+      "palette": "heritage",
+      "file": "assets/heritage/headphones.svg"
+    },
+    {
+      "name": "microphone",
+      "palette": "heritage",
+      "file": "assets/heritage/microphone.svg"
+    },
+    {
+      "name": "camera",
+      "palette": "heritage",
+      "file": "assets/heritage/camera.svg"
+    },
+    {
+      "name": "instant-photo",
+      "palette": "heritage",
+      "file": "assets/heritage/instant-photo.svg"
+    },
+    {
+      "name": "film-strip",
+      "palette": "heritage",
+      "file": "assets/heritage/film-strip.svg"
+    },
+    {
+      "name": "film-reel",
+      "palette": "heritage",
+      "file": "assets/heritage/film-reel.svg"
+    },
+    {
+      "name": "television",
+      "palette": "heritage",
+      "file": "assets/heritage/television.svg"
+    },
+    {
+      "name": "ticket",
+      "palette": "heritage",
+      "file": "assets/heritage/ticket.svg"
+    },
+    {
+      "name": "coffee-cup",
+      "palette": "heritage",
+      "file": "assets/heritage/coffee-cup.svg"
+    },
+    {
+      "name": "coffee-pot",
+      "palette": "heritage",
+      "file": "assets/heritage/coffee-pot.svg"
+    },
+    {
+      "name": "coffee-beans",
+      "palette": "heritage",
+      "file": "assets/heritage/coffee-beans.svg"
+    },
+    {
+      "name": "diner-sign",
+      "palette": "heritage",
+      "file": "assets/heritage/diner-sign.svg"
+    },
+    {
+      "name": "milkshake",
+      "palette": "heritage",
+      "file": "assets/heritage/milkshake.svg"
+    },
+    {
+      "name": "menu-board",
+      "palette": "heritage",
+      "file": "assets/heritage/menu-board.svg"
+    },
+    {
+      "name": "classic-car",
+      "palette": "heritage",
+      "file": "assets/heritage/classic-car.svg"
+    },
+    {
+      "name": "scooter",
+      "palette": "heritage",
+      "file": "assets/heritage/scooter.svg"
+    },
+    {
+      "name": "suitcase",
+      "palette": "heritage",
+      "file": "assets/heritage/suitcase.svg"
+    },
+    {
+      "name": "compass",
+      "palette": "heritage",
+      "file": "assets/heritage/compass.svg"
+    },
+    {
+      "name": "postcard",
+      "palette": "heritage",
+      "file": "assets/heritage/postcard.svg"
+    },
+    {
+      "name": "envelope",
+      "palette": "heritage",
+      "file": "assets/heritage/envelope.svg"
+    },
+    {
+      "name": "typewriter",
+      "palette": "heritage",
+      "file": "assets/heritage/typewriter.svg"
+    },
+    {
+      "name": "rotary-phone",
+      "palette": "heritage",
+      "file": "assets/heritage/rotary-phone.svg"
+    },
+    {
+      "name": "desk-lamp",
+      "palette": "heritage",
+      "file": "assets/heritage/desk-lamp.svg"
+    },
+    {
+      "name": "book-stack",
+      "palette": "heritage",
+      "file": "assets/heritage/book-stack.svg"
+    },
+    {
+      "name": "clock",
+      "palette": "heritage",
+      "file": "assets/heritage/clock.svg"
+    },
+    {
+      "name": "fountain-pen",
+      "palette": "heritage",
+      "file": "assets/heritage/fountain-pen.svg"
+    },
+    {
+      "name": "sunburst",
+      "palette": "heritage",
+      "file": "assets/heritage/sunburst.svg"
+    },
+    {
+      "name": "ornate-frame",
+      "palette": "heritage",
+      "file": "assets/heritage/ornate-frame.svg"
+    },
+    {
+      "name": "ribbon",
+      "palette": "heritage",
+      "file": "assets/heritage/ribbon.svg"
+    },
+    {
+      "name": "star-seal",
+      "palette": "heritage",
+      "file": "assets/heritage/star-seal.svg"
+    },
+    {
+      "name": "floral-corner",
+      "palette": "heritage",
+      "file": "assets/heritage/floral-corner.svg"
+    },
+    {
+      "name": "print-texture",
+      "palette": "heritage",
+      "file": "assets/heritage/print-texture.svg"
+    },
+    {
+      "name": "radio",
+      "palette": "ocean",
+      "file": "assets/ocean/radio.svg"
+    },
+    {
+      "name": "cassette",
+      "palette": "ocean",
+      "file": "assets/ocean/cassette.svg"
+    },
+    {
+      "name": "vinyl",
+      "palette": "ocean",
+      "file": "assets/ocean/vinyl.svg"
+    },
+    {
+      "name": "turntable",
+      "palette": "ocean",
+      "file": "assets/ocean/turntable.svg"
+    },
+    {
+      "name": "headphones",
+      "palette": "ocean",
+      "file": "assets/ocean/headphones.svg"
+    },
+    {
+      "name": "microphone",
+      "palette": "ocean",
+      "file": "assets/ocean/microphone.svg"
+    },
+    {
+      "name": "camera",
+      "palette": "ocean",
+      "file": "assets/ocean/camera.svg"
+    },
+    {
+      "name": "instant-photo",
+      "palette": "ocean",
+      "file": "assets/ocean/instant-photo.svg"
+    },
+    {
+      "name": "film-strip",
+      "palette": "ocean",
+      "file": "assets/ocean/film-strip.svg"
+    },
+    {
+      "name": "film-reel",
+      "palette": "ocean",
+      "file": "assets/ocean/film-reel.svg"
+    },
+    {
+      "name": "television",
+      "palette": "ocean",
+      "file": "assets/ocean/television.svg"
+    },
+    {
+      "name": "ticket",
+      "palette": "ocean",
+      "file": "assets/ocean/ticket.svg"
+    },
+    {
+      "name": "coffee-cup",
+      "palette": "ocean",
+      "file": "assets/ocean/coffee-cup.svg"
+    },
+    {
+      "name": "coffee-pot",
+      "palette": "ocean",
+      "file": "assets/ocean/coffee-pot.svg"
+    },
+    {
+      "name": "coffee-beans",
+      "palette": "ocean",
+      "file": "assets/ocean/coffee-beans.svg"
+    },
+    {
+      "name": "diner-sign",
+      "palette": "ocean",
+      "file": "assets/ocean/diner-sign.svg"
+    },
+    {
+      "name": "milkshake",
+      "palette": "ocean",
+      "file": "assets/ocean/milkshake.svg"
+    },
+    {
+      "name": "menu-board",
+      "palette": "ocean",
+      "file": "assets/ocean/menu-board.svg"
+    },
+    {
+      "name": "classic-car",
+      "palette": "ocean",
+      "file": "assets/ocean/classic-car.svg"
+    },
+    {
+      "name": "scooter",
+      "palette": "ocean",
+      "file": "assets/ocean/scooter.svg"
+    },
+    {
+      "name": "suitcase",
+      "palette": "ocean",
+      "file": "assets/ocean/suitcase.svg"
+    },
+    {
+      "name": "compass",
+      "palette": "ocean",
+      "file": "assets/ocean/compass.svg"
+    },
+    {
+      "name": "postcard",
+      "palette": "ocean",
+      "file": "assets/ocean/postcard.svg"
+    },
+    {
+      "name": "envelope",
+      "palette": "ocean",
+      "file": "assets/ocean/envelope.svg"
+    },
+    {
+      "name": "typewriter",
+      "palette": "ocean",
+      "file": "assets/ocean/typewriter.svg"
+    },
+    {
+      "name": "rotary-phone",
+      "palette": "ocean",
+      "file": "assets/ocean/rotary-phone.svg"
+    },
+    {
+      "name": "desk-lamp",
+      "palette": "ocean",
+      "file": "assets/ocean/desk-lamp.svg"
+    },
+    {
+      "name": "book-stack",
+      "palette": "ocean",
+      "file": "assets/ocean/book-stack.svg"
+    },
+    {
+      "name": "clock",
+      "palette": "ocean",
+      "file": "assets/ocean/clock.svg"
+    },
+    {
+      "name": "fountain-pen",
+      "palette": "ocean",
+      "file": "assets/ocean/fountain-pen.svg"
+    },
+    {
+      "name": "sunburst",
+      "palette": "ocean",
+      "file": "assets/ocean/sunburst.svg"
+    },
+    {
+      "name": "ornate-frame",
+      "palette": "ocean",
+      "file": "assets/ocean/ornate-frame.svg"
+    },
+    {
+      "name": "ribbon",
+      "palette": "ocean",
+      "file": "assets/ocean/ribbon.svg"
+    },
+    {
+      "name": "star-seal",
+      "palette": "ocean",
+      "file": "assets/ocean/star-seal.svg"
+    },
+    {
+      "name": "floral-corner",
+      "palette": "ocean",
+      "file": "assets/ocean/floral-corner.svg"
+    },
+    {
+      "name": "print-texture",
+      "palette": "ocean",
+      "file": "assets/ocean/print-texture.svg"
+    },
+    {
+      "name": "radio",
+      "palette": "diner",
+      "file": "assets/diner/radio.svg"
+    },
+    {
+      "name": "cassette",
+      "palette": "diner",
+      "file": "assets/diner/cassette.svg"
+    },
+    {
+      "name": "vinyl",
+      "palette": "diner",
+      "file": "assets/diner/vinyl.svg"
+    },
+    {
+      "name": "turntable",
+      "palette": "diner",
+      "file": "assets/diner/turntable.svg"
+    },
+    {
+      "name": "headphones",
+      "palette": "diner",
+      "file": "assets/diner/headphones.svg"
+    },
+    {
+      "name": "microphone",
+      "palette": "diner",
+      "file": "assets/diner/microphone.svg"
+    },
+    {
+      "name": "camera",
+      "palette": "diner",
+      "file": "assets/diner/camera.svg"
+    },
+    {
+      "name": "instant-photo",
+      "palette": "diner",
+      "file": "assets/diner/instant-photo.svg"
+    },
+    {
+      "name": "film-strip",
+      "palette": "diner",
+      "file": "assets/diner/film-strip.svg"
+    },
+    {
+      "name": "film-reel",
+      "palette": "diner",
+      "file": "assets/diner/film-reel.svg"
+    },
+    {
+      "name": "television",
+      "palette": "diner",
+      "file": "assets/diner/television.svg"
+    },
+    {
+      "name": "ticket",
+      "palette": "diner",
+      "file": "assets/diner/ticket.svg"
+    },
+    {
+      "name": "coffee-cup",
+      "palette": "diner",
+      "file": "assets/diner/coffee-cup.svg"
+    },
+    {
+      "name": "coffee-pot",
+      "palette": "diner",
+      "file": "assets/diner/coffee-pot.svg"
+    },
+    {
+      "name": "coffee-beans",
+      "palette": "diner",
+      "file": "assets/diner/coffee-beans.svg"
+    },
+    {
+      "name": "diner-sign",
+      "palette": "diner",
+      "file": "assets/diner/diner-sign.svg"
+    },
+    {
+      "name": "milkshake",
+      "palette": "diner",
+      "file": "assets/diner/milkshake.svg"
+    },
+    {
+      "name": "menu-board",
+      "palette": "diner",
+      "file": "assets/diner/menu-board.svg"
+    },
+    {
+      "name": "classic-car",
+      "palette": "diner",
+      "file": "assets/diner/classic-car.svg"
+    },
+    {
+      "name": "scooter",
+      "palette": "diner",
+      "file": "assets/diner/scooter.svg"
+    },
+    {
+      "name": "suitcase",
+      "palette": "diner",
+      "file": "assets/diner/suitcase.svg"
+    },
+    {
+      "name": "compass",
+      "palette": "diner",
+      "file": "assets/diner/compass.svg"
+    },
+    {
+      "name": "postcard",
+      "palette": "diner",
+      "file": "assets/diner/postcard.svg"
+    },
+    {
+      "name": "envelope",
+      "palette": "diner",
+      "file": "assets/diner/envelope.svg"
+    },
+    {
+      "name": "typewriter",
+      "palette": "diner",
+      "file": "assets/diner/typewriter.svg"
+    },
+    {
+      "name": "rotary-phone",
+      "palette": "diner",
+      "file": "assets/diner/rotary-phone.svg"
+    },
+    {
+      "name": "desk-lamp",
+      "palette": "diner",
+      "file": "assets/diner/desk-lamp.svg"
+    },
+    {
+      "name": "book-stack",
+      "palette": "diner",
+      "file": "assets/diner/book-stack.svg"
+    },
+    {
+      "name": "clock",
+      "palette": "diner",
+      "file": "assets/diner/clock.svg"
+    },
+    {
+      "name": "fountain-pen",
+      "palette": "diner",
+      "file": "assets/diner/fountain-pen.svg"
+    },
+    {
+      "name": "sunburst",
+      "palette": "diner",
+      "file": "assets/diner/sunburst.svg"
+    },
+    {
+      "name": "ornate-frame",
+      "palette": "diner",
+      "file": "assets/diner/ornate-frame.svg"
+    },
+    {
+      "name": "ribbon",
+      "palette": "diner",
+      "file": "assets/diner/ribbon.svg"
+    },
+    {
+      "name": "star-seal",
+      "palette": "diner",
+      "file": "assets/diner/star-seal.svg"
+    },
+    {
+      "name": "floral-corner",
+      "palette": "diner",
+      "file": "assets/diner/floral-corner.svg"
+    },
+    {
+      "name": "print-texture",
+      "palette": "diner",
+      "file": "assets/diner/print-texture.svg"
+    },
+    {
+      "name": "radio",
+      "palette": "mustard",
+      "file": "assets/mustard/radio.svg"
+    },
+    {
+      "name": "cassette",
+      "palette": "mustard",
+      "file": "assets/mustard/cassette.svg"
+    },
+    {
+      "name": "vinyl",
+      "palette": "mustard",
+      "file": "assets/mustard/vinyl.svg"
+    },
+    {
+      "name": "turntable",
+      "palette": "mustard",
+      "file": "assets/mustard/turntable.svg"
+    },
+    {
+      "name": "headphones",
+      "palette": "mustard",
+      "file": "assets/mustard/headphones.svg"
+    },
+    {
+      "name": "microphone",
+      "palette": "mustard",
+      "file": "assets/mustard/microphone.svg"
+    },
+    {
+      "name": "camera",
+      "palette": "mustard",
+      "file": "assets/mustard/camera.svg"
+    },
+    {
+      "name": "instant-photo",
+      "palette": "mustard",
+      "file": "assets/mustard/instant-photo.svg"
+    },
+    {
+      "name": "film-strip",
+      "palette": "mustard",
+      "file": "assets/mustard/film-strip.svg"
+    },
+    {
+      "name": "film-reel",
+      "palette": "mustard",
+      "file": "assets/mustard/film-reel.svg"
+    },
+    {
+      "name": "television",
+      "palette": "mustard",
+      "file": "assets/mustard/television.svg"
+    },
+    {
+      "name": "ticket",
+      "palette": "mustard",
+      "file": "assets/mustard/ticket.svg"
+    },
+    {
+      "name": "coffee-cup",
+      "palette": "mustard",
+      "file": "assets/mustard/coffee-cup.svg"
+    },
+    {
+      "name": "coffee-pot",
+      "palette": "mustard",
+      "file": "assets/mustard/coffee-pot.svg"
+    },
+    {
+      "name": "coffee-beans",
+      "palette": "mustard",
+      "file": "assets/mustard/coffee-beans.svg"
+    },
+    {
+      "name": "diner-sign",
+      "palette": "mustard",
+      "file": "assets/mustard/diner-sign.svg"
+    },
+    {
+      "name": "milkshake",
+      "palette": "mustard",
+      "file": "assets/mustard/milkshake.svg"
+    },
+    {
+      "name": "menu-board",
+      "palette": "mustard",
+      "file": "assets/mustard/menu-board.svg"
+    },
+    {
+      "name": "classic-car",
+      "palette": "mustard",
+      "file": "assets/mustard/classic-car.svg"
+    },
+    {
+      "name": "scooter",
+      "palette": "mustard",
+      "file": "assets/mustard/scooter.svg"
+    },
+    {
+      "name": "suitcase",
+      "palette": "mustard",
+      "file": "assets/mustard/suitcase.svg"
+    },
+    {
+      "name": "compass",
+      "palette": "mustard",
+      "file": "assets/mustard/compass.svg"
+    },
+    {
+      "name": "postcard",
+      "palette": "mustard",
+      "file": "assets/mustard/postcard.svg"
+    },
+    {
+      "name": "envelope",
+      "palette": "mustard",
+      "file": "assets/mustard/envelope.svg"
+    },
+    {
+      "name": "typewriter",
+      "palette": "mustard",
+      "file": "assets/mustard/typewriter.svg"
+    },
+    {
+      "name": "rotary-phone",
+      "palette": "mustard",
+      "file": "assets/mustard/rotary-phone.svg"
+    },
+    {
+      "name": "desk-lamp",
+      "palette": "mustard",
+      "file": "assets/mustard/desk-lamp.svg"
+    },
+    {
+      "name": "book-stack",
+      "palette": "mustard",
+      "file": "assets/mustard/book-stack.svg"
+    },
+    {
+      "name": "clock",
+      "palette": "mustard",
+      "file": "assets/mustard/clock.svg"
+    },
+    {
+      "name": "fountain-pen",
+      "palette": "mustard",
+      "file": "assets/mustard/fountain-pen.svg"
+    },
+    {
+      "name": "sunburst",
+      "palette": "mustard",
+      "file": "assets/mustard/sunburst.svg"
+    },
+    {
+      "name": "ornate-frame",
+      "palette": "mustard",
+      "file": "assets/mustard/ornate-frame.svg"
+    },
+    {
+      "name": "ribbon",
+      "palette": "mustard",
+      "file": "assets/mustard/ribbon.svg"
+    },
+    {
+      "name": "star-seal",
+      "palette": "mustard",
+      "file": "assets/mustard/star-seal.svg"
+    },
+    {
+      "name": "floral-corner",
+      "palette": "mustard",
+      "file": "assets/mustard/floral-corner.svg"
+    },
+    {
+      "name": "print-texture",
+      "palette": "mustard",
+      "file": "assets/mustard/print-texture.svg"
+    },
+    {
+      "name": "radio",
+      "palette": "rose",
+      "file": "assets/rose/radio.svg"
+    },
+    {
+      "name": "cassette",
+      "palette": "rose",
+      "file": "assets/rose/cassette.svg"
+    },
+    {
+      "name": "vinyl",
+      "palette": "rose",
+      "file": "assets/rose/vinyl.svg"
+    },
+    {
+      "name": "turntable",
+      "palette": "rose",
+      "file": "assets/rose/turntable.svg"
+    },
+    {
+      "name": "headphones",
+      "palette": "rose",
+      "file": "assets/rose/headphones.svg"
+    },
+    {
+      "name": "microphone",
+      "palette": "rose",
+      "file": "assets/rose/microphone.svg"
+    },
+    {
+      "name": "camera",
+      "palette": "rose",
+      "file": "assets/rose/camera.svg"
+    },
+    {
+      "name": "instant-photo",
+      "palette": "rose",
+      "file": "assets/rose/instant-photo.svg"
+    },
+    {
+      "name": "film-strip",
+      "palette": "rose",
+      "file": "assets/rose/film-strip.svg"
+    },
+    {
+      "name": "film-reel",
+      "palette": "rose",
+      "file": "assets/rose/film-reel.svg"
+    },
+    {
+      "name": "television",
+      "palette": "rose",
+      "file": "assets/rose/television.svg"
+    },
+    {
+      "name": "ticket",
+      "palette": "rose",
+      "file": "assets/rose/ticket.svg"
+    },
+    {
+      "name": "coffee-cup",
+      "palette": "rose",
+      "file": "assets/rose/coffee-cup.svg"
+    },
+    {
+      "name": "coffee-pot",
+      "palette": "rose",
+      "file": "assets/rose/coffee-pot.svg"
+    },
+    {
+      "name": "coffee-beans",
+      "palette": "rose",
+      "file": "assets/rose/coffee-beans.svg"
+    },
+    {
+      "name": "diner-sign",
+      "palette": "rose",
+      "file": "assets/rose/diner-sign.svg"
+    },
+    {
+      "name": "milkshake",
+      "palette": "rose",
+      "file": "assets/rose/milkshake.svg"
+    },
+    {
+      "name": "menu-board",
+      "palette": "rose",
+      "file": "assets/rose/menu-board.svg"
+    },
+    {
+      "name": "classic-car",
+      "palette": "rose",
+      "file": "assets/rose/classic-car.svg"
+    },
+    {
+      "name": "scooter",
+      "palette": "rose",
+      "file": "assets/rose/scooter.svg"
+    },
+    {
+      "name": "suitcase",
+      "palette": "rose",
+      "file": "assets/rose/suitcase.svg"
+    },
+    {
+      "name": "compass",
+      "palette": "rose",
+      "file": "assets/rose/compass.svg"
+    },
+    {
+      "name": "postcard",
+      "palette": "rose",
+      "file": "assets/rose/postcard.svg"
+    },
+    {
+      "name": "envelope",
+      "palette": "rose",
+      "file": "assets/rose/envelope.svg"
+    },
+    {
+      "name": "typewriter",
+      "palette": "rose",
+      "file": "assets/rose/typewriter.svg"
+    },
+    {
+      "name": "rotary-phone",
+      "palette": "rose",
+      "file": "assets/rose/rotary-phone.svg"
+    },
+    {
+      "name": "desk-lamp",
+      "palette": "rose",
+      "file": "assets/rose/desk-lamp.svg"
+    },
+    {
+      "name": "book-stack",
+      "palette": "rose",
+      "file": "assets/rose/book-stack.svg"
+    },
+    {
+      "name": "clock",
+      "palette": "rose",
+      "file": "assets/rose/clock.svg"
+    },
+    {
+      "name": "fountain-pen",
+      "palette": "rose",
+      "file": "assets/rose/fountain-pen.svg"
+    },
+    {
+      "name": "sunburst",
+      "palette": "rose",
+      "file": "assets/rose/sunburst.svg"
+    },
+    {
+      "name": "ornate-frame",
+      "palette": "rose",
+      "file": "assets/rose/ornate-frame.svg"
+    },
+    {
+      "name": "ribbon",
+      "palette": "rose",
+      "file": "assets/rose/ribbon.svg"
+    },
+    {
+      "name": "star-seal",
+      "palette": "rose",
+      "file": "assets/rose/star-seal.svg"
+    },
+    {
+      "name": "floral-corner",
+      "palette": "rose",
+      "file": "assets/rose/floral-corner.svg"
+    },
+    {
+      "name": "print-texture",
+      "palette": "rose",
+      "file": "assets/rose/print-texture.svg"
+    },
+    {
+      "name": "radio",
+      "palette": "sepia",
+      "file": "assets/sepia/radio.svg"
+    },
+    {
+      "name": "cassette",
+      "palette": "sepia",
+      "file": "assets/sepia/cassette.svg"
+    },
+    {
+      "name": "vinyl",
+      "palette": "sepia",
+      "file": "assets/sepia/vinyl.svg"
+    },
+    {
+      "name": "turntable",
+      "palette": "sepia",
+      "file": "assets/sepia/turntable.svg"
+    },
+    {
+      "name": "headphones",
+      "palette": "sepia",
+      "file": "assets/sepia/headphones.svg"
+    },
+    {
+      "name": "microphone",
+      "palette": "sepia",
+      "file": "assets/sepia/microphone.svg"
+    },
+    {
+      "name": "camera",
+      "palette": "sepia",
+      "file": "assets/sepia/camera.svg"
+    },
+    {
+      "name": "instant-photo",
+      "palette": "sepia",
+      "file": "assets/sepia/instant-photo.svg"
+    },
+    {
+      "name": "film-strip",
+      "palette": "sepia",
+      "file": "assets/sepia/film-strip.svg"
+    },
+    {
+      "name": "film-reel",
+      "palette": "sepia",
+      "file": "assets/sepia/film-reel.svg"
+    },
+    {
+      "name": "television",
+      "palette": "sepia",
+      "file": "assets/sepia/television.svg"
+    },
+    {
+      "name": "ticket",
+      "palette": "sepia",
+      "file": "assets/sepia/ticket.svg"
+    },
+    {
+      "name": "coffee-cup",
+      "palette": "sepia",
+      "file": "assets/sepia/coffee-cup.svg"
+    },
+    {
+      "name": "coffee-pot",
+      "palette": "sepia",
+      "file": "assets/sepia/coffee-pot.svg"
+    },
+    {
+      "name": "coffee-beans",
+      "palette": "sepia",
+      "file": "assets/sepia/coffee-beans.svg"
+    },
+    {
+      "name": "diner-sign",
+      "palette": "sepia",
+      "file": "assets/sepia/diner-sign.svg"
+    },
+    {
+      "name": "milkshake",
+      "palette": "sepia",
+      "file": "assets/sepia/milkshake.svg"
+    },
+    {
+      "name": "menu-board",
+      "palette": "sepia",
+      "file": "assets/sepia/menu-board.svg"
+    },
+    {
+      "name": "classic-car",
+      "palette": "sepia",
+      "file": "assets/sepia/classic-car.svg"
+    },
+    {
+      "name": "scooter",
+      "palette": "sepia",
+      "file": "assets/sepia/scooter.svg"
+    },
+    {
+      "name": "suitcase",
+      "palette": "sepia",
+      "file": "assets/sepia/suitcase.svg"
+    },
+    {
+      "name": "compass",
+      "palette": "sepia",
+      "file": "assets/sepia/compass.svg"
+    },
+    {
+      "name": "postcard",
+      "palette": "sepia",
+      "file": "assets/sepia/postcard.svg"
+    },
+    {
+      "name": "envelope",
+      "palette": "sepia",
+      "file": "assets/sepia/envelope.svg"
+    },
+    {
+      "name": "typewriter",
+      "palette": "sepia",
+      "file": "assets/sepia/typewriter.svg"
+    },
+    {
+      "name": "rotary-phone",
+      "palette": "sepia",
+      "file": "assets/sepia/rotary-phone.svg"
+    },
+    {
+      "name": "desk-lamp",
+      "palette": "sepia",
+      "file": "assets/sepia/desk-lamp.svg"
+    },
+    {
+      "name": "book-stack",
+      "palette": "sepia",
+      "file": "assets/sepia/book-stack.svg"
+    },
+    {
+      "name": "clock",
+      "palette": "sepia",
+      "file": "assets/sepia/clock.svg"
+    },
+    {
+      "name": "fountain-pen",
+      "palette": "sepia",
+      "file": "assets/sepia/fountain-pen.svg"
+    },
+    {
+      "name": "sunburst",
+      "palette": "sepia",
+      "file": "assets/sepia/sunburst.svg"
+    },
+    {
+      "name": "ornate-frame",
+      "palette": "sepia",
+      "file": "assets/sepia/ornate-frame.svg"
+    },
+    {
+      "name": "ribbon",
+      "palette": "sepia",
+      "file": "assets/sepia/ribbon.svg"
+    },
+    {
+      "name": "star-seal",
+      "palette": "sepia",
+      "file": "assets/sepia/star-seal.svg"
+    },
+    {
+      "name": "floral-corner",
+      "palette": "sepia",
+      "file": "assets/sepia/floral-corner.svg"
+    },
+    {
+      "name": "print-texture",
+      "palette": "sepia",
+      "file": "assets/sepia/print-texture.svg"
+    },
+    {
+      "name": "radio",
+      "palette": "ink",
+      "file": "assets/ink/radio.svg"
+    },
+    {
+      "name": "cassette",
+      "palette": "ink",
+      "file": "assets/ink/cassette.svg"
+    },
+    {
+      "name": "vinyl",
+      "palette": "ink",
+      "file": "assets/ink/vinyl.svg"
+    },
+    {
+      "name": "turntable",
+      "palette": "ink",
+      "file": "assets/ink/turntable.svg"
+    },
+    {
+      "name": "headphones",
+      "palette": "ink",
+      "file": "assets/ink/headphones.svg"
+    },
+    {
+      "name": "microphone",
+      "palette": "ink",
+      "file": "assets/ink/microphone.svg"
+    },
+    {
+      "name": "camera",
+      "palette": "ink",
+      "file": "assets/ink/camera.svg"
+    },
+    {
+      "name": "instant-photo",
+      "palette": "ink",
+      "file": "assets/ink/instant-photo.svg"
+    },
+    {
+      "name": "film-strip",
+      "palette": "ink",
+      "file": "assets/ink/film-strip.svg"
+    },
+    {
+      "name": "film-reel",
+      "palette": "ink",
+      "file": "assets/ink/film-reel.svg"
+    },
+    {
+      "name": "television",
+      "palette": "ink",
+      "file": "assets/ink/television.svg"
+    },
+    {
+      "name": "ticket",
+      "palette": "ink",
+      "file": "assets/ink/ticket.svg"
+    },
+    {
+      "name": "coffee-cup",
+      "palette": "ink",
+      "file": "assets/ink/coffee-cup.svg"
+    },
+    {
+      "name": "coffee-pot",
+      "palette": "ink",
+      "file": "assets/ink/coffee-pot.svg"
+    },
+    {
+      "name": "coffee-beans",
+      "palette": "ink",
+      "file": "assets/ink/coffee-beans.svg"
+    },
+    {
+      "name": "diner-sign",
+      "palette": "ink",
+      "file": "assets/ink/diner-sign.svg"
+    },
+    {
+      "name": "milkshake",
+      "palette": "ink",
+      "file": "assets/ink/milkshake.svg"
+    },
+    {
+      "name": "menu-board",
+      "palette": "ink",
+      "file": "assets/ink/menu-board.svg"
+    },
+    {
+      "name": "classic-car",
+      "palette": "ink",
+      "file": "assets/ink/classic-car.svg"
+    },
+    {
+      "name": "scooter",
+      "palette": "ink",
+      "file": "assets/ink/scooter.svg"
+    },
+    {
+      "name": "suitcase",
+      "palette": "ink",
+      "file": "assets/ink/suitcase.svg"
+    },
+    {
+      "name": "compass",
+      "palette": "ink",
+      "file": "assets/ink/compass.svg"
+    },
+    {
+      "name": "postcard",
+      "palette": "ink",
+      "file": "assets/ink/postcard.svg"
+    },
+    {
+      "name": "envelope",
+      "palette": "ink",
+      "file": "assets/ink/envelope.svg"
+    },
+    {
+      "name": "typewriter",
+      "palette": "ink",
+      "file": "assets/ink/typewriter.svg"
+    },
+    {
+      "name": "rotary-phone",
+      "palette": "ink",
+      "file": "assets/ink/rotary-phone.svg"
+    },
+    {
+      "name": "desk-lamp",
+      "palette": "ink",
+      "file": "assets/ink/desk-lamp.svg"
+    },
+    {
+      "name": "book-stack",
+      "palette": "ink",
+      "file": "assets/ink/book-stack.svg"
+    },
+    {
+      "name": "clock",
+      "palette": "ink",
+      "file": "assets/ink/clock.svg"
+    },
+    {
+      "name": "fountain-pen",
+      "palette": "ink",
+      "file": "assets/ink/fountain-pen.svg"
+    },
+    {
+      "name": "sunburst",
+      "palette": "ink",
+      "file": "assets/ink/sunburst.svg"
+    },
+    {
+      "name": "ornate-frame",
+      "palette": "ink",
+      "file": "assets/ink/ornate-frame.svg"
+    },
+    {
+      "name": "ribbon",
+      "palette": "ink",
+      "file": "assets/ink/ribbon.svg"
+    },
+    {
+      "name": "star-seal",
+      "palette": "ink",
+      "file": "assets/ink/star-seal.svg"
+    },
+    {
+      "name": "floral-corner",
+      "palette": "ink",
+      "file": "assets/ink/floral-corner.svg"
+    },
+    {
+      "name": "print-texture",
+      "palette": "ink",
+      "file": "assets/ink/print-texture.svg"
+    },
+    {
+      "name": "radio",
+      "palette": "olive",
+      "file": "assets/olive/radio.svg"
+    },
+    {
+      "name": "cassette",
+      "palette": "olive",
+      "file": "assets/olive/cassette.svg"
+    },
+    {
+      "name": "vinyl",
+      "palette": "olive",
+      "file": "assets/olive/vinyl.svg"
+    },
+    {
+      "name": "turntable",
+      "palette": "olive",
+      "file": "assets/olive/turntable.svg"
+    },
+    {
+      "name": "headphones",
+      "palette": "olive",
+      "file": "assets/olive/headphones.svg"
+    },
+    {
+      "name": "microphone",
+      "palette": "olive",
+      "file": "assets/olive/microphone.svg"
+    },
+    {
+      "name": "camera",
+      "palette": "olive",
+      "file": "assets/olive/camera.svg"
+    },
+    {
+      "name": "instant-photo",
+      "palette": "olive",
+      "file": "assets/olive/instant-photo.svg"
+    },
+    {
+      "name": "film-strip",
+      "palette": "olive",
+      "file": "assets/olive/film-strip.svg"
+    },
+    {
+      "name": "film-reel",
+      "palette": "olive",
+      "file": "assets/olive/film-reel.svg"
+    },
+    {
+      "name": "television",
+      "palette": "olive",
+      "file": "assets/olive/television.svg"
+    },
+    {
+      "name": "ticket",
+      "palette": "olive",
+      "file": "assets/olive/ticket.svg"
+    },
+    {
+      "name": "coffee-cup",
+      "palette": "olive",
+      "file": "assets/olive/coffee-cup.svg"
+    },
+    {
+      "name": "coffee-pot",
+      "palette": "olive",
+      "file": "assets/olive/coffee-pot.svg"
+    },
+    {
+      "name": "coffee-beans",
+      "palette": "olive",
+      "file": "assets/olive/coffee-beans.svg"
+    },
+    {
+      "name": "diner-sign",
+      "palette": "olive",
+      "file": "assets/olive/diner-sign.svg"
+    },
+    {
+      "name": "milkshake",
+      "palette": "olive",
+      "file": "assets/olive/milkshake.svg"
+    },
+    {
+      "name": "menu-board",
+      "palette": "olive",
+      "file": "assets/olive/menu-board.svg"
+    },
+    {
+      "name": "classic-car",
+      "palette": "olive",
+      "file": "assets/olive/classic-car.svg"
+    },
+    {
+      "name": "scooter",
+      "palette": "olive",
+      "file": "assets/olive/scooter.svg"
+    },
+    {
+      "name": "suitcase",
+      "palette": "olive",
+      "file": "assets/olive/suitcase.svg"
+    },
+    {
+      "name": "compass",
+      "palette": "olive",
+      "file": "assets/olive/compass.svg"
+    },
+    {
+      "name": "postcard",
+      "palette": "olive",
+      "file": "assets/olive/postcard.svg"
+    },
+    {
+      "name": "envelope",
+      "palette": "olive",
+      "file": "assets/olive/envelope.svg"
+    },
+    {
+      "name": "typewriter",
+      "palette": "olive",
+      "file": "assets/olive/typewriter.svg"
+    },
+    {
+      "name": "rotary-phone",
+      "palette": "olive",
+      "file": "assets/olive/rotary-phone.svg"
+    },
+    {
+      "name": "desk-lamp",
+      "palette": "olive",
+      "file": "assets/olive/desk-lamp.svg"
+    },
+    {
+      "name": "book-stack",
+      "palette": "olive",
+      "file": "assets/olive/book-stack.svg"
+    },
+    {
+      "name": "clock",
+      "palette": "olive",
+      "file": "assets/olive/clock.svg"
+    },
+    {
+      "name": "fountain-pen",
+      "palette": "olive",
+      "file": "assets/olive/fountain-pen.svg"
+    },
+    {
+      "name": "sunburst",
+      "palette": "olive",
+      "file": "assets/olive/sunburst.svg"
+    },
+    {
+      "name": "ornate-frame",
+      "palette": "olive",
+      "file": "assets/olive/ornate-frame.svg"
+    },
+    {
+      "name": "ribbon",
+      "palette": "olive",
+      "file": "assets/olive/ribbon.svg"
+    },
+    {
+      "name": "star-seal",
+      "palette": "olive",
+      "file": "assets/olive/star-seal.svg"
+    },
+    {
+      "name": "floral-corner",
+      "palette": "olive",
+      "file": "assets/olive/floral-corner.svg"
+    },
+    {
+      "name": "print-texture",
+      "palette": "olive",
+      "file": "assets/olive/print-texture.svg"
+    },
+    {
+      "name": "radio",
+      "palette": "cocoa",
+      "file": "assets/cocoa/radio.svg"
+    },
+    {
+      "name": "cassette",
+      "palette": "cocoa",
+      "file": "assets/cocoa/cassette.svg"
+    },
+    {
+      "name": "vinyl",
+      "palette": "cocoa",
+      "file": "assets/cocoa/vinyl.svg"
+    },
+    {
+      "name": "turntable",
+      "palette": "cocoa",
+      "file": "assets/cocoa/turntable.svg"
+    },
+    {
+      "name": "headphones",
+      "palette": "cocoa",
+      "file": "assets/cocoa/headphones.svg"
+    },
+    {
+      "name": "microphone",
+      "palette": "cocoa",
+      "file": "assets/cocoa/microphone.svg"
+    },
+    {
+      "name": "camera",
+      "palette": "cocoa",
+      "file": "assets/cocoa/camera.svg"
+    },
+    {
+      "name": "instant-photo",
+      "palette": "cocoa",
+      "file": "assets/cocoa/instant-photo.svg"
+    },
+    {
+      "name": "film-strip",
+      "palette": "cocoa",
+      "file": "assets/cocoa/film-strip.svg"
+    },
+    {
+      "name": "film-reel",
+      "palette": "cocoa",
+      "file": "assets/cocoa/film-reel.svg"
+    },
+    {
+      "name": "television",
+      "palette": "cocoa",
+      "file": "assets/cocoa/television.svg"
+    },
+    {
+      "name": "ticket",
+      "palette": "cocoa",
+      "file": "assets/cocoa/ticket.svg"
+    },
+    {
+      "name": "coffee-cup",
+      "palette": "cocoa",
+      "file": "assets/cocoa/coffee-cup.svg"
+    },
+    {
+      "name": "coffee-pot",
+      "palette": "cocoa",
+      "file": "assets/cocoa/coffee-pot.svg"
+    },
+    {
+      "name": "coffee-beans",
+      "palette": "cocoa",
+      "file": "assets/cocoa/coffee-beans.svg"
+    },
+    {
+      "name": "diner-sign",
+      "palette": "cocoa",
+      "file": "assets/cocoa/diner-sign.svg"
+    },
+    {
+      "name": "milkshake",
+      "palette": "cocoa",
+      "file": "assets/cocoa/milkshake.svg"
+    },
+    {
+      "name": "menu-board",
+      "palette": "cocoa",
+      "file": "assets/cocoa/menu-board.svg"
+    },
+    {
+      "name": "classic-car",
+      "palette": "cocoa",
+      "file": "assets/cocoa/classic-car.svg"
+    },
+    {
+      "name": "scooter",
+      "palette": "cocoa",
+      "file": "assets/cocoa/scooter.svg"
+    },
+    {
+      "name": "suitcase",
+      "palette": "cocoa",
+      "file": "assets/cocoa/suitcase.svg"
+    },
+    {
+      "name": "compass",
+      "palette": "cocoa",
+      "file": "assets/cocoa/compass.svg"
+    },
+    {
+      "name": "postcard",
+      "palette": "cocoa",
+      "file": "assets/cocoa/postcard.svg"
+    },
+    {
+      "name": "envelope",
+      "palette": "cocoa",
+      "file": "assets/cocoa/envelope.svg"
+    },
+    {
+      "name": "typewriter",
+      "palette": "cocoa",
+      "file": "assets/cocoa/typewriter.svg"
+    },
+    {
+      "name": "rotary-phone",
+      "palette": "cocoa",
+      "file": "assets/cocoa/rotary-phone.svg"
+    },
+    {
+      "name": "desk-lamp",
+      "palette": "cocoa",
+      "file": "assets/cocoa/desk-lamp.svg"
+    },
+    {
+      "name": "book-stack",
+      "palette": "cocoa",
+      "file": "assets/cocoa/book-stack.svg"
+    },
+    {
+      "name": "clock",
+      "palette": "cocoa",
+      "file": "assets/cocoa/clock.svg"
+    },
+    {
+      "name": "fountain-pen",
+      "palette": "cocoa",
+      "file": "assets/cocoa/fountain-pen.svg"
+    },
+    {
+      "name": "sunburst",
+      "palette": "cocoa",
+      "file": "assets/cocoa/sunburst.svg"
+    },
+    {
+      "name": "ornate-frame",
+      "palette": "cocoa",
+      "file": "assets/cocoa/ornate-frame.svg"
+    },
+    {
+      "name": "ribbon",
+      "palette": "cocoa",
+      "file": "assets/cocoa/ribbon.svg"
+    },
+    {
+      "name": "star-seal",
+      "palette": "cocoa",
+      "file": "assets/cocoa/star-seal.svg"
+    },
+    {
+      "name": "floral-corner",
+      "palette": "cocoa",
+      "file": "assets/cocoa/floral-corner.svg"
+    },
+    {
+      "name": "print-texture",
+      "palette": "cocoa",
+      "file": "assets/cocoa/print-texture.svg"
+    },
+    {
+      "name": "radio",
+      "palette": "peach",
+      "file": "assets/peach/radio.svg"
+    },
+    {
+      "name": "cassette",
+      "palette": "peach",
+      "file": "assets/peach/cassette.svg"
+    },
+    {
+      "name": "vinyl",
+      "palette": "peach",
+      "file": "assets/peach/vinyl.svg"
+    },
+    {
+      "name": "turntable",
+      "palette": "peach",
+      "file": "assets/peach/turntable.svg"
+    },
+    {
+      "name": "headphones",
+      "palette": "peach",
+      "file": "assets/peach/headphones.svg"
+    },
+    {
+      "name": "microphone",
+      "palette": "peach",
+      "file": "assets/peach/microphone.svg"
+    },
+    {
+      "name": "camera",
+      "palette": "peach",
+      "file": "assets/peach/camera.svg"
+    },
+    {
+      "name": "instant-photo",
+      "palette": "peach",
+      "file": "assets/peach/instant-photo.svg"
+    },
+    {
+      "name": "film-strip",
+      "palette": "peach",
+      "file": "assets/peach/film-strip.svg"
+    },
+    {
+      "name": "film-reel",
+      "palette": "peach",
+      "file": "assets/peach/film-reel.svg"
+    },
+    {
+      "name": "television",
+      "palette": "peach",
+      "file": "assets/peach/television.svg"
+    },
+    {
+      "name": "ticket",
+      "palette": "peach",
+      "file": "assets/peach/ticket.svg"
+    },
+    {
+      "name": "coffee-cup",
+      "palette": "peach",
+      "file": "assets/peach/coffee-cup.svg"
+    },
+    {
+      "name": "coffee-pot",
+      "palette": "peach",
+      "file": "assets/peach/coffee-pot.svg"
+    },
+    {
+      "name": "coffee-beans",
+      "palette": "peach",
+      "file": "assets/peach/coffee-beans.svg"
+    },
+    {
+      "name": "diner-sign",
+      "palette": "peach",
+      "file": "assets/peach/diner-sign.svg"
+    },
+    {
+      "name": "milkshake",
+      "palette": "peach",
+      "file": "assets/peach/milkshake.svg"
+    },
+    {
+      "name": "menu-board",
+      "palette": "peach",
+      "file": "assets/peach/menu-board.svg"
+    },
+    {
+      "name": "classic-car",
+      "palette": "peach",
+      "file": "assets/peach/classic-car.svg"
+    },
+    {
+      "name": "scooter",
+      "palette": "peach",
+      "file": "assets/peach/scooter.svg"
+    },
+    {
+      "name": "suitcase",
+      "palette": "peach",
+      "file": "assets/peach/suitcase.svg"
+    },
+    {
+      "name": "compass",
+      "palette": "peach",
+      "file": "assets/peach/compass.svg"
+    },
+    {
+      "name": "postcard",
+      "palette": "peach",
+      "file": "assets/peach/postcard.svg"
+    },
+    {
+      "name": "envelope",
+      "palette": "peach",
+      "file": "assets/peach/envelope.svg"
+    },
+    {
+      "name": "typewriter",
+      "palette": "peach",
+      "file": "assets/peach/typewriter.svg"
+    },
+    {
+      "name": "rotary-phone",
+      "palette": "peach",
+      "file": "assets/peach/rotary-phone.svg"
+    },
+    {
+      "name": "desk-lamp",
+      "palette": "peach",
+      "file": "assets/peach/desk-lamp.svg"
+    },
+    {
+      "name": "book-stack",
+      "palette": "peach",
+      "file": "assets/peach/book-stack.svg"
+    },
+    {
+      "name": "clock",
+      "palette": "peach",
+      "file": "assets/peach/clock.svg"
+    },
+    {
+      "name": "fountain-pen",
+      "palette": "peach",
+      "file": "assets/peach/fountain-pen.svg"
+    },
+    {
+      "name": "sunburst",
+      "palette": "peach",
+      "file": "assets/peach/sunburst.svg"
+    },
+    {
+      "name": "ornate-frame",
+      "palette": "peach",
+      "file": "assets/peach/ornate-frame.svg"
+    },
+    {
+      "name": "ribbon",
+      "palette": "peach",
+      "file": "assets/peach/ribbon.svg"
+    },
+    {
+      "name": "star-seal",
+      "palette": "peach",
+      "file": "assets/peach/star-seal.svg"
+    },
+    {
+      "name": "floral-corner",
+      "palette": "peach",
+      "file": "assets/peach/floral-corner.svg"
+    },
+    {
+      "name": "print-texture",
+      "palette": "peach",
+      "file": "assets/peach/print-texture.svg"
+    },
+    {
+      "name": "radio",
+      "palette": "slate",
+      "file": "assets/slate/radio.svg"
+    },
+    {
+      "name": "cassette",
+      "palette": "slate",
+      "file": "assets/slate/cassette.svg"
+    },
+    {
+      "name": "vinyl",
+      "palette": "slate",
+      "file": "assets/slate/vinyl.svg"
+    },
+    {
+      "name": "turntable",
+      "palette": "slate",
+      "file": "assets/slate/turntable.svg"
+    },
+    {
+      "name": "headphones",
+      "palette": "slate",
+      "file": "assets/slate/headphones.svg"
+    },
+    {
+      "name": "microphone",
+      "palette": "slate",
+      "file": "assets/slate/microphone.svg"
+    },
+    {
+      "name": "camera",
+      "palette": "slate",
+      "file": "assets/slate/camera.svg"
+    },
+    {
+      "name": "instant-photo",
+      "palette": "slate",
+      "file": "assets/slate/instant-photo.svg"
+    },
+    {
+      "name": "film-strip",
+      "palette": "slate",
+      "file": "assets/slate/film-strip.svg"
+    },
+    {
+      "name": "film-reel",
+      "palette": "slate",
+      "file": "assets/slate/film-reel.svg"
+    },
+    {
+      "name": "television",
+      "palette": "slate",
+      "file": "assets/slate/television.svg"
+    },
+    {
+      "name": "ticket",
+      "palette": "slate",
+      "file": "assets/slate/ticket.svg"
+    },
+    {
+      "name": "coffee-cup",
+      "palette": "slate",
+      "file": "assets/slate/coffee-cup.svg"
+    },
+    {
+      "name": "coffee-pot",
+      "palette": "slate",
+      "file": "assets/slate/coffee-pot.svg"
+    },
+    {
+      "name": "coffee-beans",
+      "palette": "slate",
+      "file": "assets/slate/coffee-beans.svg"
+    },
+    {
+      "name": "diner-sign",
+      "palette": "slate",
+      "file": "assets/slate/diner-sign.svg"
+    },
+    {
+      "name": "milkshake",
+      "palette": "slate",
+      "file": "assets/slate/milkshake.svg"
+    },
+    {
+      "name": "menu-board",
+      "palette": "slate",
+      "file": "assets/slate/menu-board.svg"
+    },
+    {
+      "name": "classic-car",
+      "palette": "slate",
+      "file": "assets/slate/classic-car.svg"
+    },
+    {
+      "name": "scooter",
+      "palette": "slate",
+      "file": "assets/slate/scooter.svg"
+    },
+    {
+      "name": "suitcase",
+      "palette": "slate",
+      "file": "assets/slate/suitcase.svg"
+    },
+    {
+      "name": "compass",
+      "palette": "slate",
+      "file": "assets/slate/compass.svg"
+    },
+    {
+      "name": "postcard",
+      "palette": "slate",
+      "file": "assets/slate/postcard.svg"
+    },
+    {
+      "name": "envelope",
+      "palette": "slate",
+      "file": "assets/slate/envelope.svg"
+    },
+    {
+      "name": "typewriter",
+      "palette": "slate",
+      "file": "assets/slate/typewriter.svg"
+    },
+    {
+      "name": "rotary-phone",
+      "palette": "slate",
+      "file": "assets/slate/rotary-phone.svg"
+    },
+    {
+      "name": "desk-lamp",
+      "palette": "slate",
+      "file": "assets/slate/desk-lamp.svg"
+    },
+    {
+      "name": "book-stack",
+      "palette": "slate",
+      "file": "assets/slate/book-stack.svg"
+    },
+    {
+      "name": "clock",
+      "palette": "slate",
+      "file": "assets/slate/clock.svg"
+    },
+    {
+      "name": "fountain-pen",
+      "palette": "slate",
+      "file": "assets/slate/fountain-pen.svg"
+    },
+    {
+      "name": "sunburst",
+      "palette": "slate",
+      "file": "assets/slate/sunburst.svg"
+    },
+    {
+      "name": "ornate-frame",
+      "palette": "slate",
+      "file": "assets/slate/ornate-frame.svg"
+    },
+    {
+      "name": "ribbon",
+      "palette": "slate",
+      "file": "assets/slate/ribbon.svg"
+    },
+    {
+      "name": "star-seal",
+      "palette": "slate",
+      "file": "assets/slate/star-seal.svg"
+    },
+    {
+      "name": "floral-corner",
+      "palette": "slate",
+      "file": "assets/slate/floral-corner.svg"
+    },
+    {
+      "name": "print-texture",
+      "palette": "slate",
+      "file": "assets/slate/print-texture.svg"
+    },
+    {
+      "name": "radio",
+      "palette": "burgundy",
+      "file": "assets/burgundy/radio.svg"
+    },
+    {
+      "name": "cassette",
+      "palette": "burgundy",
+      "file": "assets/burgundy/cassette.svg"
+    },
+    {
+      "name": "vinyl",
+      "palette": "burgundy",
+      "file": "assets/burgundy/vinyl.svg"
+    },
+    {
+      "name": "turntable",
+      "palette": "burgundy",
+      "file": "assets/burgundy/turntable.svg"
+    },
+    {
+      "name": "headphones",
+      "palette": "burgundy",
+      "file": "assets/burgundy/headphones.svg"
+    },
+    {
+      "name": "microphone",
+      "palette": "burgundy",
+      "file": "assets/burgundy/microphone.svg"
+    },
+    {
+      "name": "camera",
+      "palette": "burgundy",
+      "file": "assets/burgundy/camera.svg"
+    },
+    {
+      "name": "instant-photo",
+      "palette": "burgundy",
+      "file": "assets/burgundy/instant-photo.svg"
+    },
+    {
+      "name": "film-strip",
+      "palette": "burgundy",
+      "file": "assets/burgundy/film-strip.svg"
+    },
+    {
+      "name": "film-reel",
+      "palette": "burgundy",
+      "file": "assets/burgundy/film-reel.svg"
+    },
+    {
+      "name": "television",
+      "palette": "burgundy",
+      "file": "assets/burgundy/television.svg"
+    },
+    {
+      "name": "ticket",
+      "palette": "burgundy",
+      "file": "assets/burgundy/ticket.svg"
+    },
+    {
+      "name": "coffee-cup",
+      "palette": "burgundy",
+      "file": "assets/burgundy/coffee-cup.svg"
+    },
+    {
+      "name": "coffee-pot",
+      "palette": "burgundy",
+      "file": "assets/burgundy/coffee-pot.svg"
+    },
+    {
+      "name": "coffee-beans",
+      "palette": "burgundy",
+      "file": "assets/burgundy/coffee-beans.svg"
+    },
+    {
+      "name": "diner-sign",
+      "palette": "burgundy",
+      "file": "assets/burgundy/diner-sign.svg"
+    },
+    {
+      "name": "milkshake",
+      "palette": "burgundy",
+      "file": "assets/burgundy/milkshake.svg"
+    },
+    {
+      "name": "menu-board",
+      "palette": "burgundy",
+      "file": "assets/burgundy/menu-board.svg"
+    },
+    {
+      "name": "classic-car",
+      "palette": "burgundy",
+      "file": "assets/burgundy/classic-car.svg"
+    },
+    {
+      "name": "scooter",
+      "palette": "burgundy",
+      "file": "assets/burgundy/scooter.svg"
+    },
+    {
+      "name": "suitcase",
+      "palette": "burgundy",
+      "file": "assets/burgundy/suitcase.svg"
+    },
+    {
+      "name": "compass",
+      "palette": "burgundy",
+      "file": "assets/burgundy/compass.svg"
+    },
+    {
+      "name": "postcard",
+      "palette": "burgundy",
+      "file": "assets/burgundy/postcard.svg"
+    },
+    {
+      "name": "envelope",
+      "palette": "burgundy",
+      "file": "assets/burgundy/envelope.svg"
+    },
+    {
+      "name": "typewriter",
+      "palette": "burgundy",
+      "file": "assets/burgundy/typewriter.svg"
+    },
+    {
+      "name": "rotary-phone",
+      "palette": "burgundy",
+      "file": "assets/burgundy/rotary-phone.svg"
+    },
+    {
+      "name": "desk-lamp",
+      "palette": "burgundy",
+      "file": "assets/burgundy/desk-lamp.svg"
+    },
+    {
+      "name": "book-stack",
+      "palette": "burgundy",
+      "file": "assets/burgundy/book-stack.svg"
+    },
+    {
+      "name": "clock",
+      "palette": "burgundy",
+      "file": "assets/burgundy/clock.svg"
+    },
+    {
+      "name": "fountain-pen",
+      "palette": "burgundy",
+      "file": "assets/burgundy/fountain-pen.svg"
+    },
+    {
+      "name": "sunburst",
+      "palette": "burgundy",
+      "file": "assets/burgundy/sunburst.svg"
+    },
+    {
+      "name": "ornate-frame",
+      "palette": "burgundy",
+      "file": "assets/burgundy/ornate-frame.svg"
+    },
+    {
+      "name": "ribbon",
+      "palette": "burgundy",
+      "file": "assets/burgundy/ribbon.svg"
+    },
+    {
+      "name": "star-seal",
+      "palette": "burgundy",
+      "file": "assets/burgundy/star-seal.svg"
+    },
+    {
+      "name": "floral-corner",
+      "palette": "burgundy",
+      "file": "assets/burgundy/floral-corner.svg"
+    },
+    {
+      "name": "print-texture",
+      "palette": "burgundy",
+      "file": "assets/burgundy/print-texture.svg"
+    }
+  ],
+  "compositions": [
+    {
+      "name": "airwaves",
+      "label": "Analog Airwaves",
+      "palette": "heritage",
+      "file": "compositions/heritage/airwaves.svg"
+    },
+    {
+      "name": "cafe-counter",
+      "label": "Corner Café",
+      "palette": "heritage",
+      "file": "compositions/heritage/cafe-counter.svg"
+    },
+    {
+      "name": "weekend-drive",
+      "label": "Weekend Drive",
+      "palette": "heritage",
+      "file": "compositions/heritage/weekend-drive.svg"
+    },
+    {
+      "name": "memory-desk",
+      "label": "Memory Desk",
+      "palette": "heritage",
+      "file": "compositions/heritage/memory-desk.svg"
+    },
+    {
+      "name": "picture-house",
+      "label": "Picture House",
+      "palette": "heritage",
+      "file": "compositions/heritage/picture-house.svg"
+    },
+    {
+      "name": "printed-garden",
+      "label": "Printed Garden",
+      "palette": "heritage",
+      "file": "compositions/heritage/printed-garden.svg"
+    },
+    {
+      "name": "airwaves",
+      "label": "Analog Airwaves",
+      "palette": "ocean",
+      "file": "compositions/ocean/airwaves.svg"
+    },
+    {
+      "name": "cafe-counter",
+      "label": "Corner Café",
+      "palette": "ocean",
+      "file": "compositions/ocean/cafe-counter.svg"
+    },
+    {
+      "name": "weekend-drive",
+      "label": "Weekend Drive",
+      "palette": "ocean",
+      "file": "compositions/ocean/weekend-drive.svg"
+    },
+    {
+      "name": "memory-desk",
+      "label": "Memory Desk",
+      "palette": "ocean",
+      "file": "compositions/ocean/memory-desk.svg"
+    },
+    {
+      "name": "picture-house",
+      "label": "Picture House",
+      "palette": "ocean",
+      "file": "compositions/ocean/picture-house.svg"
+    },
+    {
+      "name": "printed-garden",
+      "label": "Printed Garden",
+      "palette": "ocean",
+      "file": "compositions/ocean/printed-garden.svg"
+    },
+    {
+      "name": "airwaves",
+      "label": "Analog Airwaves",
+      "palette": "diner",
+      "file": "compositions/diner/airwaves.svg"
+    },
+    {
+      "name": "cafe-counter",
+      "label": "Corner Café",
+      "palette": "diner",
+      "file": "compositions/diner/cafe-counter.svg"
+    },
+    {
+      "name": "weekend-drive",
+      "label": "Weekend Drive",
+      "palette": "diner",
+      "file": "compositions/diner/weekend-drive.svg"
+    },
+    {
+      "name": "memory-desk",
+      "label": "Memory Desk",
+      "palette": "diner",
+      "file": "compositions/diner/memory-desk.svg"
+    },
+    {
+      "name": "picture-house",
+      "label": "Picture House",
+      "palette": "diner",
+      "file": "compositions/diner/picture-house.svg"
+    },
+    {
+      "name": "printed-garden",
+      "label": "Printed Garden",
+      "palette": "diner",
+      "file": "compositions/diner/printed-garden.svg"
+    },
+    {
+      "name": "airwaves",
+      "label": "Analog Airwaves",
+      "palette": "mustard",
+      "file": "compositions/mustard/airwaves.svg"
+    },
+    {
+      "name": "cafe-counter",
+      "label": "Corner Café",
+      "palette": "mustard",
+      "file": "compositions/mustard/cafe-counter.svg"
+    },
+    {
+      "name": "weekend-drive",
+      "label": "Weekend Drive",
+      "palette": "mustard",
+      "file": "compositions/mustard/weekend-drive.svg"
+    },
+    {
+      "name": "memory-desk",
+      "label": "Memory Desk",
+      "palette": "mustard",
+      "file": "compositions/mustard/memory-desk.svg"
+    },
+    {
+      "name": "picture-house",
+      "label": "Picture House",
+      "palette": "mustard",
+      "file": "compositions/mustard/picture-house.svg"
+    },
+    {
+      "name": "printed-garden",
+      "label": "Printed Garden",
+      "palette": "mustard",
+      "file": "compositions/mustard/printed-garden.svg"
+    },
+    {
+      "name": "airwaves",
+      "label": "Analog Airwaves",
+      "palette": "rose",
+      "file": "compositions/rose/airwaves.svg"
+    },
+    {
+      "name": "cafe-counter",
+      "label": "Corner Café",
+      "palette": "rose",
+      "file": "compositions/rose/cafe-counter.svg"
+    },
+    {
+      "name": "weekend-drive",
+      "label": "Weekend Drive",
+      "palette": "rose",
+      "file": "compositions/rose/weekend-drive.svg"
+    },
+    {
+      "name": "memory-desk",
+      "label": "Memory Desk",
+      "palette": "rose",
+      "file": "compositions/rose/memory-desk.svg"
+    },
+    {
+      "name": "picture-house",
+      "label": "Picture House",
+      "palette": "rose",
+      "file": "compositions/rose/picture-house.svg"
+    },
+    {
+      "name": "printed-garden",
+      "label": "Printed Garden",
+      "palette": "rose",
+      "file": "compositions/rose/printed-garden.svg"
+    },
+    {
+      "name": "airwaves",
+      "label": "Analog Airwaves",
+      "palette": "sepia",
+      "file": "compositions/sepia/airwaves.svg"
+    },
+    {
+      "name": "cafe-counter",
+      "label": "Corner Café",
+      "palette": "sepia",
+      "file": "compositions/sepia/cafe-counter.svg"
+    },
+    {
+      "name": "weekend-drive",
+      "label": "Weekend Drive",
+      "palette": "sepia",
+      "file": "compositions/sepia/weekend-drive.svg"
+    },
+    {
+      "name": "memory-desk",
+      "label": "Memory Desk",
+      "palette": "sepia",
+      "file": "compositions/sepia/memory-desk.svg"
+    },
+    {
+      "name": "picture-house",
+      "label": "Picture House",
+      "palette": "sepia",
+      "file": "compositions/sepia/picture-house.svg"
+    },
+    {
+      "name": "printed-garden",
+      "label": "Printed Garden",
+      "palette": "sepia",
+      "file": "compositions/sepia/printed-garden.svg"
+    },
+    {
+      "name": "airwaves",
+      "label": "Analog Airwaves",
+      "palette": "ink",
+      "file": "compositions/ink/airwaves.svg"
+    },
+    {
+      "name": "cafe-counter",
+      "label": "Corner Café",
+      "palette": "ink",
+      "file": "compositions/ink/cafe-counter.svg"
+    },
+    {
+      "name": "weekend-drive",
+      "label": "Weekend Drive",
+      "palette": "ink",
+      "file": "compositions/ink/weekend-drive.svg"
+    },
+    {
+      "name": "memory-desk",
+      "label": "Memory Desk",
+      "palette": "ink",
+      "file": "compositions/ink/memory-desk.svg"
+    },
+    {
+      "name": "picture-house",
+      "label": "Picture House",
+      "palette": "ink",
+      "file": "compositions/ink/picture-house.svg"
+    },
+    {
+      "name": "printed-garden",
+      "label": "Printed Garden",
+      "palette": "ink",
+      "file": "compositions/ink/printed-garden.svg"
+    },
+    {
+      "name": "airwaves",
+      "label": "Analog Airwaves",
+      "palette": "olive",
+      "file": "compositions/olive/airwaves.svg"
+    },
+    {
+      "name": "cafe-counter",
+      "label": "Corner Café",
+      "palette": "olive",
+      "file": "compositions/olive/cafe-counter.svg"
+    },
+    {
+      "name": "weekend-drive",
+      "label": "Weekend Drive",
+      "palette": "olive",
+      "file": "compositions/olive/weekend-drive.svg"
+    },
+    {
+      "name": "memory-desk",
+      "label": "Memory Desk",
+      "palette": "olive",
+      "file": "compositions/olive/memory-desk.svg"
+    },
+    {
+      "name": "picture-house",
+      "label": "Picture House",
+      "palette": "olive",
+      "file": "compositions/olive/picture-house.svg"
+    },
+    {
+      "name": "printed-garden",
+      "label": "Printed Garden",
+      "palette": "olive",
+      "file": "compositions/olive/printed-garden.svg"
+    },
+    {
+      "name": "airwaves",
+      "label": "Analog Airwaves",
+      "palette": "cocoa",
+      "file": "compositions/cocoa/airwaves.svg"
+    },
+    {
+      "name": "cafe-counter",
+      "label": "Corner Café",
+      "palette": "cocoa",
+      "file": "compositions/cocoa/cafe-counter.svg"
+    },
+    {
+      "name": "weekend-drive",
+      "label": "Weekend Drive",
+      "palette": "cocoa",
+      "file": "compositions/cocoa/weekend-drive.svg"
+    },
+    {
+      "name": "memory-desk",
+      "label": "Memory Desk",
+      "palette": "cocoa",
+      "file": "compositions/cocoa/memory-desk.svg"
+    },
+    {
+      "name": "picture-house",
+      "label": "Picture House",
+      "palette": "cocoa",
+      "file": "compositions/cocoa/picture-house.svg"
+    },
+    {
+      "name": "printed-garden",
+      "label": "Printed Garden",
+      "palette": "cocoa",
+      "file": "compositions/cocoa/printed-garden.svg"
+    },
+    {
+      "name": "airwaves",
+      "label": "Analog Airwaves",
+      "palette": "peach",
+      "file": "compositions/peach/airwaves.svg"
+    },
+    {
+      "name": "cafe-counter",
+      "label": "Corner Café",
+      "palette": "peach",
+      "file": "compositions/peach/cafe-counter.svg"
+    },
+    {
+      "name": "weekend-drive",
+      "label": "Weekend Drive",
+      "palette": "peach",
+      "file": "compositions/peach/weekend-drive.svg"
+    },
+    {
+      "name": "memory-desk",
+      "label": "Memory Desk",
+      "palette": "peach",
+      "file": "compositions/peach/memory-desk.svg"
+    },
+    {
+      "name": "picture-house",
+      "label": "Picture House",
+      "palette": "peach",
+      "file": "compositions/peach/picture-house.svg"
+    },
+    {
+      "name": "printed-garden",
+      "label": "Printed Garden",
+      "palette": "peach",
+      "file": "compositions/peach/printed-garden.svg"
+    },
+    {
+      "name": "airwaves",
+      "label": "Analog Airwaves",
+      "palette": "slate",
+      "file": "compositions/slate/airwaves.svg"
+    },
+    {
+      "name": "cafe-counter",
+      "label": "Corner Café",
+      "palette": "slate",
+      "file": "compositions/slate/cafe-counter.svg"
+    },
+    {
+      "name": "weekend-drive",
+      "label": "Weekend Drive",
+      "palette": "slate",
+      "file": "compositions/slate/weekend-drive.svg"
+    },
+    {
+      "name": "memory-desk",
+      "label": "Memory Desk",
+      "palette": "slate",
+      "file": "compositions/slate/memory-desk.svg"
+    },
+    {
+      "name": "picture-house",
+      "label": "Picture House",
+      "palette": "slate",
+      "file": "compositions/slate/picture-house.svg"
+    },
+    {
+      "name": "printed-garden",
+      "label": "Printed Garden",
+      "palette": "slate",
+      "file": "compositions/slate/printed-garden.svg"
+    },
+    {
+      "name": "airwaves",
+      "label": "Analog Airwaves",
+      "palette": "burgundy",
+      "file": "compositions/burgundy/airwaves.svg"
+    },
+    {
+      "name": "cafe-counter",
+      "label": "Corner Café",
+      "palette": "burgundy",
+      "file": "compositions/burgundy/cafe-counter.svg"
+    },
+    {
+      "name": "weekend-drive",
+      "label": "Weekend Drive",
+      "palette": "burgundy",
+      "file": "compositions/burgundy/weekend-drive.svg"
+    },
+    {
+      "name": "memory-desk",
+      "label": "Memory Desk",
+      "palette": "burgundy",
+      "file": "compositions/burgundy/memory-desk.svg"
+    },
+    {
+      "name": "picture-house",
+      "label": "Picture House",
+      "palette": "burgundy",
+      "file": "compositions/burgundy/picture-house.svg"
+    },
+    {
+      "name": "printed-garden",
+      "label": "Printed Garden",
+      "palette": "burgundy",
+      "file": "compositions/burgundy/printed-garden.svg"
+    }
+  ],
+  "templates": [
+    {
+      "style": "airwaves",
+      "kind": "hook",
+      "file": "templates/airwaves-hook.svg"
+    },
+    {
+      "style": "airwaves",
+      "kind": "lesson",
+      "file": "templates/airwaves-lesson.svg"
+    },
+    {
+      "style": "airwaves",
+      "kind": "quiz",
+      "file": "templates/airwaves-quiz.svg"
+    },
+    {
+      "style": "cafe-counter",
+      "kind": "hook",
+      "file": "templates/cafe-counter-hook.svg"
+    },
+    {
+      "style": "cafe-counter",
+      "kind": "lesson",
+      "file": "templates/cafe-counter-lesson.svg"
+    },
+    {
+      "style": "cafe-counter",
+      "kind": "quiz",
+      "file": "templates/cafe-counter-quiz.svg"
+    },
+    {
+      "style": "weekend-drive",
+      "kind": "hook",
+      "file": "templates/weekend-drive-hook.svg"
+    },
+    {
+      "style": "weekend-drive",
+      "kind": "lesson",
+      "file": "templates/weekend-drive-lesson.svg"
+    },
+    {
+      "style": "weekend-drive",
+      "kind": "quiz",
+      "file": "templates/weekend-drive-quiz.svg"
+    },
+    {
+      "style": "memory-desk",
+      "kind": "hook",
+      "file": "templates/memory-desk-hook.svg"
+    },
+    {
+      "style": "memory-desk",
+      "kind": "lesson",
+      "file": "templates/memory-desk-lesson.svg"
+    },
+    {
+      "style": "memory-desk",
+      "kind": "quiz",
+      "file": "templates/memory-desk-quiz.svg"
+    },
+    {
+      "style": "picture-house",
+      "kind": "hook",
+      "file": "templates/picture-house-hook.svg"
+    },
+    {
+      "style": "picture-house",
+      "kind": "lesson",
+      "file": "templates/picture-house-lesson.svg"
+    },
+    {
+      "style": "picture-house",
+      "kind": "quiz",
+      "file": "templates/picture-house-quiz.svg"
+    },
+    {
+      "style": "printed-garden",
+      "kind": "hook",
+      "file": "templates/printed-garden-hook.svg"
+    },
+    {
+      "style": "printed-garden",
+      "kind": "lesson",
+      "file": "templates/printed-garden-lesson.svg"
+    },
+    {
+      "style": "printed-garden",
+      "kind": "quiz",
+      "file": "templates/printed-garden-quiz.svg"
+    }
+  ]
+}

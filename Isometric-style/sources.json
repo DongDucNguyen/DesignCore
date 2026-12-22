@@ -1,0 +1,15 @@
+{
+  "artwork": "Original code-generated isometric geometry; no external images or copied illustrations.",
+  "fonts": {
+    "family": [
+      "Be Vietnam Pro / FretWise Sans",
+      "Literata / FretWise Editorial"
+    ],
+    "source": "https://github.com/DongDucNguyen/MobileProject/tree/7f88c8174741e56d39624f673214b2189c964198/app/assets/interface_assets/fonts/runtime",
+    "licenses": [
+      "licenses/bevietnampro-OFL.txt",
+      "licenses/literata-OFL.txt"
+    ]
+  },
+  "reference": "Concept follows the user-requested isometric projection; substyles are art directions defined for this kit."
+}

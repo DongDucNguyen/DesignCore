@@ -1,0 +1,134 @@
+[
+  {
+    "id": "forest",
+    "name": "Forest & Sky",
+    "paper": "#ECF4E9",
+    "surface": "#FCFCF4",
+    "ink": "#203E38",
+    "primary": "#40755D",
+    "secondary": "#A4C68B",
+    "accent": "#E0C886",
+    "water": "#A6D2D8"
+  },
+  {
+    "id": "ocean",
+    "name": "Ocean Geometry",
+    "paper": "#F0F7FA",
+    "surface": "#FFFFFF",
+    "ink": "#173E58",
+    "primary": "#2F78A5",
+    "secondary": "#A9CCDC",
+    "accent": "#7CB5BD",
+    "water": "#B4DCE7"
+  },
+  {
+    "id": "cobalt",
+    "name": "Cobalt & Linen",
+    "paper": "#F5F4EF",
+    "surface": "#FFFFFF",
+    "ink": "#24334A",
+    "primary": "#3457B8",
+    "secondary": "#CED8E9",
+    "accent": "#D4B578",
+    "water": "#A8C9DC"
+  },
+  {
+    "id": "sage",
+    "name": "Sage Grid",
+    "paper": "#F3F5EF",
+    "surface": "#FFFFFF",
+    "ink": "#344A3D",
+    "primary": "#6B8E70",
+    "secondary": "#CFDCC3",
+    "accent": "#C7B58B",
+    "water": "#AECED0"
+  },
+  {
+    "id": "clay",
+    "name": "Clay & Sand",
+    "paper": "#F8F1E8",
+    "surface": "#FFFDF6",
+    "ink": "#573E35",
+    "primary": "#B36E55",
+    "secondary": "#DFC7AA",
+    "accent": "#8AAB99",
+    "water": "#B3CDCC"
+  },
+  {
+    "id": "lilac",
+    "name": "Lilac Balance",
+    "paper": "#F5F3FA",
+    "surface": "#FFFFFF",
+    "ink": "#433C58",
+    "primary": "#8477AC",
+    "secondary": "#D9D1E7",
+    "accent": "#A8C4C3",
+    "water": "#BAD5DF"
+  },
+  {
+    "id": "ink",
+    "name": "Ink & Paper",
+    "paper": "#F3F2EB",
+    "surface": "#FFFFFF",
+    "ink": "#272D31",
+    "primary": "#3D4B50",
+    "secondary": "#BBC4C4",
+    "accent": "#BC9D69",
+    "water": "#B4C9CF"
+  },
+  {
+    "id": "mint",
+    "name": "Mint Garden",
+    "paper": "#EFF7F3",
+    "surface": "#FFFFFF",
+    "ink": "#254A42",
+    "primary": "#508C7B",
+    "secondary": "#C1DECC",
+    "accent": "#D5C687",
+    "water": "#ADCFD3"
+  },
+  {
+    "id": "ochre",
+    "name": "Ochre Structure",
+    "paper": "#F8F3E8",
+    "surface": "#FFFDF8",
+    "ink": "#403A2E",
+    "primary": "#A78645",
+    "secondary": "#E4D4AD",
+    "accent": "#698C8A",
+    "water": "#BDD4D3"
+  },
+  {
+    "id": "rose",
+    "name": "Rose Stone",
+    "paper": "#F8F1F1",
+    "surface": "#FFFBFA",
+    "ink": "#513E43",
+    "primary": "#A5707C",
+    "secondary": "#DFC5CD",
+    "accent": "#9EB7AC",
+    "water": "#BCD4D7"
+  },
+  {
+    "id": "midnight",
+    "name": "Midnight Orbit",
+    "paper": "#152A3C",
+    "surface": "#244256",
+    "ink": "#E9F1F4",
+    "primary": "#76A4BF",
+    "secondary": "#365A6A",
+    "accent": "#D9BD7D",
+    "water": "#477F97"
+  },
+  {
+    "id": "deep-forest",
+    "name": "Deep Forest",
+    "paper": "#183B32",
+    "surface": "#2A5042",
+    "ink": "#EEF5E9",
+    "primary": "#82AE8D",
+    "secondary": "#3E6853",
+    "accent": "#DDC893",
+    "water": "#649B99"
+  }
+]

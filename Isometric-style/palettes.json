@@ -1,0 +1,122 @@
+[
+  {
+    "id": "ocean",
+    "name": "Ocean Studio",
+    "paper": "#F1F7FB",
+    "surface": "#FFFFFF",
+    "ink": "#193A50",
+    "primary": "#327DAD",
+    "secondary": "#B6D5E4",
+    "accent": "#77B3C5"
+  },
+  {
+    "id": "cobalt",
+    "name": "Cobalt Paper",
+    "paper": "#F3F5FA",
+    "surface": "#FFFFFF",
+    "ink": "#202D48",
+    "primary": "#3457D5",
+    "secondary": "#BCCBF4",
+    "accent": "#879FCB"
+  },
+  {
+    "id": "sage",
+    "name": "Sage Workshop",
+    "paper": "#F3F6EF",
+    "surface": "#FFFFFC",
+    "ink": "#2F463B",
+    "primary": "#5A8870",
+    "secondary": "#CBDACA",
+    "accent": "#B3C29D"
+  },
+  {
+    "id": "sand",
+    "name": "Sand & Stone",
+    "paper": "#F6F3EC",
+    "surface": "#FFFEF9",
+    "ink": "#4B443A",
+    "primary": "#AD8965",
+    "secondary": "#E1D4C0",
+    "accent": "#BBC7BD"
+  },
+  {
+    "id": "lilac",
+    "name": "Lilac Room",
+    "paper": "#F7F4FB",
+    "surface": "#FFFDFE",
+    "ink": "#3F3858",
+    "primary": "#8B7FB2",
+    "secondary": "#D9D2E9",
+    "accent": "#A9B8CF"
+  },
+  {
+    "id": "ice",
+    "name": "Ice Mint",
+    "paper": "#EFF8F7",
+    "surface": "#FFFFFF",
+    "ink": "#244849",
+    "primary": "#4C9996",
+    "secondary": "#C0DEDA",
+    "accent": "#99BCCB"
+  },
+  {
+    "id": "slate",
+    "name": "Slate Office",
+    "paper": "#F1F3F5",
+    "surface": "#FFFFFF",
+    "ink": "#2B394A",
+    "primary": "#637F9D",
+    "secondary": "#CED8E0",
+    "accent": "#A7B8C7"
+  },
+  {
+    "id": "clay",
+    "name": "Clay Studio",
+    "paper": "#FAF4EF",
+    "surface": "#FFFDFC",
+    "ink": "#58433C",
+    "primary": "#BA8270",
+    "secondary": "#E7CFC1",
+    "accent": "#B2C4B7"
+  },
+  {
+    "id": "blueprint",
+    "name": "Blueprint Navy",
+    "paper": "#12283D",
+    "surface": "#183950",
+    "ink": "#D5ECFA",
+    "primary": "#7EBBDD",
+    "secondary": "#2C526D",
+    "accent": "#B9DFF0"
+  },
+  {
+    "id": "midnight",
+    "name": "Midnight Lab",
+    "paper": "#142236",
+    "surface": "#253A52",
+    "ink": "#E2EDF7",
+    "primary": "#557FB2",
+    "secondary": "#365877",
+    "accent": "#8AC5D1"
+  },
+  {
+    "id": "deep-teal",
+    "name": "Deep Teal",
+    "paper": "#152E32",
+    "surface": "#25474B",
+    "ink": "#DEF1EF",
+    "primary": "#609F9C",
+    "secondary": "#365E61",
+    "accent": "#B5DAD4"
+  },
+  {
+    "id": "graphite",
+    "name": "Graphite Mono",
+    "paper": "#F3F3F1",
+    "surface": "#FFFFFF",
+    "ink": "#30373C",
+    "primary": "#6B7981",
+    "secondary": "#CED3D5",
+    "accent": "#A0B4BF"
+  }
+]

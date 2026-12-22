@@ -1,0 +1,31 @@
+{
+  "normalization": "NFC",
+  "output": "outlined SVG; editable copies embed fonts",
+  "missingGlyphs": [],
+  "fonts": {
+    "Sans400": {
+      "file": "FretWiseSans-Regular.ttf",
+      "charactersChecked": 101
+    },
+    "Sans700": {
+      "file": "FretWiseSans-Bold.ttf",
+      "charactersChecked": 96
+    },
+    "Sans800": {
+      "file": "FretWiseSans-ExtraBold.ttf",
+      "charactersChecked": 77
+    },
+    "Editorial500": {
+      "file": "FretWiseEditorial-Medium.ttf",
+      "charactersChecked": 48
+    },
+    "Sans600": {
+      "file": "FretWiseSans-SemiBold.ttf",
+      "charactersChecked": 47
+    },
+    "EditorialItalic500": {
+      "file": "FretWiseEditorial-MediumItalic.ttf",
+      "charactersChecked": 30
+    }
+  }
+}

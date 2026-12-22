@@ -1,0 +1,134 @@
+[
+  {
+    "id": "sage",
+    "name": "Sage & Oat",
+    "paper": "#F4F2E9",
+    "surface": "#FFFEF8",
+    "ink": "#29463B",
+    "primary": "#466F59",
+    "secondary": "#CDDBC5",
+    "accent": "#C6A67B",
+    "water": "#A8C7C1"
+  },
+  {
+    "id": "coast",
+    "name": "Coastal Mist",
+    "paper": "#F1F6F4",
+    "surface": "#FDFFFD",
+    "ink": "#24474A",
+    "primary": "#4D8187",
+    "secondary": "#C6DFDB",
+    "accent": "#C5AF8A",
+    "water": "#92BFCC"
+  },
+  {
+    "id": "clay",
+    "name": "Earth & Clay",
+    "paper": "#F7EFE5",
+    "surface": "#FFFAF3",
+    "ink": "#573F33",
+    "primary": "#8B624B",
+    "secondary": "#DFCEB8",
+    "accent": "#B87859",
+    "water": "#B6C8BE"
+  },
+  {
+    "id": "sand",
+    "name": "Dune & Stone",
+    "paper": "#F6F2E9",
+    "surface": "#FFFCF4",
+    "ink": "#51493A",
+    "primary": "#877D62",
+    "secondary": "#DED5BE",
+    "accent": "#BEA87A",
+    "water": "#B2C1B6"
+  },
+  {
+    "id": "olive",
+    "name": "Olive Grove",
+    "paper": "#F2F2E7",
+    "surface": "#FFFFF7",
+    "ink": "#39432D",
+    "primary": "#6E7951",
+    "secondary": "#D1D8B9",
+    "accent": "#C4AD74",
+    "water": "#B3C6BA"
+  },
+  {
+    "id": "petal",
+    "name": "Petal & Moss",
+    "paper": "#FAF1EF",
+    "surface": "#FFFCF8",
+    "ink": "#513E44",
+    "primary": "#6D8B76",
+    "secondary": "#E8D7D8",
+    "accent": "#C48791",
+    "water": "#BDD2D0"
+  },
+  {
+    "id": "lavender",
+    "name": "Lavender Fog",
+    "paper": "#F4F1F7",
+    "surface": "#FFFCFF",
+    "ink": "#494254",
+    "primary": "#8E85A6",
+    "secondary": "#DAD3E5",
+    "accent": "#B8A1A8",
+    "water": "#B2C8C8"
+  },
+  {
+    "id": "sea-glass",
+    "name": "Sea Glass",
+    "paper": "#EEF6F0",
+    "surface": "#FCFFFC",
+    "ink": "#2C4D43",
+    "primary": "#5B8E79",
+    "secondary": "#C6DFD0",
+    "accent": "#D2BE8C",
+    "water": "#97BDC0"
+  },
+  {
+    "id": "sunset",
+    "name": "Botanical Sunset",
+    "paper": "#F5E9DF",
+    "surface": "#FFF8EF",
+    "ink": "#3C483C",
+    "primary": "#436D58",
+    "secondary": "#DCC6B6",
+    "accent": "#DE9C88",
+    "water": "#ABCABD"
+  },
+  {
+    "id": "cocoa",
+    "name": "Cocoa Linen",
+    "paper": "#F1EAE1",
+    "surface": "#FFF9F1",
+    "ink": "#463C35",
+    "primary": "#786452",
+    "secondary": "#D7C7B3",
+    "accent": "#B59673",
+    "water": "#ADBDB4"
+  },
+  {
+    "id": "midnight",
+    "name": "Moonlit Garden",
+    "paper": "#192E2C",
+    "surface": "#29433F",
+    "ink": "#EAF0E6",
+    "primary": "#85AD99",
+    "secondary": "#3B6256",
+    "accent": "#CDB884",
+    "water": "#659A9C"
+  },
+  {
+    "id": "ink",
+    "name": "Ink Herbarium",
+    "paper": "#EFF1EB",
+    "surface": "#FDFEF8",
+    "ink": "#2E3D36",
+    "primary": "#546D60",
+    "secondary": "#CAD2C5",
+    "accent": "#B6A785",
+    "water": "#A8C1B9"
+  }
+]

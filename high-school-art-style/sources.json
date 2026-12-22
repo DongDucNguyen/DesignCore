@@ -1,0 +1,31 @@
+{
+  "reference": {
+    "url": "https://github.com/DongDucNguyen/MobileProject",
+    "commit": "7f88c8174741e56d39624f673214b2189c964198",
+    "reviewed": [
+      "docs/ui-design.md",
+      "app/lib/app/tokens.dart",
+      "app/lib/app/theme.dart",
+      "app/lib/ui/art.dart"
+    ]
+  },
+  "reused": [
+    {
+      "files": "fonts/FretWiseSans-*.ttf",
+      "source": "app/assets/interface_assets/fonts/runtime",
+      "license": "licenses/bevietnampro-OFL.txt"
+    },
+    {
+      "files": "fonts/FretWiseEditorial-*.ttf",
+      "source": "app/assets/interface_assets/fonts/runtime",
+      "license": "licenses/literata-OFL.txt"
+    },
+    {
+      "file": "artwork/guitar-photocopy.webp",
+      "source": "app/assets/interface_assets/artwork/runtime/guitar-photocopy.webp",
+      "license": "licenses/MobileProject-MIT.txt",
+      "note": "AI-generated decorative artwork as documented in source licenses/README.md; not a guitar technique guide."
+    }
+  ],
+  "adaptation": "New light/night educational compositions adapted from the reference art direction, with separate artwork and text regions. Existing six styles use locally bundled Vietnamese fonts; all delivery text is outlined."
+}

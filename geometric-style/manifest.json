@@ -1,0 +1,3898 @@
+{
+  "version": 1,
+  "styles": [
+    {
+      "id": "landscape",
+      "name": "Geometric Landscape",
+      "palette": 0,
+      "scene": "forest-valley",
+      "desc": "Núi tam giác, cây phân nhánh, đồi cong và dòng sông xếp theo lớp. Gần với tinh thần cảnh quan trong ảnh tham khảo.",
+      "rule": "Xa dùng mảng nhạt, gần dùng màu đậm. Một dòng sông dẫn mắt; tránh phủ chi tiết lên vùng chữ."
+    },
+    {
+      "id": "modular",
+      "name": "Modular Color Blocks",
+      "palette": 2,
+      "scene": "modular-blocks",
+      "desc": "Ghép hình vuông, cung tròn và tam giác theo mô-đun; tiêu đề mạnh, cấu trúc rõ, điểm nhấn cobalt.",
+      "rule": "Giữ cùng kích thước mô-đun. Cân bằng khối đặc và khoảng trắng, một nhãn màu nhấn mỗi cảnh."
+    },
+    {
+      "id": "grid",
+      "name": "Editorial Grid",
+      "palette": 6,
+      "scene": "rhythm-grid",
+      "desc": "Một lưới hình học có nhịp điệu, đi cùng cột số và kiểu chữ rõ ràng. Phù hợp công thức, danh mục và đối chiếu.",
+      "rule": "Mép trái của chữ thẳng theo cột. Chi tiết nằm trong ô hình; các ô kiến thức dùng nền phẳng."
+    },
+    {
+      "id": "botanical",
+      "name": "Botanical Geometry",
+      "palette": 7,
+      "scene": "botanical-garden",
+      "desc": "Lá, cánh hoa và bướm được rút gọn thành hình đối xứng và cung tròn. Phối mint cùng màu giấy sáng.",
+      "rule": "Chọn một cụm hoa chính, lặp hình lá ở hai kích thước. Không thêm texture hoặc bóng 3D."
+    },
+    {
+      "id": "linear",
+      "name": "Linear Rhythm",
+      "palette": 1,
+      "scene": "woven-lines",
+      "desc": "Đường song song, vòng tròn và dải ngang tạo nhịp thị giác. Xanh biển dịu, dùng độ dày nét để phân cấp.",
+      "rule": "Giữ khoảng cách nét đều. Để hình đường nét tách khỏi thẻ chữ; hạn chế hiệu ứng moiré khi thu nhỏ."
+    },
+    {
+      "id": "orbital",
+      "name": "Orbital Night",
+      "palette": 10,
+      "scene": "orbital-balance",
+      "desc": "Vòng đồng tâm, trục đối xứng và điểm tròn trên nền xanh mực. Tạo cảm giác cân bằng và tập trung.",
+      "rule": "Một tâm chính, tối đa ba quỹ đạo. Chữ sáng trên nền tối và màu vàng dịu làm điểm dẫn mắt."
+    }
+  ],
+  "assets": [
+    {
+      "name": "circle",
+      "palette": "forest",
+      "file": "assets/forest/circle.svg"
+    },
+    {
+      "name": "square",
+      "palette": "forest",
+      "file": "assets/forest/square.svg"
+    },
+    {
+      "name": "triangle",
+      "palette": "forest",
+      "file": "assets/forest/triangle.svg"
+    },
+    {
+      "name": "arch",
+      "palette": "forest",
+      "file": "assets/forest/arch.svg"
+    },
+    {
+      "name": "semicircle",
+      "palette": "forest",
+      "file": "assets/forest/semicircle.svg"
+    },
+    {
+      "name": "quarter-circle",
+      "palette": "forest",
+      "file": "assets/forest/quarter-circle.svg"
+    },
+    {
+      "name": "ring",
+      "palette": "forest",
+      "file": "assets/forest/ring.svg"
+    },
+    {
+      "name": "target",
+      "palette": "forest",
+      "file": "assets/forest/target.svg"
+    },
+    {
+      "name": "bars",
+      "palette": "forest",
+      "file": "assets/forest/bars.svg"
+    },
+    {
+      "name": "grid",
+      "palette": "forest",
+      "file": "assets/forest/grid.svg"
+    },
+    {
+      "name": "checker",
+      "palette": "forest",
+      "file": "assets/forest/checker.svg"
+    },
+    {
+      "name": "stripes",
+      "palette": "forest",
+      "file": "assets/forest/stripes.svg"
+    },
+    {
+      "name": "chevrons",
+      "palette": "forest",
+      "file": "assets/forest/chevrons.svg"
+    },
+    {
+      "name": "zigzag",
+      "palette": "forest",
+      "file": "assets/forest/zigzag.svg"
+    },
+    {
+      "name": "burst",
+      "palette": "forest",
+      "file": "assets/forest/burst.svg"
+    },
+    {
+      "name": "waves",
+      "palette": "forest",
+      "file": "assets/forest/waves.svg"
+    },
+    {
+      "name": "mountain",
+      "palette": "forest",
+      "file": "assets/forest/mountain.svg"
+    },
+    {
+      "name": "snow-peak",
+      "palette": "forest",
+      "file": "assets/forest/snow-peak.svg"
+    },
+    {
+      "name": "pine",
+      "palette": "forest",
+      "file": "assets/forest/pine.svg"
+    },
+    {
+      "name": "fern",
+      "palette": "forest",
+      "file": "assets/forest/fern.svg"
+    },
+    {
+      "name": "round-tree",
+      "palette": "forest",
+      "file": "assets/forest/round-tree.svg"
+    },
+    {
+      "name": "leaf",
+      "palette": "forest",
+      "file": "assets/forest/leaf.svg"
+    },
+    {
+      "name": "flower",
+      "palette": "forest",
+      "file": "assets/forest/flower.svg"
+    },
+    {
+      "name": "sun",
+      "palette": "forest",
+      "file": "assets/forest/sun.svg"
+    },
+    {
+      "name": "moon",
+      "palette": "forest",
+      "file": "assets/forest/moon.svg"
+    },
+    {
+      "name": "cloud",
+      "palette": "forest",
+      "file": "assets/forest/cloud.svg"
+    },
+    {
+      "name": "rain",
+      "palette": "forest",
+      "file": "assets/forest/rain.svg"
+    },
+    {
+      "name": "river",
+      "palette": "forest",
+      "file": "assets/forest/river.svg"
+    },
+    {
+      "name": "hills",
+      "palette": "forest",
+      "file": "assets/forest/hills.svg"
+    },
+    {
+      "name": "house",
+      "palette": "forest",
+      "file": "assets/forest/house.svg"
+    },
+    {
+      "name": "balloon",
+      "palette": "forest",
+      "file": "assets/forest/balloon.svg"
+    },
+    {
+      "name": "birds",
+      "palette": "forest",
+      "file": "assets/forest/birds.svg"
+    },
+    {
+      "name": "book",
+      "palette": "forest",
+      "file": "assets/forest/book.svg"
+    },
+    {
+      "name": "pencil",
+      "palette": "forest",
+      "file": "assets/forest/pencil.svg"
+    },
+    {
+      "name": "ruler",
+      "palette": "forest",
+      "file": "assets/forest/ruler.svg"
+    },
+    {
+      "name": "lightbulb",
+      "palette": "forest",
+      "file": "assets/forest/lightbulb.svg"
+    },
+    {
+      "name": "speech",
+      "palette": "forest",
+      "file": "assets/forest/speech.svg"
+    },
+    {
+      "name": "check",
+      "palette": "forest",
+      "file": "assets/forest/check.svg"
+    },
+    {
+      "name": "cross",
+      "palette": "forest",
+      "file": "assets/forest/cross.svg"
+    },
+    {
+      "name": "arrow",
+      "palette": "forest",
+      "file": "assets/forest/arrow.svg"
+    },
+    {
+      "name": "clock",
+      "palette": "forest",
+      "file": "assets/forest/clock.svg"
+    },
+    {
+      "name": "envelope",
+      "palette": "forest",
+      "file": "assets/forest/envelope.svg"
+    },
+    {
+      "name": "window",
+      "palette": "forest",
+      "file": "assets/forest/window.svg"
+    },
+    {
+      "name": "stairs",
+      "palette": "forest",
+      "file": "assets/forest/stairs.svg"
+    },
+    {
+      "name": "flag",
+      "palette": "forest",
+      "file": "assets/forest/flag.svg"
+    },
+    {
+      "name": "bridge",
+      "palette": "forest",
+      "file": "assets/forest/bridge.svg"
+    },
+    {
+      "name": "boat",
+      "palette": "forest",
+      "file": "assets/forest/boat.svg"
+    },
+    {
+      "name": "butterfly",
+      "palette": "forest",
+      "file": "assets/forest/butterfly.svg"
+    },
+    {
+      "name": "circle",
+      "palette": "ocean",
+      "file": "assets/ocean/circle.svg"
+    },
+    {
+      "name": "square",
+      "palette": "ocean",
+      "file": "assets/ocean/square.svg"
+    },
+    {
+      "name": "triangle",
+      "palette": "ocean",
+      "file": "assets/ocean/triangle.svg"
+    },
+    {
+      "name": "arch",
+      "palette": "ocean",
+      "file": "assets/ocean/arch.svg"
+    },
+    {
+      "name": "semicircle",
+      "palette": "ocean",
+      "file": "assets/ocean/semicircle.svg"
+    },
+    {
+      "name": "quarter-circle",
+      "palette": "ocean",
+      "file": "assets/ocean/quarter-circle.svg"
+    },
+    {
+      "name": "ring",
+      "palette": "ocean",
+      "file": "assets/ocean/ring.svg"
+    },
+    {
+      "name": "target",
+      "palette": "ocean",
+      "file": "assets/ocean/target.svg"
+    },
+    {
+      "name": "bars",
+      "palette": "ocean",
+      "file": "assets/ocean/bars.svg"
+    },
+    {
+      "name": "grid",
+      "palette": "ocean",
+      "file": "assets/ocean/grid.svg"
+    },
+    {
+      "name": "checker",
+      "palette": "ocean",
+      "file": "assets/ocean/checker.svg"
+    },
+    {
+      "name": "stripes",
+      "palette": "ocean",
+      "file": "assets/ocean/stripes.svg"
+    },
+    {
+      "name": "chevrons",
+      "palette": "ocean",
+      "file": "assets/ocean/chevrons.svg"
+    },
+    {
+      "name": "zigzag",
+      "palette": "ocean",
+      "file": "assets/ocean/zigzag.svg"
+    },
+    {
+      "name": "burst",
+      "palette": "ocean",
+      "file": "assets/ocean/burst.svg"
+    },
+    {
+      "name": "waves",
+      "palette": "ocean",
+      "file": "assets/ocean/waves.svg"
+    },
+    {
+      "name": "mountain",
+      "palette": "ocean",
+      "file": "assets/ocean/mountain.svg"
+    },
+    {
+      "name": "snow-peak",
+      "palette": "ocean",
+      "file": "assets/ocean/snow-peak.svg"
+    },
+    {
+      "name": "pine",
+      "palette": "ocean",
+      "file": "assets/ocean/pine.svg"
+    },
+    {
+      "name": "fern",
+      "palette": "ocean",
+      "file": "assets/ocean/fern.svg"
+    },
+    {
+      "name": "round-tree",
+      "palette": "ocean",
+      "file": "assets/ocean/round-tree.svg"
+    },
+    {
+      "name": "leaf",
+      "palette": "ocean",
+      "file": "assets/ocean/leaf.svg"
+    },
+    {
+      "name": "flower",
+      "palette": "ocean",
+      "file": "assets/ocean/flower.svg"
+    },
+    {
+      "name": "sun",
+      "palette": "ocean",
+      "file": "assets/ocean/sun.svg"
+    },
+    {
+      "name": "moon",
+      "palette": "ocean",
+      "file": "assets/ocean/moon.svg"
+    },
+    {
+      "name": "cloud",
+      "palette": "ocean",
+      "file": "assets/ocean/cloud.svg"
+    },
+    {
+      "name": "rain",
+      "palette": "ocean",
+      "file": "assets/ocean/rain.svg"
+    },
+    {
+      "name": "river",
+      "palette": "ocean",
+      "file": "assets/ocean/river.svg"
+    },
+    {
+      "name": "hills",
+      "palette": "ocean",
+      "file": "assets/ocean/hills.svg"
+    },
+    {
+      "name": "house",
+      "palette": "ocean",
+      "file": "assets/ocean/house.svg"
+    },
+    {
+      "name": "balloon",
+      "palette": "ocean",
+      "file": "assets/ocean/balloon.svg"
+    },
+    {
+      "name": "birds",
+      "palette": "ocean",
+      "file": "assets/ocean/birds.svg"
+    },
+    {
+      "name": "book",
+      "palette": "ocean",
+      "file": "assets/ocean/book.svg"
+    },
+    {
+      "name": "pencil",
+      "palette": "ocean",
+      "file": "assets/ocean/pencil.svg"
+    },
+    {
+      "name": "ruler",
+      "palette": "ocean",
+      "file": "assets/ocean/ruler.svg"
+    },
+    {
+      "name": "lightbulb",
+      "palette": "ocean",
+      "file": "assets/ocean/lightbulb.svg"
+    },
+    {
+      "name": "speech",
+      "palette": "ocean",
+      "file": "assets/ocean/speech.svg"
+    },
+    {
+      "name": "check",
+      "palette": "ocean",
+      "file": "assets/ocean/check.svg"
+    },
+    {
+      "name": "cross",
+      "palette": "ocean",
+      "file": "assets/ocean/cross.svg"
+    },
+    {
+      "name": "arrow",
+      "palette": "ocean",
+      "file": "assets/ocean/arrow.svg"
+    },
+    {
+      "name": "clock",
+      "palette": "ocean",
+      "file": "assets/ocean/clock.svg"
+    },
+    {
+      "name": "envelope",
+      "palette": "ocean",
+      "file": "assets/ocean/envelope.svg"
+    },
+    {
+      "name": "window",
+      "palette": "ocean",
+      "file": "assets/ocean/window.svg"
+    },
+    {
+      "name": "stairs",
+      "palette": "ocean",
+      "file": "assets/ocean/stairs.svg"
+    },
+    {
+      "name": "flag",
+      "palette": "ocean",
+      "file": "assets/ocean/flag.svg"
+    },
+    {
+      "name": "bridge",
+      "palette": "ocean",
+      "file": "assets/ocean/bridge.svg"
+    },
+    {
+      "name": "boat",
+      "palette": "ocean",
+      "file": "assets/ocean/boat.svg"
+    },
+    {
+      "name": "butterfly",
+      "palette": "ocean",
+      "file": "assets/ocean/butterfly.svg"
+    },
+    {
+      "name": "circle",
+      "palette": "cobalt",
+      "file": "assets/cobalt/circle.svg"
+    },
+    {
+      "name": "square",
+      "palette": "cobalt",
+      "file": "assets/cobalt/square.svg"
+    },
+    {
+      "name": "triangle",
+      "palette": "cobalt",
+      "file": "assets/cobalt/triangle.svg"
+    },
+    {
+      "name": "arch",
+      "palette": "cobalt",
+      "file": "assets/cobalt/arch.svg"
+    },
+    {
+      "name": "semicircle",
+      "palette": "cobalt",
+      "file": "assets/cobalt/semicircle.svg"
+    },
+    {
+      "name": "quarter-circle",
+      "palette": "cobalt",
+      "file": "assets/cobalt/quarter-circle.svg"
+    },
+    {
+      "name": "ring",
+      "palette": "cobalt",
+      "file": "assets/cobalt/ring.svg"
+    },
+    {
+      "name": "target",
+      "palette": "cobalt",
+      "file": "assets/cobalt/target.svg"
+    },
+    {
+      "name": "bars",
+      "palette": "cobalt",
+      "file": "assets/cobalt/bars.svg"
+    },
+    {
+      "name": "grid",
+      "palette": "cobalt",
+      "file": "assets/cobalt/grid.svg"
+    },
+    {
+      "name": "checker",
+      "palette": "cobalt",
+      "file": "assets/cobalt/checker.svg"
+    },
+    {
+      "name": "stripes",
+      "palette": "cobalt",
+      "file": "assets/cobalt/stripes.svg"
+    },
+    {
+      "name": "chevrons",
+      "palette": "cobalt",
+      "file": "assets/cobalt/chevrons.svg"
+    },
+    {
+      "name": "zigzag",
+      "palette": "cobalt",
+      "file": "assets/cobalt/zigzag.svg"
+    },
+    {
+      "name": "burst",
+      "palette": "cobalt",
+      "file": "assets/cobalt/burst.svg"
+    },
+    {
+      "name": "waves",
+      "palette": "cobalt",
+      "file": "assets/cobalt/waves.svg"
+    },
+    {
+      "name": "mountain",
+      "palette": "cobalt",
+      "file": "assets/cobalt/mountain.svg"
+    },
+    {
+      "name": "snow-peak",
+      "palette": "cobalt",
+      "file": "assets/cobalt/snow-peak.svg"
+    },
+    {
+      "name": "pine",
+      "palette": "cobalt",
+      "file": "assets/cobalt/pine.svg"
+    },
+    {
+      "name": "fern",
+      "palette": "cobalt",
+      "file": "assets/cobalt/fern.svg"
+    },
+    {
+      "name": "round-tree",
+      "palette": "cobalt",
+      "file": "assets/cobalt/round-tree.svg"
+    },
+    {
+      "name": "leaf",
+      "palette": "cobalt",
+      "file": "assets/cobalt/leaf.svg"
+    },
+    {
+      "name": "flower",
+      "palette": "cobalt",
+      "file": "assets/cobalt/flower.svg"
+    },
+    {
+      "name": "sun",
+      "palette": "cobalt",
+      "file": "assets/cobalt/sun.svg"
+    },
+    {
+      "name": "moon",
+      "palette": "cobalt",
+      "file": "assets/cobalt/moon.svg"
+    },
+    {
+      "name": "cloud",
+      "palette": "cobalt",
+      "file": "assets/cobalt/cloud.svg"
+    },
+    {
+      "name": "rain",
+      "palette": "cobalt",
+      "file": "assets/cobalt/rain.svg"
+    },
+    {
+      "name": "river",
+      "palette": "cobalt",
+      "file": "assets/cobalt/river.svg"
+    },
+    {
+      "name": "hills",
+      "palette": "cobalt",
+      "file": "assets/cobalt/hills.svg"
+    },
+    {
+      "name": "house",
+      "palette": "cobalt",
+      "file": "assets/cobalt/house.svg"
+    },
+    {
+      "name": "balloon",
+      "palette": "cobalt",
+      "file": "assets/cobalt/balloon.svg"
+    },
+    {
+      "name": "birds",
+      "palette": "cobalt",
+      "file": "assets/cobalt/birds.svg"
+    },
+    {
+      "name": "book",
+      "palette": "cobalt",
+      "file": "assets/cobalt/book.svg"
+    },
+    {
+      "name": "pencil",
+      "palette": "cobalt",
+      "file": "assets/cobalt/pencil.svg"
+    },
+    {
+      "name": "ruler",
+      "palette": "cobalt",
+      "file": "assets/cobalt/ruler.svg"
+    },
+    {
+      "name": "lightbulb",
+      "palette": "cobalt",
+      "file": "assets/cobalt/lightbulb.svg"
+    },
+    {
+      "name": "speech",
+      "palette": "cobalt",
+      "file": "assets/cobalt/speech.svg"
+    },
+    {
+      "name": "check",
+      "palette": "cobalt",
+      "file": "assets/cobalt/check.svg"
+    },
+    {
+      "name": "cross",
+      "palette": "cobalt",
+      "file": "assets/cobalt/cross.svg"
+    },
+    {
+      "name": "arrow",
+      "palette": "cobalt",
+      "file": "assets/cobalt/arrow.svg"
+    },
+    {
+      "name": "clock",
+      "palette": "cobalt",
+      "file": "assets/cobalt/clock.svg"
+    },
+    {
+      "name": "envelope",
+      "palette": "cobalt",
+      "file": "assets/cobalt/envelope.svg"
+    },
+    {
+      "name": "window",
+      "palette": "cobalt",
+      "file": "assets/cobalt/window.svg"
+    },
+    {
+      "name": "stairs",
+      "palette": "cobalt",
+      "file": "assets/cobalt/stairs.svg"
+    },
+    {
+      "name": "flag",
+      "palette": "cobalt",
+      "file": "assets/cobalt/flag.svg"
+    },
+    {
+      "name": "bridge",
+      "palette": "cobalt",
+      "file": "assets/cobalt/bridge.svg"
+    },
+    {
+      "name": "boat",
+      "palette": "cobalt",
+      "file": "assets/cobalt/boat.svg"
+    },
+    {
+      "name": "butterfly",
+      "palette": "cobalt",
+      "file": "assets/cobalt/butterfly.svg"
+    },
+    {
+      "name": "circle",
+      "palette": "sage",
+      "file": "assets/sage/circle.svg"
+    },
+    {
+      "name": "square",
+      "palette": "sage",
+      "file": "assets/sage/square.svg"
+    },
+    {
+      "name": "triangle",
+      "palette": "sage",
+      "file": "assets/sage/triangle.svg"
+    },
+    {
+      "name": "arch",
+      "palette": "sage",
+      "file": "assets/sage/arch.svg"
+    },
+    {
+      "name": "semicircle",
+      "palette": "sage",
+      "file": "assets/sage/semicircle.svg"
+    },
+    {
+      "name": "quarter-circle",
+      "palette": "sage",
+      "file": "assets/sage/quarter-circle.svg"
+    },
+    {
+      "name": "ring",
+      "palette": "sage",
+      "file": "assets/sage/ring.svg"
+    },
+    {
+      "name": "target",
+      "palette": "sage",
+      "file": "assets/sage/target.svg"
+    },
+    {
+      "name": "bars",
+      "palette": "sage",
+      "file": "assets/sage/bars.svg"
+    },
+    {
+      "name": "grid",
+      "palette": "sage",
+      "file": "assets/sage/grid.svg"
+    },
+    {
+      "name": "checker",
+      "palette": "sage",
+      "file": "assets/sage/checker.svg"
+    },
+    {
+      "name": "stripes",
+      "palette": "sage",
+      "file": "assets/sage/stripes.svg"
+    },
+    {
+      "name": "chevrons",
+      "palette": "sage",
+      "file": "assets/sage/chevrons.svg"
+    },
+    {
+      "name": "zigzag",
+      "palette": "sage",
+      "file": "assets/sage/zigzag.svg"
+    },
+    {
+      "name": "burst",
+      "palette": "sage",
+      "file": "assets/sage/burst.svg"
+    },
+    {
+      "name": "waves",
+      "palette": "sage",
+      "file": "assets/sage/waves.svg"
+    },
+    {
+      "name": "mountain",
+      "palette": "sage",
+      "file": "assets/sage/mountain.svg"
+    },
+    {
+      "name": "snow-peak",
+      "palette": "sage",
+      "file": "assets/sage/snow-peak.svg"
+    },
+    {
+      "name": "pine",
+      "palette": "sage",
+      "file": "assets/sage/pine.svg"
+    },
+    {
+      "name": "fern",
+      "palette": "sage",
+      "file": "assets/sage/fern.svg"
+    },
+    {
+      "name": "round-tree",
+      "palette": "sage",
+      "file": "assets/sage/round-tree.svg"
+    },
+    {
+      "name": "leaf",
+      "palette": "sage",
+      "file": "assets/sage/leaf.svg"
+    },
+    {
+      "name": "flower",
+      "palette": "sage",
+      "file": "assets/sage/flower.svg"
+    },
+    {
+      "name": "sun",
+      "palette": "sage",
+      "file": "assets/sage/sun.svg"
+    },
+    {
+      "name": "moon",
+      "palette": "sage",
+      "file": "assets/sage/moon.svg"
+    },
+    {
+      "name": "cloud",
+      "palette": "sage",
+      "file": "assets/sage/cloud.svg"
+    },
+    {
+      "name": "rain",
+      "palette": "sage",
+      "file": "assets/sage/rain.svg"
+    },
+    {
+      "name": "river",
+      "palette": "sage",
+      "file": "assets/sage/river.svg"
+    },
+    {
+      "name": "hills",
+      "palette": "sage",
+      "file": "assets/sage/hills.svg"
+    },
+    {
+      "name": "house",
+      "palette": "sage",
+      "file": "assets/sage/house.svg"
+    },
+    {
+      "name": "balloon",
+      "palette": "sage",
+      "file": "assets/sage/balloon.svg"
+    },
+    {
+      "name": "birds",
+      "palette": "sage",
+      "file": "assets/sage/birds.svg"
+    },
+    {
+      "name": "book",
+      "palette": "sage",
+      "file": "assets/sage/book.svg"
+    },
+    {
+      "name": "pencil",
+      "palette": "sage",
+      "file": "assets/sage/pencil.svg"
+    },
+    {
+      "name": "ruler",
+      "palette": "sage",
+      "file": "assets/sage/ruler.svg"
+    },
+    {
+      "name": "lightbulb",
+      "palette": "sage",
+      "file": "assets/sage/lightbulb.svg"
+    },
+    {
+      "name": "speech",
+      "palette": "sage",
+      "file": "assets/sage/speech.svg"
+    },
+    {
+      "name": "check",
+      "palette": "sage",
+      "file": "assets/sage/check.svg"
+    },
+    {
+      "name": "cross",
+      "palette": "sage",
+      "file": "assets/sage/cross.svg"
+    },
+    {
+      "name": "arrow",
+      "palette": "sage",
+      "file": "assets/sage/arrow.svg"
+    },
+    {
+      "name": "clock",
+      "palette": "sage",
+      "file": "assets/sage/clock.svg"
+    },
+    {
+      "name": "envelope",
+      "palette": "sage",
+      "file": "assets/sage/envelope.svg"
+    },
+    {
+      "name": "window",
+      "palette": "sage",
+      "file": "assets/sage/window.svg"
+    },
+    {
+      "name": "stairs",
+      "palette": "sage",
+      "file": "assets/sage/stairs.svg"
+    },
+    {
+      "name": "flag",
+      "palette": "sage",
+      "file": "assets/sage/flag.svg"
+    },
+    {
+      "name": "bridge",
+      "palette": "sage",
+      "file": "assets/sage/bridge.svg"
+    },
+    {
+      "name": "boat",
+      "palette": "sage",
+      "file": "assets/sage/boat.svg"
+    },
+    {
+      "name": "butterfly",
+      "palette": "sage",
+      "file": "assets/sage/butterfly.svg"
+    },
+    {
+      "name": "circle",
+      "palette": "clay",
+      "file": "assets/clay/circle.svg"
+    },
+    {
+      "name": "square",
+      "palette": "clay",
+      "file": "assets/clay/square.svg"
+    },
+    {
+      "name": "triangle",
+      "palette": "clay",
+      "file": "assets/clay/triangle.svg"
+    },
+    {
+      "name": "arch",
+      "palette": "clay",
+      "file": "assets/clay/arch.svg"
+    },
+    {
+      "name": "semicircle",
+      "palette": "clay",
+      "file": "assets/clay/semicircle.svg"
+    },
+    {
+      "name": "quarter-circle",
+      "palette": "clay",
+      "file": "assets/clay/quarter-circle.svg"
+    },
+    {
+      "name": "ring",
+      "palette": "clay",
+      "file": "assets/clay/ring.svg"
+    },
+    {
+      "name": "target",
+      "palette": "clay",
+      "file": "assets/clay/target.svg"
+    },
+    {
+      "name": "bars",
+      "palette": "clay",
+      "file": "assets/clay/bars.svg"
+    },
+    {
+      "name": "grid",
+      "palette": "clay",
+      "file": "assets/clay/grid.svg"
+    },
+    {
+      "name": "checker",
+      "palette": "clay",
+      "file": "assets/clay/checker.svg"
+    },
+    {
+      "name": "stripes",
+      "palette": "clay",
+      "file": "assets/clay/stripes.svg"
+    },
+    {
+      "name": "chevrons",
+      "palette": "clay",
+      "file": "assets/clay/chevrons.svg"
+    },
+    {
+      "name": "zigzag",
+      "palette": "clay",
+      "file": "assets/clay/zigzag.svg"
+    },
+    {
+      "name": "burst",
+      "palette": "clay",
+      "file": "assets/clay/burst.svg"
+    },
+    {
+      "name": "waves",
+      "palette": "clay",
+      "file": "assets/clay/waves.svg"
+    },
+    {
+      "name": "mountain",
+      "palette": "clay",
+      "file": "assets/clay/mountain.svg"
+    },
+    {
+      "name": "snow-peak",
+      "palette": "clay",
+      "file": "assets/clay/snow-peak.svg"
+    },
+    {
+      "name": "pine",
+      "palette": "clay",
+      "file": "assets/clay/pine.svg"
+    },
+    {
+      "name": "fern",
+      "palette": "clay",
+      "file": "assets/clay/fern.svg"
+    },
+    {
+      "name": "round-tree",
+      "palette": "clay",
+      "file": "assets/clay/round-tree.svg"
+    },
+    {
+      "name": "leaf",
+      "palette": "clay",
+      "file": "assets/clay/leaf.svg"
+    },
+    {
+      "name": "flower",
+      "palette": "clay",
+      "file": "assets/clay/flower.svg"
+    },
+    {
+      "name": "sun",
+      "palette": "clay",
+      "file": "assets/clay/sun.svg"
+    },
+    {
+      "name": "moon",
+      "palette": "clay",
+      "file": "assets/clay/moon.svg"
+    },
+    {
+      "name": "cloud",
+      "palette": "clay",
+      "file": "assets/clay/cloud.svg"
+    },
+    {
+      "name": "rain",
+      "palette": "clay",
+      "file": "assets/clay/rain.svg"
+    },
+    {
+      "name": "river",
+      "palette": "clay",
+      "file": "assets/clay/river.svg"
+    },
+    {
+      "name": "hills",
+      "palette": "clay",
+      "file": "assets/clay/hills.svg"
+    },
+    {
+      "name": "house",
+      "palette": "clay",
+      "file": "assets/clay/house.svg"
+    },
+    {
+      "name": "balloon",
+      "palette": "clay",
+      "file": "assets/clay/balloon.svg"
+    },
+    {
+      "name": "birds",
+      "palette": "clay",
+      "file": "assets/clay/birds.svg"
+    },
+    {
+      "name": "book",
+      "palette": "clay",
+      "file": "assets/clay/book.svg"
+    },
+    {
+      "name": "pencil",
+      "palette": "clay",
+      "file": "assets/clay/pencil.svg"
+    },
+    {
+      "name": "ruler",
+      "palette": "clay",
+      "file": "assets/clay/ruler.svg"
+    },
+    {
+      "name": "lightbulb",
+      "palette": "clay",
+      "file": "assets/clay/lightbulb.svg"
+    },
+    {
+      "name": "speech",
+      "palette": "clay",
+      "file": "assets/clay/speech.svg"
+    },
+    {
+      "name": "check",
+      "palette": "clay",
+      "file": "assets/clay/check.svg"
+    },
+    {
+      "name": "cross",
+      "palette": "clay",
+      "file": "assets/clay/cross.svg"
+    },
+    {
+      "name": "arrow",
+      "palette": "clay",
+      "file": "assets/clay/arrow.svg"
+    },
+    {
+      "name": "clock",
+      "palette": "clay",
+      "file": "assets/clay/clock.svg"
+    },
+    {
+      "name": "envelope",
+      "palette": "clay",
+      "file": "assets/clay/envelope.svg"
+    },
+    {
+      "name": "window",
+      "palette": "clay",
+      "file": "assets/clay/window.svg"
+    },
+    {
+      "name": "stairs",
+      "palette": "clay",
+      "file": "assets/clay/stairs.svg"
+    },
+    {
+      "name": "flag",
+      "palette": "clay",
+      "file": "assets/clay/flag.svg"
+    },
+    {
+      "name": "bridge",
+      "palette": "clay",
+      "file": "assets/clay/bridge.svg"
+    },
+    {
+      "name": "boat",
+      "palette": "clay",
+      "file": "assets/clay/boat.svg"
+    },
+    {
+      "name": "butterfly",
+      "palette": "clay",
+      "file": "assets/clay/butterfly.svg"
+    },
+    {
+      "name": "circle",
+      "palette": "lilac",
+      "file": "assets/lilac/circle.svg"
+    },
+    {
+      "name": "square",
+      "palette": "lilac",
+      "file": "assets/lilac/square.svg"
+    },
+    {
+      "name": "triangle",
+      "palette": "lilac",
+      "file": "assets/lilac/triangle.svg"
+    },
+    {
+      "name": "arch",
+      "palette": "lilac",
+      "file": "assets/lilac/arch.svg"
+    },
+    {
+      "name": "semicircle",
+      "palette": "lilac",
+      "file": "assets/lilac/semicircle.svg"
+    },
+    {
+      "name": "quarter-circle",
+      "palette": "lilac",
+      "file": "assets/lilac/quarter-circle.svg"
+    },
+    {
+      "name": "ring",
+      "palette": "lilac",
+      "file": "assets/lilac/ring.svg"
+    },
+    {
+      "name": "target",
+      "palette": "lilac",
+      "file": "assets/lilac/target.svg"
+    },
+    {
+      "name": "bars",
+      "palette": "lilac",
+      "file": "assets/lilac/bars.svg"
+    },
+    {
+      "name": "grid",
+      "palette": "lilac",
+      "file": "assets/lilac/grid.svg"
+    },
+    {
+      "name": "checker",
+      "palette": "lilac",
+      "file": "assets/lilac/checker.svg"
+    },
+    {
+      "name": "stripes",
+      "palette": "lilac",
+      "file": "assets/lilac/stripes.svg"
+    },
+    {
+      "name": "chevrons",
+      "palette": "lilac",
+      "file": "assets/lilac/chevrons.svg"
+    },
+    {
+      "name": "zigzag",
+      "palette": "lilac",
+      "file": "assets/lilac/zigzag.svg"
+    },
+    {
+      "name": "burst",
+      "palette": "lilac",
+      "file": "assets/lilac/burst.svg"
+    },
+    {
+      "name": "waves",
+      "palette": "lilac",
+      "file": "assets/lilac/waves.svg"
+    },
+    {
+      "name": "mountain",
+      "palette": "lilac",
+      "file": "assets/lilac/mountain.svg"
+    },
+    {
+      "name": "snow-peak",
+      "palette": "lilac",
+      "file": "assets/lilac/snow-peak.svg"
+    },
+    {
+      "name": "pine",
+      "palette": "lilac",
+      "file": "assets/lilac/pine.svg"
+    },
+    {
+      "name": "fern",
+      "palette": "lilac",
+      "file": "assets/lilac/fern.svg"
+    },
+    {
+      "name": "round-tree",
+      "palette": "lilac",
+      "file": "assets/lilac/round-tree.svg"
+    },
+    {
+      "name": "leaf",
+      "palette": "lilac",
+      "file": "assets/lilac/leaf.svg"
+    },
+    {
+      "name": "flower",
+      "palette": "lilac",
+      "file": "assets/lilac/flower.svg"
+    },
+    {
+      "name": "sun",
+      "palette": "lilac",
+      "file": "assets/lilac/sun.svg"
+    },
+    {
+      "name": "moon",
+      "palette": "lilac",
+      "file": "assets/lilac/moon.svg"
+    },
+    {
+      "name": "cloud",
+      "palette": "lilac",
+      "file": "assets/lilac/cloud.svg"
+    },
+    {
+      "name": "rain",
+      "palette": "lilac",
+      "file": "assets/lilac/rain.svg"
+    },
+    {
+      "name": "river",
+      "palette": "lilac",
+      "file": "assets/lilac/river.svg"
+    },
+    {
+      "name": "hills",
+      "palette": "lilac",
+      "file": "assets/lilac/hills.svg"
+    },
+    {
+      "name": "house",
+      "palette": "lilac",
+      "file": "assets/lilac/house.svg"
+    },
+    {
+      "name": "balloon",
+      "palette": "lilac",
+      "file": "assets/lilac/balloon.svg"
+    },
+    {
+      "name": "birds",
+      "palette": "lilac",
+      "file": "assets/lilac/birds.svg"
+    },
+    {
+      "name": "book",
+      "palette": "lilac",
+      "file": "assets/lilac/book.svg"
+    },
+    {
+      "name": "pencil",
+      "palette": "lilac",
+      "file": "assets/lilac/pencil.svg"
+    },
+    {
+      "name": "ruler",
+      "palette": "lilac",
+      "file": "assets/lilac/ruler.svg"
+    },
+    {
+      "name": "lightbulb",
+      "palette": "lilac",
+      "file": "assets/lilac/lightbulb.svg"
+    },
+    {
+      "name": "speech",
+      "palette": "lilac",
+      "file": "assets/lilac/speech.svg"
+    },
+    {
+      "name": "check",
+      "palette": "lilac",
+      "file": "assets/lilac/check.svg"
+    },
+    {
+      "name": "cross",
+      "palette": "lilac",
+      "file": "assets/lilac/cross.svg"
+    },
+    {
+      "name": "arrow",
+      "palette": "lilac",
+      "file": "assets/lilac/arrow.svg"
+    },
+    {
+      "name": "clock",
+      "palette": "lilac",
+      "file": "assets/lilac/clock.svg"
+    },
+    {
+      "name": "envelope",
+      "palette": "lilac",
+      "file": "assets/lilac/envelope.svg"
+    },
+    {
+      "name": "window",
+      "palette": "lilac",
+      "file": "assets/lilac/window.svg"
+    },
+    {
+      "name": "stairs",
+      "palette": "lilac",
+      "file": "assets/lilac/stairs.svg"
+    },
+    {
+      "name": "flag",
+      "palette": "lilac",
+      "file": "assets/lilac/flag.svg"
+    },
+    {
+      "name": "bridge",
+      "palette": "lilac",
+      "file": "assets/lilac/bridge.svg"
+    },
+    {
+      "name": "boat",
+      "palette": "lilac",
+      "file": "assets/lilac/boat.svg"
+    },
+    {
+      "name": "butterfly",
+      "palette": "lilac",
+      "file": "assets/lilac/butterfly.svg"
+    },
+    {
+      "name": "circle",
+      "palette": "ink",
+      "file": "assets/ink/circle.svg"
+    },
+    {
+      "name": "square",
+      "palette": "ink",
+      "file": "assets/ink/square.svg"
+    },
+    {
+      "name": "triangle",
+      "palette": "ink",
+      "file": "assets/ink/triangle.svg"
+    },
+    {
+      "name": "arch",
+      "palette": "ink",
+      "file": "assets/ink/arch.svg"
+    },
+    {
+      "name": "semicircle",
+      "palette": "ink",
+      "file": "assets/ink/semicircle.svg"
+    },
+    {
+      "name": "quarter-circle",
+      "palette": "ink",
+      "file": "assets/ink/quarter-circle.svg"
+    },
+    {
+      "name": "ring",
+      "palette": "ink",
+      "file": "assets/ink/ring.svg"
+    },
+    {
+      "name": "target",
+      "palette": "ink",
+      "file": "assets/ink/target.svg"
+    },
+    {
+      "name": "bars",
+      "palette": "ink",
+      "file": "assets/ink/bars.svg"
+    },
+    {
+      "name": "grid",
+      "palette": "ink",
+      "file": "assets/ink/grid.svg"
+    },
+    {
+      "name": "checker",
+      "palette": "ink",
+      "file": "assets/ink/checker.svg"
+    },
+    {
+      "name": "stripes",
+      "palette": "ink",
+      "file": "assets/ink/stripes.svg"
+    },
+    {
+      "name": "chevrons",
+      "palette": "ink",
+      "file": "assets/ink/chevrons.svg"
+    },
+    {
+      "name": "zigzag",
+      "palette": "ink",
+      "file": "assets/ink/zigzag.svg"
+    },
+    {
+      "name": "burst",
+      "palette": "ink",
+      "file": "assets/ink/burst.svg"
+    },
+    {
+      "name": "waves",
+      "palette": "ink",
+      "file": "assets/ink/waves.svg"
+    },
+    {
+      "name": "mountain",
+      "palette": "ink",
+      "file": "assets/ink/mountain.svg"
+    },
+    {
+      "name": "snow-peak",
+      "palette": "ink",
+      "file": "assets/ink/snow-peak.svg"
+    },
+    {
+      "name": "pine",
+      "palette": "ink",
+      "file": "assets/ink/pine.svg"
+    },
+    {
+      "name": "fern",
+      "palette": "ink",
+      "file": "assets/ink/fern.svg"
+    },
+    {
+      "name": "round-tree",
+      "palette": "ink",
+      "file": "assets/ink/round-tree.svg"
+    },
+    {
+      "name": "leaf",
+      "palette": "ink",
+      "file": "assets/ink/leaf.svg"
+    },
+    {
+      "name": "flower",
+      "palette": "ink",
+      "file": "assets/ink/flower.svg"
+    },
+    {
+      "name": "sun",
+      "palette": "ink",
+      "file": "assets/ink/sun.svg"
+    },
+    {
+      "name": "moon",
+      "palette": "ink",
+      "file": "assets/ink/moon.svg"
+    },
+    {
+      "name": "cloud",
+      "palette": "ink",
+      "file": "assets/ink/cloud.svg"
+    },
+    {
+      "name": "rain",
+      "palette": "ink",
+      "file": "assets/ink/rain.svg"
+    },
+    {
+      "name": "river",
+      "palette": "ink",
+      "file": "assets/ink/river.svg"
+    },
+    {
+      "name": "hills",
+      "palette": "ink",
+      "file": "assets/ink/hills.svg"
+    },
+    {
+      "name": "house",
+      "palette": "ink",
+      "file": "assets/ink/house.svg"
+    },
+    {
+      "name": "balloon",
+      "palette": "ink",
+      "file": "assets/ink/balloon.svg"
+    },
+    {
+      "name": "birds",
+      "palette": "ink",
+      "file": "assets/ink/birds.svg"
+    },
+    {
+      "name": "book",
+      "palette": "ink",
+      "file": "assets/ink/book.svg"
+    },
+    {
+      "name": "pencil",
+      "palette": "ink",
+      "file": "assets/ink/pencil.svg"
+    },
+    {
+      "name": "ruler",
+      "palette": "ink",
+      "file": "assets/ink/ruler.svg"
+    },
+    {
+      "name": "lightbulb",
+      "palette": "ink",
+      "file": "assets/ink/lightbulb.svg"
+    },
+    {
+      "name": "speech",
+      "palette": "ink",
+      "file": "assets/ink/speech.svg"
+    },
+    {
+      "name": "check",
+      "palette": "ink",
+      "file": "assets/ink/check.svg"
+    },
+    {
+      "name": "cross",
+      "palette": "ink",
+      "file": "assets/ink/cross.svg"
+    },
+    {
+      "name": "arrow",
+      "palette": "ink",
+      "file": "assets/ink/arrow.svg"
+    },
+    {
+      "name": "clock",
+      "palette": "ink",
+      "file": "assets/ink/clock.svg"
+    },
+    {
+      "name": "envelope",
+      "palette": "ink",
+      "file": "assets/ink/envelope.svg"
+    },
+    {
+      "name": "window",
+      "palette": "ink",
+      "file": "assets/ink/window.svg"
+    },
+    {
+      "name": "stairs",
+      "palette": "ink",
+      "file": "assets/ink/stairs.svg"
+    },
+    {
+      "name": "flag",
+      "palette": "ink",
+      "file": "assets/ink/flag.svg"
+    },
+    {
+      "name": "bridge",
+      "palette": "ink",
+      "file": "assets/ink/bridge.svg"
+    },
+    {
+      "name": "boat",
+      "palette": "ink",
+      "file": "assets/ink/boat.svg"
+    },
+    {
+      "name": "butterfly",
+      "palette": "ink",
+      "file": "assets/ink/butterfly.svg"
+    },
+    {
+      "name": "circle",
+      "palette": "mint",
+      "file": "assets/mint/circle.svg"
+    },
+    {
+      "name": "square",
+      "palette": "mint",
+      "file": "assets/mint/square.svg"
+    },
+    {
+      "name": "triangle",
+      "palette": "mint",
+      "file": "assets/mint/triangle.svg"
+    },
+    {
+      "name": "arch",
+      "palette": "mint",
+      "file": "assets/mint/arch.svg"
+    },
+    {
+      "name": "semicircle",
+      "palette": "mint",
+      "file": "assets/mint/semicircle.svg"
+    },
+    {
+      "name": "quarter-circle",
+      "palette": "mint",
+      "file": "assets/mint/quarter-circle.svg"
+    },
+    {
+      "name": "ring",
+      "palette": "mint",
+      "file": "assets/mint/ring.svg"
+    },
+    {
+      "name": "target",
+      "palette": "mint",
+      "file": "assets/mint/target.svg"
+    },
+    {
+      "name": "bars",
+      "palette": "mint",
+      "file": "assets/mint/bars.svg"
+    },
+    {
+      "name": "grid",
+      "palette": "mint",
+      "file": "assets/mint/grid.svg"
+    },
+    {
+      "name": "checker",
+      "palette": "mint",
+      "file": "assets/mint/checker.svg"
+    },
+    {
+      "name": "stripes",
+      "palette": "mint",
+      "file": "assets/mint/stripes.svg"
+    },
+    {
+      "name": "chevrons",
+      "palette": "mint",
+      "file": "assets/mint/chevrons.svg"
+    },
+    {
+      "name": "zigzag",
+      "palette": "mint",
+      "file": "assets/mint/zigzag.svg"
+    },
+    {
+      "name": "burst",
+      "palette": "mint",
+      "file": "assets/mint/burst.svg"
+    },
+    {
+      "name": "waves",
+      "palette": "mint",
+      "file": "assets/mint/waves.svg"
+    },
+    {
+      "name": "mountain",
+      "palette": "mint",
+      "file": "assets/mint/mountain.svg"
+    },
+    {
+      "name": "snow-peak",
+      "palette": "mint",
+      "file": "assets/mint/snow-peak.svg"
+    },
+    {
+      "name": "pine",
+      "palette": "mint",
+      "file": "assets/mint/pine.svg"
+    },
+    {
+      "name": "fern",
+      "palette": "mint",
+      "file": "assets/mint/fern.svg"
+    },
+    {
+      "name": "round-tree",
+      "palette": "mint",
+      "file": "assets/mint/round-tree.svg"
+    },
+    {
+      "name": "leaf",
+      "palette": "mint",
+      "file": "assets/mint/leaf.svg"
+    },
+    {
+      "name": "flower",
+      "palette": "mint",
+      "file": "assets/mint/flower.svg"
+    },
+    {
+      "name": "sun",
+      "palette": "mint",
+      "file": "assets/mint/sun.svg"
+    },
+    {
+      "name": "moon",
+      "palette": "mint",
+      "file": "assets/mint/moon.svg"
+    },
+    {
+      "name": "cloud",
+      "palette": "mint",
+      "file": "assets/mint/cloud.svg"
+    },
+    {
+      "name": "rain",
+      "palette": "mint",
+      "file": "assets/mint/rain.svg"
+    },
+    {
+      "name": "river",
+      "palette": "mint",
+      "file": "assets/mint/river.svg"
+    },
+    {
+      "name": "hills",
+      "palette": "mint",
+      "file": "assets/mint/hills.svg"
+    },
+    {
+      "name": "house",
+      "palette": "mint",
+      "file": "assets/mint/house.svg"
+    },
+    {
+      "name": "balloon",
+      "palette": "mint",
+      "file": "assets/mint/balloon.svg"
+    },
+    {
+      "name": "birds",
+      "palette": "mint",
+      "file": "assets/mint/birds.svg"
+    },
+    {
+      "name": "book",
+      "palette": "mint",
+      "file": "assets/mint/book.svg"
+    },
+    {
+      "name": "pencil",
+      "palette": "mint",
+      "file": "assets/mint/pencil.svg"
+    },
+    {
+      "name": "ruler",
+      "palette": "mint",
+      "file": "assets/mint/ruler.svg"
+    },
+    {
+      "name": "lightbulb",
+      "palette": "mint",
+      "file": "assets/mint/lightbulb.svg"
+    },
+    {
+      "name": "speech",
+      "palette": "mint",
+      "file": "assets/mint/speech.svg"
+    },
+    {
+      "name": "check",
+      "palette": "mint",
+      "file": "assets/mint/check.svg"
+    },
+    {
+      "name": "cross",
+      "palette": "mint",
+      "file": "assets/mint/cross.svg"
+    },
+    {
+      "name": "arrow",
+      "palette": "mint",
+      "file": "assets/mint/arrow.svg"
+    },
+    {
+      "name": "clock",
+      "palette": "mint",
+      "file": "assets/mint/clock.svg"
+    },
+    {
+      "name": "envelope",
+      "palette": "mint",
+      "file": "assets/mint/envelope.svg"
+    },
+    {
+      "name": "window",
+      "palette": "mint",
+      "file": "assets/mint/window.svg"
+    },
+    {
+      "name": "stairs",
+      "palette": "mint",
+      "file": "assets/mint/stairs.svg"
+    },
+    {
+      "name": "flag",
+      "palette": "mint",
+      "file": "assets/mint/flag.svg"
+    },
+    {
+      "name": "bridge",
+      "palette": "mint",
+      "file": "assets/mint/bridge.svg"
+    },
+    {
+      "name": "boat",
+      "palette": "mint",
+      "file": "assets/mint/boat.svg"
+    },
+    {
+      "name": "butterfly",
+      "palette": "mint",
+      "file": "assets/mint/butterfly.svg"
+    },
+    {
+      "name": "circle",
+      "palette": "ochre",
+      "file": "assets/ochre/circle.svg"
+    },
+    {
+      "name": "square",
+      "palette": "ochre",
+      "file": "assets/ochre/square.svg"
+    },
+    {
+      "name": "triangle",
+      "palette": "ochre",
+      "file": "assets/ochre/triangle.svg"
+    },
+    {
+      "name": "arch",
+      "palette": "ochre",
+      "file": "assets/ochre/arch.svg"
+    },
+    {
+      "name": "semicircle",
+      "palette": "ochre",
+      "file": "assets/ochre/semicircle.svg"
+    },
+    {
+      "name": "quarter-circle",
+      "palette": "ochre",
+      "file": "assets/ochre/quarter-circle.svg"
+    },
+    {
+      "name": "ring",
+      "palette": "ochre",
+      "file": "assets/ochre/ring.svg"
+    },
+    {
+      "name": "target",
+      "palette": "ochre",
+      "file": "assets/ochre/target.svg"
+    },
+    {
+      "name": "bars",
+      "palette": "ochre",
+      "file": "assets/ochre/bars.svg"
+    },
+    {
+      "name": "grid",
+      "palette": "ochre",
+      "file": "assets/ochre/grid.svg"
+    },
+    {
+      "name": "checker",
+      "palette": "ochre",
+      "file": "assets/ochre/checker.svg"
+    },
+    {
+      "name": "stripes",
+      "palette": "ochre",
+      "file": "assets/ochre/stripes.svg"
+    },
+    {
+      "name": "chevrons",
+      "palette": "ochre",
+      "file": "assets/ochre/chevrons.svg"
+    },
+    {
+      "name": "zigzag",
+      "palette": "ochre",
+      "file": "assets/ochre/zigzag.svg"
+    },
+    {
+      "name": "burst",
+      "palette": "ochre",
+      "file": "assets/ochre/burst.svg"
+    },
+    {
+      "name": "waves",
+      "palette": "ochre",
+      "file": "assets/ochre/waves.svg"
+    },
+    {
+      "name": "mountain",
+      "palette": "ochre",
+      "file": "assets/ochre/mountain.svg"
+    },
+    {
+      "name": "snow-peak",
+      "palette": "ochre",
+      "file": "assets/ochre/snow-peak.svg"
+    },
+    {
+      "name": "pine",
+      "palette": "ochre",
+      "file": "assets/ochre/pine.svg"
+    },
+    {
+      "name": "fern",
+      "palette": "ochre",
+      "file": "assets/ochre/fern.svg"
+    },
+    {
+      "name": "round-tree",
+      "palette": "ochre",
+      "file": "assets/ochre/round-tree.svg"
+    },
+    {
+      "name": "leaf",
+      "palette": "ochre",
+      "file": "assets/ochre/leaf.svg"
+    },
+    {
+      "name": "flower",
+      "palette": "ochre",
+      "file": "assets/ochre/flower.svg"
+    },
+    {
+      "name": "sun",
+      "palette": "ochre",
+      "file": "assets/ochre/sun.svg"
+    },
+    {
+      "name": "moon",
+      "palette": "ochre",
+      "file": "assets/ochre/moon.svg"
+    },
+    {
+      "name": "cloud",
+      "palette": "ochre",
+      "file": "assets/ochre/cloud.svg"
+    },
+    {
+      "name": "rain",
+      "palette": "ochre",
+      "file": "assets/ochre/rain.svg"
+    },
+    {
+      "name": "river",
+      "palette": "ochre",
+      "file": "assets/ochre/river.svg"
+    },
+    {
+      "name": "hills",
+      "palette": "ochre",
+      "file": "assets/ochre/hills.svg"
+    },
+    {
+      "name": "house",
+      "palette": "ochre",
+      "file": "assets/ochre/house.svg"
+    },
+    {
+      "name": "balloon",
+      "palette": "ochre",
+      "file": "assets/ochre/balloon.svg"
+    },
+    {
+      "name": "birds",
+      "palette": "ochre",
+      "file": "assets/ochre/birds.svg"
+    },
+    {
+      "name": "book",
+      "palette": "ochre",
+      "file": "assets/ochre/book.svg"
+    },
+    {
+      "name": "pencil",
+      "palette": "ochre",
+      "file": "assets/ochre/pencil.svg"
+    },
+    {
+      "name": "ruler",
+      "palette": "ochre",
+      "file": "assets/ochre/ruler.svg"
+    },
+    {
+      "name": "lightbulb",
+      "palette": "ochre",
+      "file": "assets/ochre/lightbulb.svg"
+    },
+    {
+      "name": "speech",
+      "palette": "ochre",
+      "file": "assets/ochre/speech.svg"
+    },
+    {
+      "name": "check",
+      "palette": "ochre",
+      "file": "assets/ochre/check.svg"
+    },
+    {
+      "name": "cross",
+      "palette": "ochre",
+      "file": "assets/ochre/cross.svg"
+    },
+    {
+      "name": "arrow",
+      "palette": "ochre",
+      "file": "assets/ochre/arrow.svg"
+    },
+    {
+      "name": "clock",
+      "palette": "ochre",
+      "file": "assets/ochre/clock.svg"
+    },
+    {
+      "name": "envelope",
+      "palette": "ochre",
+      "file": "assets/ochre/envelope.svg"
+    },
+    {
+      "name": "window",
+      "palette": "ochre",
+      "file": "assets/ochre/window.svg"
+    },
+    {
+      "name": "stairs",
+      "palette": "ochre",
+      "file": "assets/ochre/stairs.svg"
+    },
+    {
+      "name": "flag",
+      "palette": "ochre",
+      "file": "assets/ochre/flag.svg"
+    },
+    {
+      "name": "bridge",
+      "palette": "ochre",
+      "file": "assets/ochre/bridge.svg"
+    },
+    {
+      "name": "boat",
+      "palette": "ochre",
+      "file": "assets/ochre/boat.svg"
+    },
+    {
+      "name": "butterfly",
+      "palette": "ochre",
+      "file": "assets/ochre/butterfly.svg"
+    },
+    {
+      "name": "circle",
+      "palette": "rose",
+      "file": "assets/rose/circle.svg"
+    },
+    {
+      "name": "square",
+      "palette": "rose",
+      "file": "assets/rose/square.svg"
+    },
+    {
+      "name": "triangle",
+      "palette": "rose",
+      "file": "assets/rose/triangle.svg"
+    },
+    {
+      "name": "arch",
+      "palette": "rose",
+      "file": "assets/rose/arch.svg"
+    },
+    {
+      "name": "semicircle",
+      "palette": "rose",
+      "file": "assets/rose/semicircle.svg"
+    },
+    {
+      "name": "quarter-circle",
+      "palette": "rose",
+      "file": "assets/rose/quarter-circle.svg"
+    },
+    {
+      "name": "ring",
+      "palette": "rose",
+      "file": "assets/rose/ring.svg"
+    },
+    {
+      "name": "target",
+      "palette": "rose",
+      "file": "assets/rose/target.svg"
+    },
+    {
+      "name": "bars",
+      "palette": "rose",
+      "file": "assets/rose/bars.svg"
+    },
+    {
+      "name": "grid",
+      "palette": "rose",
+      "file": "assets/rose/grid.svg"
+    },
+    {
+      "name": "checker",
+      "palette": "rose",
+      "file": "assets/rose/checker.svg"
+    },
+    {
+      "name": "stripes",
+      "palette": "rose",
+      "file": "assets/rose/stripes.svg"
+    },
+    {
+      "name": "chevrons",
+      "palette": "rose",
+      "file": "assets/rose/chevrons.svg"
+    },
+    {
+      "name": "zigzag",
+      "palette": "rose",
+      "file": "assets/rose/zigzag.svg"
+    },
+    {
+      "name": "burst",
+      "palette": "rose",
+      "file": "assets/rose/burst.svg"
+    },
+    {
+      "name": "waves",
+      "palette": "rose",
+      "file": "assets/rose/waves.svg"
+    },
+    {
+      "name": "mountain",
+      "palette": "rose",
+      "file": "assets/rose/mountain.svg"
+    },
+    {
+      "name": "snow-peak",
+      "palette": "rose",
+      "file": "assets/rose/snow-peak.svg"
+    },
+    {
+      "name": "pine",
+      "palette": "rose",
+      "file": "assets/rose/pine.svg"
+    },
+    {
+      "name": "fern",
+      "palette": "rose",
+      "file": "assets/rose/fern.svg"
+    },
+    {
+      "name": "round-tree",
+      "palette": "rose",
+      "file": "assets/rose/round-tree.svg"
+    },
+    {
+      "name": "leaf",
+      "palette": "rose",
+      "file": "assets/rose/leaf.svg"
+    },
+    {
+      "name": "flower",
+      "palette": "rose",
+      "file": "assets/rose/flower.svg"
+    },
+    {
+      "name": "sun",
+      "palette": "rose",
+      "file": "assets/rose/sun.svg"
+    },
+    {
+      "name": "moon",
+      "palette": "rose",
+      "file": "assets/rose/moon.svg"
+    },
+    {
+      "name": "cloud",
+      "palette": "rose",
+      "file": "assets/rose/cloud.svg"
+    },
+    {
+      "name": "rain",
+      "palette": "rose",
+      "file": "assets/rose/rain.svg"
+    },
+    {
+      "name": "river",
+      "palette": "rose",
+      "file": "assets/rose/river.svg"
+    },
+    {
+      "name": "hills",
+      "palette": "rose",
+      "file": "assets/rose/hills.svg"
+    },
+    {
+      "name": "house",
+      "palette": "rose",
+      "file": "assets/rose/house.svg"
+    },
+    {
+      "name": "balloon",
+      "palette": "rose",
+      "file": "assets/rose/balloon.svg"
+    },
+    {
+      "name": "birds",
+      "palette": "rose",
+      "file": "assets/rose/birds.svg"
+    },
+    {
+      "name": "book",
+      "palette": "rose",
+      "file": "assets/rose/book.svg"
+    },
+    {
+      "name": "pencil",
+      "palette": "rose",
+      "file": "assets/rose/pencil.svg"
+    },
+    {
+      "name": "ruler",
+      "palette": "rose",
+      "file": "assets/rose/ruler.svg"
+    },
+    {
+      "name": "lightbulb",
+      "palette": "rose",
+      "file": "assets/rose/lightbulb.svg"
+    },
+    {
+      "name": "speech",
+      "palette": "rose",
+      "file": "assets/rose/speech.svg"
+    },
+    {
+      "name": "check",
+      "palette": "rose",
+      "file": "assets/rose/check.svg"
+    },
+    {
+      "name": "cross",
+      "palette": "rose",
+      "file": "assets/rose/cross.svg"
+    },
+    {
+      "name": "arrow",
+      "palette": "rose",
+      "file": "assets/rose/arrow.svg"
+    },
+    {
+      "name": "clock",
+      "palette": "rose",
+      "file": "assets/rose/clock.svg"
+    },
+    {
+      "name": "envelope",
+      "palette": "rose",
+      "file": "assets/rose/envelope.svg"
+    },
+    {
+      "name": "window",
+      "palette": "rose",
+      "file": "assets/rose/window.svg"
+    },
+    {
+      "name": "stairs",
+      "palette": "rose",
+      "file": "assets/rose/stairs.svg"
+    },
+    {
+      "name": "flag",
+      "palette": "rose",
+      "file": "assets/rose/flag.svg"
+    },
+    {
+      "name": "bridge",
+      "palette": "rose",
+      "file": "assets/rose/bridge.svg"
+    },
+    {
+      "name": "boat",
+      "palette": "rose",
+      "file": "assets/rose/boat.svg"
+    },
+    {
+      "name": "butterfly",
+      "palette": "rose",
+      "file": "assets/rose/butterfly.svg"
+    },
+    {
+      "name": "circle",
+      "palette": "midnight",
+      "file": "assets/midnight/circle.svg"
+    },
+    {
+      "name": "square",
+      "palette": "midnight",
+      "file": "assets/midnight/square.svg"
+    },
+    {
+      "name": "triangle",
+      "palette": "midnight",
+      "file": "assets/midnight/triangle.svg"
+    },
+    {
+      "name": "arch",
+      "palette": "midnight",
+      "file": "assets/midnight/arch.svg"
+    },
+    {
+      "name": "semicircle",
+      "palette": "midnight",
+      "file": "assets/midnight/semicircle.svg"
+    },
+    {
+      "name": "quarter-circle",
+      "palette": "midnight",
+      "file": "assets/midnight/quarter-circle.svg"
+    },
+    {
+      "name": "ring",
+      "palette": "midnight",
+      "file": "assets/midnight/ring.svg"
+    },
+    {
+      "name": "target",
+      "palette": "midnight",
+      "file": "assets/midnight/target.svg"
+    },
+    {
+      "name": "bars",
+      "palette": "midnight",
+      "file": "assets/midnight/bars.svg"
+    },
+    {
+      "name": "grid",
+      "palette": "midnight",
+      "file": "assets/midnight/grid.svg"
+    },
+    {
+      "name": "checker",
+      "palette": "midnight",
+      "file": "assets/midnight/checker.svg"
+    },
+    {
+      "name": "stripes",
+      "palette": "midnight",
+      "file": "assets/midnight/stripes.svg"
+    },
+    {
+      "name": "chevrons",
+      "palette": "midnight",
+      "file": "assets/midnight/chevrons.svg"
+    },
+    {
+      "name": "zigzag",
+      "palette": "midnight",
+      "file": "assets/midnight/zigzag.svg"
+    },
+    {
+      "name": "burst",
+      "palette": "midnight",
+      "file": "assets/midnight/burst.svg"
+    },
+    {
+      "name": "waves",
+      "palette": "midnight",
+      "file": "assets/midnight/waves.svg"
+    },
+    {
+      "name": "mountain",
+      "palette": "midnight",
+      "file": "assets/midnight/mountain.svg"
+    },
+    {
+      "name": "snow-peak",
+      "palette": "midnight",
+      "file": "assets/midnight/snow-peak.svg"
+    },
+    {
+      "name": "pine",
+      "palette": "midnight",
+      "file": "assets/midnight/pine.svg"
+    },
+    {
+      "name": "fern",
+      "palette": "midnight",
+      "file": "assets/midnight/fern.svg"
+    },
+    {
+      "name": "round-tree",
+      "palette": "midnight",
+      "file": "assets/midnight/round-tree.svg"
+    },
+    {
+      "name": "leaf",
+      "palette": "midnight",
+      "file": "assets/midnight/leaf.svg"
+    },
+    {
+      "name": "flower",
+      "palette": "midnight",
+      "file": "assets/midnight/flower.svg"
+    },
+    {
+      "name": "sun",
+      "palette": "midnight",
+      "file": "assets/midnight/sun.svg"
+    },
+    {
+      "name": "moon",
+      "palette": "midnight",
+      "file": "assets/midnight/moon.svg"
+    },
+    {
+      "name": "cloud",
+      "palette": "midnight",
+      "file": "assets/midnight/cloud.svg"
+    },
+    {
+      "name": "rain",
+      "palette": "midnight",
+      "file": "assets/midnight/rain.svg"
+    },
+    {
+      "name": "river",
+      "palette": "midnight",
+      "file": "assets/midnight/river.svg"
+    },
+    {
+      "name": "hills",
+      "palette": "midnight",
+      "file": "assets/midnight/hills.svg"
+    },
+    {
+      "name": "house",
+      "palette": "midnight",
+      "file": "assets/midnight/house.svg"
+    },
+    {
+      "name": "balloon",
+      "palette": "midnight",
+      "file": "assets/midnight/balloon.svg"
+    },
+    {
+      "name": "birds",
+      "palette": "midnight",
+      "file": "assets/midnight/birds.svg"
+    },
+    {
+      "name": "book",
+      "palette": "midnight",
+      "file": "assets/midnight/book.svg"
+    },
+    {
+      "name": "pencil",
+      "palette": "midnight",
+      "file": "assets/midnight/pencil.svg"
+    },
+    {
+      "name": "ruler",
+      "palette": "midnight",
+      "file": "assets/midnight/ruler.svg"
+    },
+    {
+      "name": "lightbulb",
+      "palette": "midnight",
+      "file": "assets/midnight/lightbulb.svg"
+    },
+    {
+      "name": "speech",
+      "palette": "midnight",
+      "file": "assets/midnight/speech.svg"
+    },
+    {
+      "name": "check",
+      "palette": "midnight",
+      "file": "assets/midnight/check.svg"
+    },
+    {
+      "name": "cross",
+      "palette": "midnight",
+      "file": "assets/midnight/cross.svg"
+    },
+    {
+      "name": "arrow",
+      "palette": "midnight",
+      "file": "assets/midnight/arrow.svg"
+    },
+    {
+      "name": "clock",
+      "palette": "midnight",
+      "file": "assets/midnight/clock.svg"
+    },
+    {
+      "name": "envelope",
+      "palette": "midnight",
+      "file": "assets/midnight/envelope.svg"
+    },
+    {
+      "name": "window",
+      "palette": "midnight",
+      "file": "assets/midnight/window.svg"
+    },
+    {
+      "name": "stairs",
+      "palette": "midnight",
+      "file": "assets/midnight/stairs.svg"
+    },
+    {
+      "name": "flag",
+      "palette": "midnight",
+      "file": "assets/midnight/flag.svg"
+    },
+    {
+      "name": "bridge",
+      "palette": "midnight",
+      "file": "assets/midnight/bridge.svg"
+    },
+    {
+      "name": "boat",
+      "palette": "midnight",
+      "file": "assets/midnight/boat.svg"
+    },
+    {
+      "name": "butterfly",
+      "palette": "midnight",
+      "file": "assets/midnight/butterfly.svg"
+    },
+    {
+      "name": "circle",
+      "palette": "deep-forest",
+      "file": "assets/deep-forest/circle.svg"
+    },
+    {
+      "name": "square",
+      "palette": "deep-forest",
+      "file": "assets/deep-forest/square.svg"
+    },
+    {
+      "name": "triangle",
+      "palette": "deep-forest",
+      "file": "assets/deep-forest/triangle.svg"
+    },
+    {
+      "name": "arch",
+      "palette": "deep-forest",
+      "file": "assets/deep-forest/arch.svg"
+    },
+    {
+      "name": "semicircle",
+      "palette": "deep-forest",
+      "file": "assets/deep-forest/semicircle.svg"
+    },
+    {
+      "name": "quarter-circle",
+      "palette": "deep-forest",
+      "file": "assets/deep-forest/quarter-circle.svg"
+    },
+    {
+      "name": "ring",
+      "palette": "deep-forest",
+      "file": "assets/deep-forest/ring.svg"
+    },
+    {
+      "name": "target",
+      "palette": "deep-forest",
+      "file": "assets/deep-forest/target.svg"
+    },
+    {
+      "name": "bars",
+      "palette": "deep-forest",
+      "file": "assets/deep-forest/bars.svg"
+    },
+    {
+      "name": "grid",
+      "palette": "deep-forest",
+      "file": "assets/deep-forest/grid.svg"
+    },
+    {
+      "name": "checker",
+      "palette": "deep-forest",
+      "file": "assets/deep-forest/checker.svg"
+    },
+    {
+      "name": "stripes",
+      "palette": "deep-forest",
+      "file": "assets/deep-forest/stripes.svg"
+    },
+    {
+      "name": "chevrons",
+      "palette": "deep-forest",
+      "file": "assets/deep-forest/chevrons.svg"
+    },
+    {
+      "name": "zigzag",
+      "palette": "deep-forest",
+      "file": "assets/deep-forest/zigzag.svg"
+    },
+    {
+      "name": "burst",
+      "palette": "deep-forest",
+      "file": "assets/deep-forest/burst.svg"
+    },
+    {
+      "name": "waves",
+      "palette": "deep-forest",
+      "file": "assets/deep-forest/waves.svg"
+    },
+    {
+      "name": "mountain",
+      "palette": "deep-forest",
+      "file": "assets/deep-forest/mountain.svg"
+    },
+    {
+      "name": "snow-peak",
+      "palette": "deep-forest",
+      "file": "assets/deep-forest/snow-peak.svg"
+    },
+    {
+      "name": "pine",
+      "palette": "deep-forest",
+      "file": "assets/deep-forest/pine.svg"
+    },
+    {
+      "name": "fern",
+      "palette": "deep-forest",
+      "file": "assets/deep-forest/fern.svg"
+    },
+    {
+      "name": "round-tree",
+      "palette": "deep-forest",
+      "file": "assets/deep-forest/round-tree.svg"
+    },
+    {
+      "name": "leaf",
+      "palette": "deep-forest",
+      "file": "assets/deep-forest/leaf.svg"
+    },
+    {
+      "name": "flower",
+      "palette": "deep-forest",
+      "file": "assets/deep-forest/flower.svg"
+    },
+    {
+      "name": "sun",
+      "palette": "deep-forest",
+      "file": "assets/deep-forest/sun.svg"
+    },
+    {
+      "name": "moon",
+      "palette": "deep-forest",
+      "file": "assets/deep-forest/moon.svg"
+    },
+    {
+      "name": "cloud",
+      "palette": "deep-forest",
+      "file": "assets/deep-forest/cloud.svg"
+    },
+    {
+      "name": "rain",
+      "palette": "deep-forest",
+      "file": "assets/deep-forest/rain.svg"
+    },
+    {
+      "name": "river",
+      "palette": "deep-forest",
+      "file": "assets/deep-forest/river.svg"
+    },
+    {
+      "name": "hills",
+      "palette": "deep-forest",
+      "file": "assets/deep-forest/hills.svg"
+    },
+    {
+      "name": "house",
+      "palette": "deep-forest",
+      "file": "assets/deep-forest/house.svg"
+    },
+    {
+      "name": "balloon",
+      "palette": "deep-forest",
+      "file": "assets/deep-forest/balloon.svg"
+    },
+    {
+      "name": "birds",
+      "palette": "deep-forest",
+      "file": "assets/deep-forest/birds.svg"
+    },
+    {
+      "name": "book",
+      "palette": "deep-forest",
+      "file": "assets/deep-forest/book.svg"
+    },
+    {
+      "name": "pencil",
+      "palette": "deep-forest",
+      "file": "assets/deep-forest/pencil.svg"
+    },
+    {
+      "name": "ruler",
+      "palette": "deep-forest",
+      "file": "assets/deep-forest/ruler.svg"
+    },
+    {
+      "name": "lightbulb",
+      "palette": "deep-forest",
+      "file": "assets/deep-forest/lightbulb.svg"
+    },
+    {
+      "name": "speech",
+      "palette": "deep-forest",
+      "file": "assets/deep-forest/speech.svg"
+    },
+    {
+      "name": "check",
+      "palette": "deep-forest",
+      "file": "assets/deep-forest/check.svg"
+    },
+    {
+      "name": "cross",
+      "palette": "deep-forest",
+      "file": "assets/deep-forest/cross.svg"
+    },
+    {
+      "name": "arrow",
+      "palette": "deep-forest",
+      "file": "assets/deep-forest/arrow.svg"
+    },
+    {
+      "name": "clock",
+      "palette": "deep-forest",
+      "file": "assets/deep-forest/clock.svg"
+    },
+    {
+      "name": "envelope",
+      "palette": "deep-forest",
+      "file": "assets/deep-forest/envelope.svg"
+    },
+    {
+      "name": "window",
+      "palette": "deep-forest",
+      "file": "assets/deep-forest/window.svg"
+    },
+    {
+      "name": "stairs",
+      "palette": "deep-forest",
+      "file": "assets/deep-forest/stairs.svg"
+    },
+    {
+      "name": "flag",
+      "palette": "deep-forest",
+      "file": "assets/deep-forest/flag.svg"
+    },
+    {
+      "name": "bridge",
+      "palette": "deep-forest",
+      "file": "assets/deep-forest/bridge.svg"
+    },
+    {
+      "name": "boat",
+      "palette": "deep-forest",
+      "file": "assets/deep-forest/boat.svg"
+    },
+    {
+      "name": "butterfly",
+      "palette": "deep-forest",
+      "file": "assets/deep-forest/butterfly.svg"
+    }
+  ],
+  "compositions": [
+    {
+      "name": "forest-valley",
+      "label": "Forest Valley",
+      "palette": "forest",
+      "file": "compositions/forest/forest-valley.svg"
+    },
+    {
+      "name": "mountain-village",
+      "label": "Mountain Village",
+      "palette": "forest",
+      "file": "compositions/forest/mountain-village.svg"
+    },
+    {
+      "name": "lake-house",
+      "label": "Lake House",
+      "palette": "forest",
+      "file": "compositions/forest/lake-house.svg"
+    },
+    {
+      "name": "balloon-journey",
+      "label": "Balloon Journey",
+      "palette": "forest",
+      "file": "compositions/forest/balloon-journey.svg"
+    },
+    {
+      "name": "botanical-garden",
+      "label": "Botanical Garden",
+      "palette": "forest",
+      "file": "compositions/forest/botanical-garden.svg"
+    },
+    {
+      "name": "coastal-sail",
+      "label": "Coastal Sail",
+      "palette": "forest",
+      "file": "compositions/forest/coastal-sail.svg"
+    },
+    {
+      "name": "modular-blocks",
+      "label": "Modular Blocks",
+      "palette": "forest",
+      "file": "compositions/forest/modular-blocks.svg"
+    },
+    {
+      "name": "orbital-balance",
+      "label": "Orbital Balance",
+      "palette": "forest",
+      "file": "compositions/forest/orbital-balance.svg"
+    },
+    {
+      "name": "rhythm-grid",
+      "label": "Rhythm Grid",
+      "palette": "forest",
+      "file": "compositions/forest/rhythm-grid.svg"
+    },
+    {
+      "name": "woven-lines",
+      "label": "Woven Lines",
+      "palette": "forest",
+      "file": "compositions/forest/woven-lines.svg"
+    },
+    {
+      "name": "radial-study",
+      "label": "Radial Study",
+      "palette": "forest",
+      "file": "compositions/forest/radial-study.svg"
+    },
+    {
+      "name": "night-peaks",
+      "label": "Night Peaks",
+      "palette": "forest",
+      "file": "compositions/forest/night-peaks.svg"
+    },
+    {
+      "name": "forest-valley",
+      "label": "Forest Valley",
+      "palette": "ocean",
+      "file": "compositions/ocean/forest-valley.svg"
+    },
+    {
+      "name": "mountain-village",
+      "label": "Mountain Village",
+      "palette": "ocean",
+      "file": "compositions/ocean/mountain-village.svg"
+    },
+    {
+      "name": "lake-house",
+      "label": "Lake House",
+      "palette": "ocean",
+      "file": "compositions/ocean/lake-house.svg"
+    },
+    {
+      "name": "balloon-journey",
+      "label": "Balloon Journey",
+      "palette": "ocean",
+      "file": "compositions/ocean/balloon-journey.svg"
+    },
+    {
+      "name": "botanical-garden",
+      "label": "Botanical Garden",
+      "palette": "ocean",
+      "file": "compositions/ocean/botanical-garden.svg"
+    },
+    {
+      "name": "coastal-sail",
+      "label": "Coastal Sail",
+      "palette": "ocean",
+      "file": "compositions/ocean/coastal-sail.svg"
+    },
+    {
+      "name": "modular-blocks",
+      "label": "Modular Blocks",
+      "palette": "ocean",
+      "file": "compositions/ocean/modular-blocks.svg"
+    },
+    {
+      "name": "orbital-balance",
+      "label": "Orbital Balance",
+      "palette": "ocean",
+      "file": "compositions/ocean/orbital-balance.svg"
+    },
+    {
+      "name": "rhythm-grid",
+      "label": "Rhythm Grid",
+      "palette": "ocean",
+      "file": "compositions/ocean/rhythm-grid.svg"
+    },
+    {
+      "name": "woven-lines",
+      "label": "Woven Lines",
+      "palette": "ocean",
+      "file": "compositions/ocean/woven-lines.svg"
+    },
+    {
+      "name": "radial-study",
+      "label": "Radial Study",
+      "palette": "ocean",
+      "file": "compositions/ocean/radial-study.svg"
+    },
+    {
+      "name": "night-peaks",
+      "label": "Night Peaks",
+      "palette": "ocean",
+      "file": "compositions/ocean/night-peaks.svg"
+    },
+    {
+      "name": "forest-valley",
+      "label": "Forest Valley",
+      "palette": "cobalt",
+      "file": "compositions/cobalt/forest-valley.svg"
+    },
+    {
+      "name": "mountain-village",
+      "label": "Mountain Village",
+      "palette": "cobalt",
+      "file": "compositions/cobalt/mountain-village.svg"
+    },
+    {
+      "name": "lake-house",
+      "label": "Lake House",
+      "palette": "cobalt",
+      "file": "compositions/cobalt/lake-house.svg"
+    },
+    {
+      "name": "balloon-journey",
+      "label": "Balloon Journey",
+      "palette": "cobalt",
+      "file": "compositions/cobalt/balloon-journey.svg"
+    },
+    {
+      "name": "botanical-garden",
+      "label": "Botanical Garden",
+      "palette": "cobalt",
+      "file": "compositions/cobalt/botanical-garden.svg"
+    },
+    {
+      "name": "coastal-sail",
+      "label": "Coastal Sail",
+      "palette": "cobalt",
+      "file": "compositions/cobalt/coastal-sail.svg"
+    },
+    {
+      "name": "modular-blocks",
+      "label": "Modular Blocks",
+      "palette": "cobalt",
+      "file": "compositions/cobalt/modular-blocks.svg"
+    },
+    {
+      "name": "orbital-balance",
+      "label": "Orbital Balance",
+      "palette": "cobalt",
+      "file": "compositions/cobalt/orbital-balance.svg"
+    },
+    {
+      "name": "rhythm-grid",
+      "label": "Rhythm Grid",
+      "palette": "cobalt",
+      "file": "compositions/cobalt/rhythm-grid.svg"
+    },
+    {
+      "name": "woven-lines",
+      "label": "Woven Lines",
+      "palette": "cobalt",
+      "file": "compositions/cobalt/woven-lines.svg"
+    },
+    {
+      "name": "radial-study",
+      "label": "Radial Study",
+      "palette": "cobalt",
+      "file": "compositions/cobalt/radial-study.svg"
+    },
+    {
+      "name": "night-peaks",
+      "label": "Night Peaks",
+      "palette": "cobalt",
+      "file": "compositions/cobalt/night-peaks.svg"
+    },
+    {
+      "name": "forest-valley",
+      "label": "Forest Valley",
+      "palette": "sage",
+      "file": "compositions/sage/forest-valley.svg"
+    },
+    {
+      "name": "mountain-village",
+      "label": "Mountain Village",
+      "palette": "sage",
+      "file": "compositions/sage/mountain-village.svg"
+    },
+    {
+      "name": "lake-house",
+      "label": "Lake House",
+      "palette": "sage",
+      "file": "compositions/sage/lake-house.svg"
+    },
+    {
+      "name": "balloon-journey",
+      "label": "Balloon Journey",
+      "palette": "sage",
+      "file": "compositions/sage/balloon-journey.svg"
+    },
+    {
+      "name": "botanical-garden",
+      "label": "Botanical Garden",
+      "palette": "sage",
+      "file": "compositions/sage/botanical-garden.svg"
+    },
+    {
+      "name": "coastal-sail",
+      "label": "Coastal Sail",
+      "palette": "sage",
+      "file": "compositions/sage/coastal-sail.svg"
+    },
+    {
+      "name": "modular-blocks",
+      "label": "Modular Blocks",
+      "palette": "sage",
+      "file": "compositions/sage/modular-blocks.svg"
+    },
+    {
+      "name": "orbital-balance",
+      "label": "Orbital Balance",
+      "palette": "sage",
+      "file": "compositions/sage/orbital-balance.svg"
+    },
+    {
+      "name": "rhythm-grid",
+      "label": "Rhythm Grid",
+      "palette": "sage",
+      "file": "compositions/sage/rhythm-grid.svg"
+    },
+    {
+      "name": "woven-lines",
+      "label": "Woven Lines",
+      "palette": "sage",
+      "file": "compositions/sage/woven-lines.svg"
+    },
+    {
+      "name": "radial-study",
+      "label": "Radial Study",
+      "palette": "sage",
+      "file": "compositions/sage/radial-study.svg"
+    },
+    {
+      "name": "night-peaks",
+      "label": "Night Peaks",
+      "palette": "sage",
+      "file": "compositions/sage/night-peaks.svg"
+    },
+    {
+      "name": "forest-valley",
+      "label": "Forest Valley",
+      "palette": "clay",
+      "file": "compositions/clay/forest-valley.svg"
+    },
+    {
+      "name": "mountain-village",
+      "label": "Mountain Village",
+      "palette": "clay",
+      "file": "compositions/clay/mountain-village.svg"
+    },
+    {
+      "name": "lake-house",
+      "label": "Lake House",
+      "palette": "clay",
+      "file": "compositions/clay/lake-house.svg"
+    },
+    {
+      "name": "balloon-journey",
+      "label": "Balloon Journey",
+      "palette": "clay",
+      "file": "compositions/clay/balloon-journey.svg"
+    },
+    {
+      "name": "botanical-garden",
+      "label": "Botanical Garden",
+      "palette": "clay",
+      "file": "compositions/clay/botanical-garden.svg"
+    },
+    {
+      "name": "coastal-sail",
+      "label": "Coastal Sail",
+      "palette": "clay",
+      "file": "compositions/clay/coastal-sail.svg"
+    },
+    {
+      "name": "modular-blocks",
+      "label": "Modular Blocks",
+      "palette": "clay",
+      "file": "compositions/clay/modular-blocks.svg"
+    },
+    {
+      "name": "orbital-balance",
+      "label": "Orbital Balance",
+      "palette": "clay",
+      "file": "compositions/clay/orbital-balance.svg"
+    },
+    {
+      "name": "rhythm-grid",
+      "label": "Rhythm Grid",
+      "palette": "clay",
+      "file": "compositions/clay/rhythm-grid.svg"
+    },
+    {
+      "name": "woven-lines",
+      "label": "Woven Lines",
+      "palette": "clay",
+      "file": "compositions/clay/woven-lines.svg"
+    },
+    {
+      "name": "radial-study",
+      "label": "Radial Study",
+      "palette": "clay",
+      "file": "compositions/clay/radial-study.svg"
+    },
+    {
+      "name": "night-peaks",
+      "label": "Night Peaks",
+      "palette": "clay",
+      "file": "compositions/clay/night-peaks.svg"
+    },
+    {
+      "name": "forest-valley",
+      "label": "Forest Valley",
+      "palette": "lilac",
+      "file": "compositions/lilac/forest-valley.svg"
+    },
+    {
+      "name": "mountain-village",
+      "label": "Mountain Village",
+      "palette": "lilac",
+      "file": "compositions/lilac/mountain-village.svg"
+    },
+    {
+      "name": "lake-house",
+      "label": "Lake House",
+      "palette": "lilac",
+      "file": "compositions/lilac/lake-house.svg"
+    },
+    {
+      "name": "balloon-journey",
+      "label": "Balloon Journey",
+      "palette": "lilac",
+      "file": "compositions/lilac/balloon-journey.svg"
+    },
+    {
+      "name": "botanical-garden",
+      "label": "Botanical Garden",
+      "palette": "lilac",
+      "file": "compositions/lilac/botanical-garden.svg"
+    },
+    {
+      "name": "coastal-sail",
+      "label": "Coastal Sail",
+      "palette": "lilac",
+      "file": "compositions/lilac/coastal-sail.svg"
+    },
+    {
+      "name": "modular-blocks",
+      "label": "Modular Blocks",
+      "palette": "lilac",
+      "file": "compositions/lilac/modular-blocks.svg"
+    },
+    {
+      "name": "orbital-balance",
+      "label": "Orbital Balance",
+      "palette": "lilac",
+      "file": "compositions/lilac/orbital-balance.svg"
+    },
+    {
+      "name": "rhythm-grid",
+      "label": "Rhythm Grid",
+      "palette": "lilac",
+      "file": "compositions/lilac/rhythm-grid.svg"
+    },
+    {
+      "name": "woven-lines",
+      "label": "Woven Lines",
+      "palette": "lilac",
+      "file": "compositions/lilac/woven-lines.svg"
+    },
+    {
+      "name": "radial-study",
+      "label": "Radial Study",
+      "palette": "lilac",
+      "file": "compositions/lilac/radial-study.svg"
+    },
+    {
+      "name": "night-peaks",
+      "label": "Night Peaks",
+      "palette": "lilac",
+      "file": "compositions/lilac/night-peaks.svg"
+    },
+    {
+      "name": "forest-valley",
+      "label": "Forest Valley",
+      "palette": "ink",
+      "file": "compositions/ink/forest-valley.svg"
+    },
+    {
+      "name": "mountain-village",
+      "label": "Mountain Village",
+      "palette": "ink",
+      "file": "compositions/ink/mountain-village.svg"
+    },
+    {
+      "name": "lake-house",
+      "label": "Lake House",
+      "palette": "ink",
+      "file": "compositions/ink/lake-house.svg"
+    },
+    {
+      "name": "balloon-journey",
+      "label": "Balloon Journey",
+      "palette": "ink",
+      "file": "compositions/ink/balloon-journey.svg"
+    },
+    {
+      "name": "botanical-garden",
+      "label": "Botanical Garden",
+      "palette": "ink",
+      "file": "compositions/ink/botanical-garden.svg"
+    },
+    {
+      "name": "coastal-sail",
+      "label": "Coastal Sail",
+      "palette": "ink",
+      "file": "compositions/ink/coastal-sail.svg"
+    },
+    {
+      "name": "modular-blocks",
+      "label": "Modular Blocks",
+      "palette": "ink",
+      "file": "compositions/ink/modular-blocks.svg"
+    },
+    {
+      "name": "orbital-balance",
+      "label": "Orbital Balance",
+      "palette": "ink",
+      "file": "compositions/ink/orbital-balance.svg"
+    },
+    {
+      "name": "rhythm-grid",
+      "label": "Rhythm Grid",
+      "palette": "ink",
+      "file": "compositions/ink/rhythm-grid.svg"
+    },
+    {
+      "name": "woven-lines",
+      "label": "Woven Lines",
+      "palette": "ink",
+      "file": "compositions/ink/woven-lines.svg"
+    },
+    {
+      "name": "radial-study",
+      "label": "Radial Study",
+      "palette": "ink",
+      "file": "compositions/ink/radial-study.svg"
+    },
+    {
+      "name": "night-peaks",
+      "label": "Night Peaks",
+      "palette": "ink",
+      "file": "compositions/ink/night-peaks.svg"
+    },
+    {
+      "name": "forest-valley",
+      "label": "Forest Valley",
+      "palette": "mint",
+      "file": "compositions/mint/forest-valley.svg"
+    },
+    {
+      "name": "mountain-village",
+      "label": "Mountain Village",
+      "palette": "mint",
+      "file": "compositions/mint/mountain-village.svg"
+    },
+    {
+      "name": "lake-house",
+      "label": "Lake House",
+      "palette": "mint",
+      "file": "compositions/mint/lake-house.svg"
+    },
+    {
+      "name": "balloon-journey",
+      "label": "Balloon Journey",
+      "palette": "mint",
+      "file": "compositions/mint/balloon-journey.svg"
+    },
+    {
+      "name": "botanical-garden",
+      "label": "Botanical Garden",
+      "palette": "mint",
+      "file": "compositions/mint/botanical-garden.svg"
+    },
+    {
+      "name": "coastal-sail",
+      "label": "Coastal Sail",
+      "palette": "mint",
+      "file": "compositions/mint/coastal-sail.svg"
+    },
+    {
+      "name": "modular-blocks",
+      "label": "Modular Blocks",
+      "palette": "mint",
+      "file": "compositions/mint/modular-blocks.svg"
+    },
+    {
+      "name": "orbital-balance",
+      "label": "Orbital Balance",
+      "palette": "mint",
+      "file": "compositions/mint/orbital-balance.svg"
+    },
+    {
+      "name": "rhythm-grid",
+      "label": "Rhythm Grid",
+      "palette": "mint",
+      "file": "compositions/mint/rhythm-grid.svg"
+    },
+    {
+      "name": "woven-lines",
+      "label": "Woven Lines",
+      "palette": "mint",
+      "file": "compositions/mint/woven-lines.svg"
+    },
+    {
+      "name": "radial-study",
+      "label": "Radial Study",
+      "palette": "mint",
+      "file": "compositions/mint/radial-study.svg"
+    },
+    {
+      "name": "night-peaks",
+      "label": "Night Peaks",
+      "palette": "mint",
+      "file": "compositions/mint/night-peaks.svg"
+    },
+    {
+      "name": "forest-valley",
+      "label": "Forest Valley",
+      "palette": "ochre",
+      "file": "compositions/ochre/forest-valley.svg"
+    },
+    {
+      "name": "mountain-village",
+      "label": "Mountain Village",
+      "palette": "ochre",
+      "file": "compositions/ochre/mountain-village.svg"
+    },
+    {
+      "name": "lake-house",
+      "label": "Lake House",
+      "palette": "ochre",
+      "file": "compositions/ochre/lake-house.svg"
+    },
+    {
+      "name": "balloon-journey",
+      "label": "Balloon Journey",
+      "palette": "ochre",
+      "file": "compositions/ochre/balloon-journey.svg"
+    },
+    {
+      "name": "botanical-garden",
+      "label": "Botanical Garden",
+      "palette": "ochre",
+      "file": "compositions/ochre/botanical-garden.svg"
+    },
+    {
+      "name": "coastal-sail",
+      "label": "Coastal Sail",
+      "palette": "ochre",
+      "file": "compositions/ochre/coastal-sail.svg"
+    },
+    {
+      "name": "modular-blocks",
+      "label": "Modular Blocks",
+      "palette": "ochre",
+      "file": "compositions/ochre/modular-blocks.svg"
+    },
+    {
+      "name": "orbital-balance",
+      "label": "Orbital Balance",
+      "palette": "ochre",
+      "file": "compositions/ochre/orbital-balance.svg"
+    },
+    {
+      "name": "rhythm-grid",
+      "label": "Rhythm Grid",
+      "palette": "ochre",
+      "file": "compositions/ochre/rhythm-grid.svg"
+    },
+    {
+      "name": "woven-lines",
+      "label": "Woven Lines",
+      "palette": "ochre",
+      "file": "compositions/ochre/woven-lines.svg"
+    },
+    {
+      "name": "radial-study",
+      "label": "Radial Study",
+      "palette": "ochre",
+      "file": "compositions/ochre/radial-study.svg"
+    },
+    {
+      "name": "night-peaks",
+      "label": "Night Peaks",
+      "palette": "ochre",
+      "file": "compositions/ochre/night-peaks.svg"
+    },
+    {
+      "name": "forest-valley",
+      "label": "Forest Valley",
+      "palette": "rose",
+      "file": "compositions/rose/forest-valley.svg"
+    },
+    {
+      "name": "mountain-village",
+      "label": "Mountain Village",
+      "palette": "rose",
+      "file": "compositions/rose/mountain-village.svg"
+    },
+    {
+      "name": "lake-house",
+      "label": "Lake House",
+      "palette": "rose",
+      "file": "compositions/rose/lake-house.svg"
+    },
+    {
+      "name": "balloon-journey",
+      "label": "Balloon Journey",
+      "palette": "rose",
+      "file": "compositions/rose/balloon-journey.svg"
+    },
+    {
+      "name": "botanical-garden",
+      "label": "Botanical Garden",
+      "palette": "rose",
+      "file": "compositions/rose/botanical-garden.svg"
+    },
+    {
+      "name": "coastal-sail",
+      "label": "Coastal Sail",
+      "palette": "rose",
+      "file": "compositions/rose/coastal-sail.svg"
+    },
+    {
+      "name": "modular-blocks",
+      "label": "Modular Blocks",
+      "palette": "rose",
+      "file": "compositions/rose/modular-blocks.svg"
+    },
+    {
+      "name": "orbital-balance",
+      "label": "Orbital Balance",
+      "palette": "rose",
+      "file": "compositions/rose/orbital-balance.svg"
+    },
+    {
+      "name": "rhythm-grid",
+      "label": "Rhythm Grid",
+      "palette": "rose",
+      "file": "compositions/rose/rhythm-grid.svg"
+    },
+    {
+      "name": "woven-lines",
+      "label": "Woven Lines",
+      "palette": "rose",
+      "file": "compositions/rose/woven-lines.svg"
+    },
+    {
+      "name": "radial-study",
+      "label": "Radial Study",
+      "palette": "rose",
+      "file": "compositions/rose/radial-study.svg"
+    },
+    {
+      "name": "night-peaks",
+      "label": "Night Peaks",
+      "palette": "rose",
+      "file": "compositions/rose/night-peaks.svg"
+    },
+    {
+      "name": "forest-valley",
+      "label": "Forest Valley",
+      "palette": "midnight",
+      "file": "compositions/midnight/forest-valley.svg"
+    },
+    {
+      "name": "mountain-village",
+      "label": "Mountain Village",
+      "palette": "midnight",
+      "file": "compositions/midnight/mountain-village.svg"
+    },
+    {
+      "name": "lake-house",
+      "label": "Lake House",
+      "palette": "midnight",
+      "file": "compositions/midnight/lake-house.svg"
+    },
+    {
+      "name": "balloon-journey",
+      "label": "Balloon Journey",
+      "palette": "midnight",
+      "file": "compositions/midnight/balloon-journey.svg"
+    },
+    {
+      "name": "botanical-garden",
+      "label": "Botanical Garden",
+      "palette": "midnight",
+      "file": "compositions/midnight/botanical-garden.svg"
+    },
+    {
+      "name": "coastal-sail",
+      "label": "Coastal Sail",
+      "palette": "midnight",
+      "file": "compositions/midnight/coastal-sail.svg"
+    },
+    {
+      "name": "modular-blocks",
+      "label": "Modular Blocks",
+      "palette": "midnight",
+      "file": "compositions/midnight/modular-blocks.svg"
+    },
+    {
+      "name": "orbital-balance",
+      "label": "Orbital Balance",
+      "palette": "midnight",
+      "file": "compositions/midnight/orbital-balance.svg"
+    },
+    {
+      "name": "rhythm-grid",
+      "label": "Rhythm Grid",
+      "palette": "midnight",
+      "file": "compositions/midnight/rhythm-grid.svg"
+    },
+    {
+      "name": "woven-lines",
+      "label": "Woven Lines",
+      "palette": "midnight",
+      "file": "compositions/midnight/woven-lines.svg"
+    },
+    {
+      "name": "radial-study",
+      "label": "Radial Study",
+      "palette": "midnight",
+      "file": "compositions/midnight/radial-study.svg"
+    },
+    {
+      "name": "night-peaks",
+      "label": "Night Peaks",
+      "palette": "midnight",
+      "file": "compositions/midnight/night-peaks.svg"
+    },
+    {
+      "name": "forest-valley",
+      "label": "Forest Valley",
+      "palette": "deep-forest",
+      "file": "compositions/deep-forest/forest-valley.svg"
+    },
+    {
+      "name": "mountain-village",
+      "label": "Mountain Village",
+      "palette": "deep-forest",
+      "file": "compositions/deep-forest/mountain-village.svg"
+    },
+    {
+      "name": "lake-house",
+      "label": "Lake House",
+      "palette": "deep-forest",
+      "file": "compositions/deep-forest/lake-house.svg"
+    },
+    {
+      "name": "balloon-journey",
+      "label": "Balloon Journey",
+      "palette": "deep-forest",
+      "file": "compositions/deep-forest/balloon-journey.svg"
+    },
+    {
+      "name": "botanical-garden",
+      "label": "Botanical Garden",
+      "palette": "deep-forest",
+      "file": "compositions/deep-forest/botanical-garden.svg"
+    },
+    {
+      "name": "coastal-sail",
+      "label": "Coastal Sail",
+      "palette": "deep-forest",
+      "file": "compositions/deep-forest/coastal-sail.svg"
+    },
+    {
+      "name": "modular-blocks",
+      "label": "Modular Blocks",
+      "palette": "deep-forest",
+      "file": "compositions/deep-forest/modular-blocks.svg"
+    },
+    {
+      "name": "orbital-balance",
+      "label": "Orbital Balance",
+      "palette": "deep-forest",
+      "file": "compositions/deep-forest/orbital-balance.svg"
+    },
+    {
+      "name": "rhythm-grid",
+      "label": "Rhythm Grid",
+      "palette": "deep-forest",
+      "file": "compositions/deep-forest/rhythm-grid.svg"
+    },
+    {
+      "name": "woven-lines",
+      "label": "Woven Lines",
+      "palette": "deep-forest",
+      "file": "compositions/deep-forest/woven-lines.svg"
+    },
+    {
+      "name": "radial-study",
+      "label": "Radial Study",
+      "palette": "deep-forest",
+      "file": "compositions/deep-forest/radial-study.svg"
+    },
+    {
+      "name": "night-peaks",
+      "label": "Night Peaks",
+      "palette": "deep-forest",
+      "file": "compositions/deep-forest/night-peaks.svg"
+    }
+  ],
+  "templates": [
+    {
+      "style": "landscape",
+      "kind": "hook",
+      "file": "templates/landscape-hook.svg"
+    },
+    {
+      "style": "landscape",
+      "kind": "lesson",
+      "file": "templates/landscape-lesson.svg"
+    },
+    {
+      "style": "landscape",
+      "kind": "quiz",
+      "file": "templates/landscape-quiz.svg"
+    },
+    {
+      "style": "modular",
+      "kind": "hook",
+      "file": "templates/modular-hook.svg"
+    },
+    {
+      "style": "modular",
+      "kind": "lesson",
+      "file": "templates/modular-lesson.svg"
+    },
+    {
+      "style": "modular",
+      "kind": "quiz",
+      "file": "templates/modular-quiz.svg"
+    },
+    {
+      "style": "grid",
+      "kind": "hook",
+      "file": "templates/grid-hook.svg"
+    },
+    {
+      "style": "grid",
+      "kind": "lesson",
+      "file": "templates/grid-lesson.svg"
+    },
+    {
+      "style": "grid",
+      "kind": "quiz",
+      "file": "templates/grid-quiz.svg"
+    },
+    {
+      "style": "botanical",
+      "kind": "hook",
+      "file": "templates/botanical-hook.svg"
+    },
+    {
+      "style": "botanical",
+      "kind": "lesson",
+      "file": "templates/botanical-lesson.svg"
+    },
+    {
+      "style": "botanical",
+      "kind": "quiz",
+      "file": "templates/botanical-quiz.svg"
+    },
+    {
+      "style": "linear",
+      "kind": "hook",
+      "file": "templates/linear-hook.svg"
+    },
+    {
+      "style": "linear",
+      "kind": "lesson",
+      "file": "templates/linear-lesson.svg"
+    },
+    {
+      "style": "linear",
+      "kind": "quiz",
+      "file": "templates/linear-quiz.svg"
+    },
+    {
+      "style": "orbital",
+      "kind": "hook",
+      "file": "templates/orbital-hook.svg"
+    },
+    {
+      "style": "orbital",
+      "kind": "lesson",
+      "file": "templates/orbital-lesson.svg"
+    },
+    {
+      "style": "orbital",
+      "kind": "quiz",
+      "file": "templates/orbital-quiz.svg"
+    }
+  ],
+  "canvas": [
+    1080,
+    1920
+  ],
+  "notes": "Original 2D geometric artwork. Assets have transparent backgrounds; compositions are complete illustrated panels. Outlined text in templates; editable embedded-font copies in editable. Not installed into the video engine."
+}

@@ -1,0 +1,137 @@
+[
+  {
+    "id": "notebook-blue",
+    "name": "Notebook Blue",
+    "paper": "#F7F2E7",
+    "ink": "#193B66",
+    "primary": "#3679D6",
+    "accent": "#F7CA51",
+    "secondary": "#E45858"
+  },
+  {
+    "id": "cherry-cream",
+    "name": "Cherry Cream",
+    "paper": "#FFF1DD",
+    "ink": "#522638",
+    "primary": "#C53249",
+    "accent": "#F2B5BC",
+    "secondary": "#476B56"
+  },
+  {
+    "id": "varsity-green",
+    "name": "Varsity Green",
+    "paper": "#F4EEDB",
+    "ink": "#193D33",
+    "primary": "#287353",
+    "accent": "#E8B94E",
+    "secondary": "#CE6245"
+  },
+  {
+    "id": "midnight-team",
+    "name": "Midnight Team",
+    "paper": "#182B4B",
+    "ink": "#FFF4DC",
+    "primary": "#8BB5EE",
+    "accent": "#F4C95D",
+    "secondary": "#FF9F9B"
+  },
+  {
+    "id": "lavender-club",
+    "name": "Lavender Club",
+    "paper": "#F4EEFF",
+    "ink": "#392B59",
+    "primary": "#9574C9",
+    "accent": "#FFBE85",
+    "secondary": "#C85688"
+  },
+  {
+    "id": "mint-lab",
+    "name": "Mint Lab",
+    "paper": "#EAF5E9",
+    "ink": "#244C44",
+    "primary": "#4D9984",
+    "accent": "#F3CE63",
+    "secondary": "#DA786C"
+  },
+  {
+    "id": "bubblegum",
+    "name": "Bubblegum",
+    "paper": "#FFF0F4",
+    "ink": "#582C52",
+    "primary": "#E579AE",
+    "accent": "#90CFDC",
+    "secondary": "#7865B5"
+  },
+  {
+    "id": "sunny-desk",
+    "name": "Sunny Desk",
+    "paper": "#FFF6D8",
+    "ink": "#4B3928",
+    "primary": "#EA9B35",
+    "accent": "#7EB4A3",
+    "secondary": "#D76046"
+  },
+  {
+    "id": "chalk-night",
+    "name": "Chalk Night",
+    "paper": "#203F39",
+    "ink": "#F9F1DA",
+    "primary": "#A8D6C0",
+    "accent": "#F1CE73",
+    "secondary": "#EE9C9C"
+  },
+  {
+    "id": "zine-mono",
+    "name": "Zine Mono",
+    "paper": "#F2EFE7",
+    "ink": "#262626",
+    "primary": "#686868",
+    "accent": "#E4F36B",
+    "secondary": "#BA3F37"
+  },
+  {
+    "id": "electric-recess",
+    "name": "Electric Recess",
+    "paper": "#F3F2FF",
+    "ink": "#302457",
+    "primary": "#7860D3",
+    "accent": "#D7EC67",
+    "secondary": "#E47751"
+  },
+  {
+    "id": "terracotta-paper",
+    "name": "Terracotta Paper",
+    "paper": "#F2E4CF",
+    "ink": "#55372F",
+    "primary": "#BB6447",
+    "accent": "#AAC0A0",
+    "secondary": "#9F6895"
+  },
+  {
+    "id": "ocean-blue",
+    "name": "Ocean Blue · Xanh nước biển",
+    "paper": "#EFF8FF",
+    "ink": "#123653",
+    "primary": "#087DBB",
+    "accent": "#A9E4F5",
+    "secondary": "#426CC5"
+  },
+  {
+    "id": "sessions-cobalt",
+    "name": "Art Club · Cobalt",
+    "paper": "#F4F6FB",
+    "ink": "#20263A",
+    "primary": "#3457D5",
+    "accent": "#C5B5EC",
+    "secondary": "#15756E"
+  },
+  {
+    "id": "sessions-night",
+    "name": "Art Club · Night",
+    "paper": "#171C2B",
+    "ink": "#F2F4FC",
+    "primary": "#6E8CFF",
+    "accent": "#C5B5EC",
+    "secondary": "#75D3C4"
+  }
+]

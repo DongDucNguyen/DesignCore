@@ -1,0 +1,3913 @@
+{
+  "version": 1,
+  "projection": {
+    "x": "(x-y)*sqrt(3)/2",
+    "y": "(x+y)/2-z",
+    "axesDegrees": [
+      30,
+      150,
+      -90
+    ]
+  },
+  "styles": [
+    {
+      "id": "ocean-desk",
+      "name": "Ocean Desk",
+      "palette": 0,
+      "tag": "Clean / workspace",
+      "desc": "Đồ vật học tập dựng khối đặc, mặt sáng dịu, xanh biển làm điểm nhấn. Cụm bàn học nằm riêng phía trên thẻ kiến thức.",
+      "rule": "Nền thoáng, vật thể rõ silhouette; không rải đồ vật quanh từng dòng chữ."
+    },
+    {
+      "id": "pastel-room",
+      "name": "Pastel Room",
+      "palette": 4,
+      "tag": "Diorama / interior",
+      "desc": "Một căn phòng cắt hai tường, có cửa sổ, bàn, ghế và cây. Mảng lilac dịu cùng bề mặt trắng giúp hình có chiều sâu.",
+      "rule": "Tường ở lớp sau; đồ nội thất xếp từ xa đến gần. Chỉ xoay đồ họa theo trục, giữ chữ thẳng."
+    },
+    {
+      "id": "campus",
+      "name": "Campus Miniature",
+      "palette": 2,
+      "tag": "Architecture / miniature",
+      "desc": "Mô hình khu học tập với nhà cao thấp, đường đi và cây. Nét cạnh mảnh giúp đọc cấu trúc ở kích thước nhỏ.",
+      "rule": "Một đường dẫn xuyên cảnh, hai độ cao công trình, không dùng quá nhiều điểm nhấn ngang nhau."
+    },
+    {
+      "id": "blueprint",
+      "name": "Blueprint Study",
+      "palette": 8,
+      "tag": "Technical / wireframe",
+      "desc": "Hình dây trên nền xanh mực, đường đo và lưới tọa độ. Gợi cảm giác bản thiết kế đang phân tích từng thành phần.",
+      "rule": "Nét kỹ thuật sáng, nền tối; thẻ chữ dùng nền phẳng. Wireframe là bản vẽ sơ đồ, không dùng để đo thi công."
+    },
+    {
+      "id": "night-lab",
+      "name": "Night Lab",
+      "palette": 9,
+      "tag": "Night / technology",
+      "desc": "Mô hình khu làm việc ban đêm với các khối xanh trầm và điểm sáng nhỏ. Chuyển màu theo vai trò thay vì đảo toàn bộ palette.",
+      "rule": "Giữ khối tối vẫn phân biệt ba mặt. Dùng màu sáng cho câu chính, tránh mảng neon lớn."
+    },
+    {
+      "id": "exploded",
+      "name": "Exploded Learning",
+      "palette": 1,
+      "tag": "Product / exploded view",
+      "desc": "Các lớp đế tách theo trục đứng, có đường nối chấm và thiết bị bên trên. Hợp diễn giải quy trình và công thức từng bước.",
+      "rule": "Các lớp giữ chung trục và kích thước, chỉ tăng khoảng cách z. Đường nối đi sau vật thể."
+    }
+  ],
+  "assets": [
+    {
+      "name": "cube",
+      "palette": "ocean",
+      "file": "assets/ocean/cube.svg"
+    },
+    {
+      "name": "platform",
+      "palette": "ocean",
+      "file": "assets/ocean/platform.svg"
+    },
+    {
+      "name": "book",
+      "palette": "ocean",
+      "file": "assets/ocean/book.svg"
+    },
+    {
+      "name": "book-stack",
+      "palette": "ocean",
+      "file": "assets/ocean/book-stack.svg"
+    },
+    {
+      "name": "notebook",
+      "palette": "ocean",
+      "file": "assets/ocean/notebook.svg"
+    },
+    {
+      "name": "pencil",
+      "palette": "ocean",
+      "file": "assets/ocean/pencil.svg"
+    },
+    {
+      "name": "ruler",
+      "palette": "ocean",
+      "file": "assets/ocean/ruler.svg"
+    },
+    {
+      "name": "monitor",
+      "palette": "ocean",
+      "file": "assets/ocean/monitor.svg"
+    },
+    {
+      "name": "laptop",
+      "palette": "ocean",
+      "file": "assets/ocean/laptop.svg"
+    },
+    {
+      "name": "keyboard",
+      "palette": "ocean",
+      "file": "assets/ocean/keyboard.svg"
+    },
+    {
+      "name": "phone",
+      "palette": "ocean",
+      "file": "assets/ocean/phone.svg"
+    },
+    {
+      "name": "tablet",
+      "palette": "ocean",
+      "file": "assets/ocean/tablet.svg"
+    },
+    {
+      "name": "speaker",
+      "palette": "ocean",
+      "file": "assets/ocean/speaker.svg"
+    },
+    {
+      "name": "desk",
+      "palette": "ocean",
+      "file": "assets/ocean/desk.svg"
+    },
+    {
+      "name": "chair",
+      "palette": "ocean",
+      "file": "assets/ocean/chair.svg"
+    },
+    {
+      "name": "shelf",
+      "palette": "ocean",
+      "file": "assets/ocean/shelf.svg"
+    },
+    {
+      "name": "stairs",
+      "palette": "ocean",
+      "file": "assets/ocean/stairs.svg"
+    },
+    {
+      "name": "building",
+      "palette": "ocean",
+      "file": "assets/ocean/building.svg"
+    },
+    {
+      "name": "tower",
+      "palette": "ocean",
+      "file": "assets/ocean/tower.svg"
+    },
+    {
+      "name": "tree",
+      "palette": "ocean",
+      "file": "assets/ocean/tree.svg"
+    },
+    {
+      "name": "planter",
+      "palette": "ocean",
+      "file": "assets/ocean/planter.svg"
+    },
+    {
+      "name": "bridge",
+      "palette": "ocean",
+      "file": "assets/ocean/bridge.svg"
+    },
+    {
+      "name": "bar-chart",
+      "palette": "ocean",
+      "file": "assets/ocean/bar-chart.svg"
+    },
+    {
+      "name": "parcel",
+      "palette": "ocean",
+      "file": "assets/ocean/parcel.svg"
+    },
+    {
+      "name": "backpack",
+      "palette": "ocean",
+      "file": "assets/ocean/backpack.svg"
+    },
+    {
+      "name": "mug",
+      "palette": "ocean",
+      "file": "assets/ocean/mug.svg"
+    },
+    {
+      "name": "water-bottle",
+      "palette": "ocean",
+      "file": "assets/ocean/water-bottle.svg"
+    },
+    {
+      "name": "desk-lamp",
+      "palette": "ocean",
+      "file": "assets/ocean/desk-lamp.svg"
+    },
+    {
+      "name": "clock",
+      "palette": "ocean",
+      "file": "assets/ocean/clock.svg"
+    },
+    {
+      "name": "calendar",
+      "palette": "ocean",
+      "file": "assets/ocean/calendar.svg"
+    },
+    {
+      "name": "calculator",
+      "palette": "ocean",
+      "file": "assets/ocean/calculator.svg"
+    },
+    {
+      "name": "folder",
+      "palette": "ocean",
+      "file": "assets/ocean/folder.svg"
+    },
+    {
+      "name": "certificate",
+      "palette": "ocean",
+      "file": "assets/ocean/certificate.svg"
+    },
+    {
+      "name": "trophy",
+      "palette": "ocean",
+      "file": "assets/ocean/trophy.svg"
+    },
+    {
+      "name": "graduation-cap",
+      "palette": "ocean",
+      "file": "assets/ocean/graduation-cap.svg"
+    },
+    {
+      "name": "globe",
+      "palette": "ocean",
+      "file": "assets/ocean/globe.svg"
+    },
+    {
+      "name": "headphones",
+      "palette": "ocean",
+      "file": "assets/ocean/headphones.svg"
+    },
+    {
+      "name": "microphone",
+      "palette": "ocean",
+      "file": "assets/ocean/microphone.svg"
+    },
+    {
+      "name": "camera",
+      "palette": "ocean",
+      "file": "assets/ocean/camera.svg"
+    },
+    {
+      "name": "printer",
+      "palette": "ocean",
+      "file": "assets/ocean/printer.svg"
+    },
+    {
+      "name": "server-rack",
+      "palette": "ocean",
+      "file": "assets/ocean/server-rack.svg"
+    },
+    {
+      "name": "router",
+      "palette": "ocean",
+      "file": "assets/ocean/router.svg"
+    },
+    {
+      "name": "sofa",
+      "palette": "ocean",
+      "file": "assets/ocean/sofa.svg"
+    },
+    {
+      "name": "round-table",
+      "palette": "ocean",
+      "file": "assets/ocean/round-table.svg"
+    },
+    {
+      "name": "bench",
+      "palette": "ocean",
+      "file": "assets/ocean/bench.svg"
+    },
+    {
+      "name": "bus",
+      "palette": "ocean",
+      "file": "assets/ocean/bus.svg"
+    },
+    {
+      "name": "bicycle",
+      "palette": "ocean",
+      "file": "assets/ocean/bicycle.svg"
+    },
+    {
+      "name": "kiosk",
+      "palette": "ocean",
+      "file": "assets/ocean/kiosk.svg"
+    },
+    {
+      "name": "cube",
+      "palette": "cobalt",
+      "file": "assets/cobalt/cube.svg"
+    },
+    {
+      "name": "platform",
+      "palette": "cobalt",
+      "file": "assets/cobalt/platform.svg"
+    },
+    {
+      "name": "book",
+      "palette": "cobalt",
+      "file": "assets/cobalt/book.svg"
+    },
+    {
+      "name": "book-stack",
+      "palette": "cobalt",
+      "file": "assets/cobalt/book-stack.svg"
+    },
+    {
+      "name": "notebook",
+      "palette": "cobalt",
+      "file": "assets/cobalt/notebook.svg"
+    },
+    {
+      "name": "pencil",
+      "palette": "cobalt",
+      "file": "assets/cobalt/pencil.svg"
+    },
+    {
+      "name": "ruler",
+      "palette": "cobalt",
+      "file": "assets/cobalt/ruler.svg"
+    },
+    {
+      "name": "monitor",
+      "palette": "cobalt",
+      "file": "assets/cobalt/monitor.svg"
+    },
+    {
+      "name": "laptop",
+      "palette": "cobalt",
+      "file": "assets/cobalt/laptop.svg"
+    },
+    {
+      "name": "keyboard",
+      "palette": "cobalt",
+      "file": "assets/cobalt/keyboard.svg"
+    },
+    {
+      "name": "phone",
+      "palette": "cobalt",
+      "file": "assets/cobalt/phone.svg"
+    },
+    {
+      "name": "tablet",
+      "palette": "cobalt",
+      "file": "assets/cobalt/tablet.svg"
+    },
+    {
+      "name": "speaker",
+      "palette": "cobalt",
+      "file": "assets/cobalt/speaker.svg"
+    },
+    {
+      "name": "desk",
+      "palette": "cobalt",
+      "file": "assets/cobalt/desk.svg"
+    },
+    {
+      "name": "chair",
+      "palette": "cobalt",
+      "file": "assets/cobalt/chair.svg"
+    },
+    {
+      "name": "shelf",
+      "palette": "cobalt",
+      "file": "assets/cobalt/shelf.svg"
+    },
+    {
+      "name": "stairs",
+      "palette": "cobalt",
+      "file": "assets/cobalt/stairs.svg"
+    },
+    {
+      "name": "building",
+      "palette": "cobalt",
+      "file": "assets/cobalt/building.svg"
+    },
+    {
+      "name": "tower",
+      "palette": "cobalt",
+      "file": "assets/cobalt/tower.svg"
+    },
+    {
+      "name": "tree",
+      "palette": "cobalt",
+      "file": "assets/cobalt/tree.svg"
+    },
+    {
+      "name": "planter",
+      "palette": "cobalt",
+      "file": "assets/cobalt/planter.svg"
+    },
+    {
+      "name": "bridge",
+      "palette": "cobalt",
+      "file": "assets/cobalt/bridge.svg"
+    },
+    {
+      "name": "bar-chart",
+      "palette": "cobalt",
+      "file": "assets/cobalt/bar-chart.svg"
+    },
+    {
+      "name": "parcel",
+      "palette": "cobalt",
+      "file": "assets/cobalt/parcel.svg"
+    },
+    {
+      "name": "backpack",
+      "palette": "cobalt",
+      "file": "assets/cobalt/backpack.svg"
+    },
+    {
+      "name": "mug",
+      "palette": "cobalt",
+      "file": "assets/cobalt/mug.svg"
+    },
+    {
+      "name": "water-bottle",
+      "palette": "cobalt",
+      "file": "assets/cobalt/water-bottle.svg"
+    },
+    {
+      "name": "desk-lamp",
+      "palette": "cobalt",
+      "file": "assets/cobalt/desk-lamp.svg"
+    },
+    {
+      "name": "clock",
+      "palette": "cobalt",
+      "file": "assets/cobalt/clock.svg"
+    },
+    {
+      "name": "calendar",
+      "palette": "cobalt",
+      "file": "assets/cobalt/calendar.svg"
+    },
+    {
+      "name": "calculator",
+      "palette": "cobalt",
+      "file": "assets/cobalt/calculator.svg"
+    },
+    {
+      "name": "folder",
+      "palette": "cobalt",
+      "file": "assets/cobalt/folder.svg"
+    },
+    {
+      "name": "certificate",
+      "palette": "cobalt",
+      "file": "assets/cobalt/certificate.svg"
+    },
+    {
+      "name": "trophy",
+      "palette": "cobalt",
+      "file": "assets/cobalt/trophy.svg"
+    },
+    {
+      "name": "graduation-cap",
+      "palette": "cobalt",
+      "file": "assets/cobalt/graduation-cap.svg"
+    },
+    {
+      "name": "globe",
+      "palette": "cobalt",
+      "file": "assets/cobalt/globe.svg"
+    },
+    {
+      "name": "headphones",
+      "palette": "cobalt",
+      "file": "assets/cobalt/headphones.svg"
+    },
+    {
+      "name": "microphone",
+      "palette": "cobalt",
+      "file": "assets/cobalt/microphone.svg"
+    },
+    {
+      "name": "camera",
+      "palette": "cobalt",
+      "file": "assets/cobalt/camera.svg"
+    },
+    {
+      "name": "printer",
+      "palette": "cobalt",
+      "file": "assets/cobalt/printer.svg"
+    },
+    {
+      "name": "server-rack",
+      "palette": "cobalt",
+      "file": "assets/cobalt/server-rack.svg"
+    },
+    {
+      "name": "router",
+      "palette": "cobalt",
+      "file": "assets/cobalt/router.svg"
+    },
+    {
+      "name": "sofa",
+      "palette": "cobalt",
+      "file": "assets/cobalt/sofa.svg"
+    },
+    {
+      "name": "round-table",
+      "palette": "cobalt",
+      "file": "assets/cobalt/round-table.svg"
+    },
+    {
+      "name": "bench",
+      "palette": "cobalt",
+      "file": "assets/cobalt/bench.svg"
+    },
+    {
+      "name": "bus",
+      "palette": "cobalt",
+      "file": "assets/cobalt/bus.svg"
+    },
+    {
+      "name": "bicycle",
+      "palette": "cobalt",
+      "file": "assets/cobalt/bicycle.svg"
+    },
+    {
+      "name": "kiosk",
+      "palette": "cobalt",
+      "file": "assets/cobalt/kiosk.svg"
+    },
+    {
+      "name": "cube",
+      "palette": "sage",
+      "file": "assets/sage/cube.svg"
+    },
+    {
+      "name": "platform",
+      "palette": "sage",
+      "file": "assets/sage/platform.svg"
+    },
+    {
+      "name": "book",
+      "palette": "sage",
+      "file": "assets/sage/book.svg"
+    },
+    {
+      "name": "book-stack",
+      "palette": "sage",
+      "file": "assets/sage/book-stack.svg"
+    },
+    {
+      "name": "notebook",
+      "palette": "sage",
+      "file": "assets/sage/notebook.svg"
+    },
+    {
+      "name": "pencil",
+      "palette": "sage",
+      "file": "assets/sage/pencil.svg"
+    },
+    {
+      "name": "ruler",
+      "palette": "sage",
+      "file": "assets/sage/ruler.svg"
+    },
+    {
+      "name": "monitor",
+      "palette": "sage",
+      "file": "assets/sage/monitor.svg"
+    },
+    {
+      "name": "laptop",
+      "palette": "sage",
+      "file": "assets/sage/laptop.svg"
+    },
+    {
+      "name": "keyboard",
+      "palette": "sage",
+      "file": "assets/sage/keyboard.svg"
+    },
+    {
+      "name": "phone",
+      "palette": "sage",
+      "file": "assets/sage/phone.svg"
+    },
+    {
+      "name": "tablet",
+      "palette": "sage",
+      "file": "assets/sage/tablet.svg"
+    },
+    {
+      "name": "speaker",
+      "palette": "sage",
+      "file": "assets/sage/speaker.svg"
+    },
+    {
+      "name": "desk",
+      "palette": "sage",
+      "file": "assets/sage/desk.svg"
+    },
+    {
+      "name": "chair",
+      "palette": "sage",
+      "file": "assets/sage/chair.svg"
+    },
+    {
+      "name": "shelf",
+      "palette": "sage",
+      "file": "assets/sage/shelf.svg"
+    },
+    {
+      "name": "stairs",
+      "palette": "sage",
+      "file": "assets/sage/stairs.svg"
+    },
+    {
+      "name": "building",
+      "palette": "sage",
+      "file": "assets/sage/building.svg"
+    },
+    {
+      "name": "tower",
+      "palette": "sage",
+      "file": "assets/sage/tower.svg"
+    },
+    {
+      "name": "tree",
+      "palette": "sage",
+      "file": "assets/sage/tree.svg"
+    },
+    {
+      "name": "planter",
+      "palette": "sage",
+      "file": "assets/sage/planter.svg"
+    },
+    {
+      "name": "bridge",
+      "palette": "sage",
+      "file": "assets/sage/bridge.svg"
+    },
+    {
+      "name": "bar-chart",
+      "palette": "sage",
+      "file": "assets/sage/bar-chart.svg"
+    },
+    {
+      "name": "parcel",
+      "palette": "sage",
+      "file": "assets/sage/parcel.svg"
+    },
+    {
+      "name": "backpack",
+      "palette": "sage",
+      "file": "assets/sage/backpack.svg"
+    },
+    {
+      "name": "mug",
+      "palette": "sage",
+      "file": "assets/sage/mug.svg"
+    },
+    {
+      "name": "water-bottle",
+      "palette": "sage",
+      "file": "assets/sage/water-bottle.svg"
+    },
+    {
+      "name": "desk-lamp",
+      "palette": "sage",
+      "file": "assets/sage/desk-lamp.svg"
+    },
+    {
+      "name": "clock",
+      "palette": "sage",
+      "file": "assets/sage/clock.svg"
+    },
+    {
+      "name": "calendar",
+      "palette": "sage",
+      "file": "assets/sage/calendar.svg"
+    },
+    {
+      "name": "calculator",
+      "palette": "sage",
+      "file": "assets/sage/calculator.svg"
+    },
+    {
+      "name": "folder",
+      "palette": "sage",
+      "file": "assets/sage/folder.svg"
+    },
+    {
+      "name": "certificate",
+      "palette": "sage",
+      "file": "assets/sage/certificate.svg"
+    },
+    {
+      "name": "trophy",
+      "palette": "sage",
+      "file": "assets/sage/trophy.svg"
+    },
+    {
+      "name": "graduation-cap",
+      "palette": "sage",
+      "file": "assets/sage/graduation-cap.svg"
+    },
+    {
+      "name": "globe",
+      "palette": "sage",
+      "file": "assets/sage/globe.svg"
+    },
+    {
+      "name": "headphones",
+      "palette": "sage",
+      "file": "assets/sage/headphones.svg"
+    },
+    {
+      "name": "microphone",
+      "palette": "sage",
+      "file": "assets/sage/microphone.svg"
+    },
+    {
+      "name": "camera",
+      "palette": "sage",
+      "file": "assets/sage/camera.svg"
+    },
+    {
+      "name": "printer",
+      "palette": "sage",
+      "file": "assets/sage/printer.svg"
+    },
+    {
+      "name": "server-rack",
+      "palette": "sage",
+      "file": "assets/sage/server-rack.svg"
+    },
+    {
+      "name": "router",
+      "palette": "sage",
+      "file": "assets/sage/router.svg"
+    },
+    {
+      "name": "sofa",
+      "palette": "sage",
+      "file": "assets/sage/sofa.svg"
+    },
+    {
+      "name": "round-table",
+      "palette": "sage",
+      "file": "assets/sage/round-table.svg"
+    },
+    {
+      "name": "bench",
+      "palette": "sage",
+      "file": "assets/sage/bench.svg"
+    },
+    {
+      "name": "bus",
+      "palette": "sage",
+      "file": "assets/sage/bus.svg"
+    },
+    {
+      "name": "bicycle",
+      "palette": "sage",
+      "file": "assets/sage/bicycle.svg"
+    },
+    {
+      "name": "kiosk",
+      "palette": "sage",
+      "file": "assets/sage/kiosk.svg"
+    },
+    {
+      "name": "cube",
+      "palette": "sand",
+      "file": "assets/sand/cube.svg"
+    },
+    {
+      "name": "platform",
+      "palette": "sand",
+      "file": "assets/sand/platform.svg"
+    },
+    {
+      "name": "book",
+      "palette": "sand",
+      "file": "assets/sand/book.svg"
+    },
+    {
+      "name": "book-stack",
+      "palette": "sand",
+      "file": "assets/sand/book-stack.svg"
+    },
+    {
+      "name": "notebook",
+      "palette": "sand",
+      "file": "assets/sand/notebook.svg"
+    },
+    {
+      "name": "pencil",
+      "palette": "sand",
+      "file": "assets/sand/pencil.svg"
+    },
+    {
+      "name": "ruler",
+      "palette": "sand",
+      "file": "assets/sand/ruler.svg"
+    },
+    {
+      "name": "monitor",
+      "palette": "sand",
+      "file": "assets/sand/monitor.svg"
+    },
+    {
+      "name": "laptop",
+      "palette": "sand",
+      "file": "assets/sand/laptop.svg"
+    },
+    {
+      "name": "keyboard",
+      "palette": "sand",
+      "file": "assets/sand/keyboard.svg"
+    },
+    {
+      "name": "phone",
+      "palette": "sand",
+      "file": "assets/sand/phone.svg"
+    },
+    {
+      "name": "tablet",
+      "palette": "sand",
+      "file": "assets/sand/tablet.svg"
+    },
+    {
+      "name": "speaker",
+      "palette": "sand",
+      "file": "assets/sand/speaker.svg"
+    },
+    {
+      "name": "desk",
+      "palette": "sand",
+      "file": "assets/sand/desk.svg"
+    },
+    {
+      "name": "chair",
+      "palette": "sand",
+      "file": "assets/sand/chair.svg"
+    },
+    {
+      "name": "shelf",
+      "palette": "sand",
+      "file": "assets/sand/shelf.svg"
+    },
+    {
+      "name": "stairs",
+      "palette": "sand",
+      "file": "assets/sand/stairs.svg"
+    },
+    {
+      "name": "building",
+      "palette": "sand",
+      "file": "assets/sand/building.svg"
+    },
+    {
+      "name": "tower",
+      "palette": "sand",
+      "file": "assets/sand/tower.svg"
+    },
+    {
+      "name": "tree",
+      "palette": "sand",
+      "file": "assets/sand/tree.svg"
+    },
+    {
+      "name": "planter",
+      "palette": "sand",
+      "file": "assets/sand/planter.svg"
+    },
+    {
+      "name": "bridge",
+      "palette": "sand",
+      "file": "assets/sand/bridge.svg"
+    },
+    {
+      "name": "bar-chart",
+      "palette": "sand",
+      "file": "assets/sand/bar-chart.svg"
+    },
+    {
+      "name": "parcel",
+      "palette": "sand",
+      "file": "assets/sand/parcel.svg"
+    },
+    {
+      "name": "backpack",
+      "palette": "sand",
+      "file": "assets/sand/backpack.svg"
+    },
+    {
+      "name": "mug",
+      "palette": "sand",
+      "file": "assets/sand/mug.svg"
+    },
+    {
+      "name": "water-bottle",
+      "palette": "sand",
+      "file": "assets/sand/water-bottle.svg"
+    },
+    {
+      "name": "desk-lamp",
+      "palette": "sand",
+      "file": "assets/sand/desk-lamp.svg"
+    },
+    {
+      "name": "clock",
+      "palette": "sand",
+      "file": "assets/sand/clock.svg"
+    },
+    {
+      "name": "calendar",
+      "palette": "sand",
+      "file": "assets/sand/calendar.svg"
+    },
+    {
+      "name": "calculator",
+      "palette": "sand",
+      "file": "assets/sand/calculator.svg"
+    },
+    {
+      "name": "folder",
+      "palette": "sand",
+      "file": "assets/sand/folder.svg"
+    },
+    {
+      "name": "certificate",
+      "palette": "sand",
+      "file": "assets/sand/certificate.svg"
+    },
+    {
+      "name": "trophy",
+      "palette": "sand",
+      "file": "assets/sand/trophy.svg"
+    },
+    {
+      "name": "graduation-cap",
+      "palette": "sand",
+      "file": "assets/sand/graduation-cap.svg"
+    },
+    {
+      "name": "globe",
+      "palette": "sand",
+      "file": "assets/sand/globe.svg"
+    },
+    {
+      "name": "headphones",
+      "palette": "sand",
+      "file": "assets/sand/headphones.svg"
+    },
+    {
+      "name": "microphone",
+      "palette": "sand",
+      "file": "assets/sand/microphone.svg"
+    },
+    {
+      "name": "camera",
+      "palette": "sand",
+      "file": "assets/sand/camera.svg"
+    },
+    {
+      "name": "printer",
+      "palette": "sand",
+      "file": "assets/sand/printer.svg"
+    },
+    {
+      "name": "server-rack",
+      "palette": "sand",
+      "file": "assets/sand/server-rack.svg"
+    },
+    {
+      "name": "router",
+      "palette": "sand",
+      "file": "assets/sand/router.svg"
+    },
+    {
+      "name": "sofa",
+      "palette": "sand",
+      "file": "assets/sand/sofa.svg"
+    },
+    {
+      "name": "round-table",
+      "palette": "sand",
+      "file": "assets/sand/round-table.svg"
+    },
+    {
+      "name": "bench",
+      "palette": "sand",
+      "file": "assets/sand/bench.svg"
+    },
+    {
+      "name": "bus",
+      "palette": "sand",
+      "file": "assets/sand/bus.svg"
+    },
+    {
+      "name": "bicycle",
+      "palette": "sand",
+      "file": "assets/sand/bicycle.svg"
+    },
+    {
+      "name": "kiosk",
+      "palette": "sand",
+      "file": "assets/sand/kiosk.svg"
+    },
+    {
+      "name": "cube",
+      "palette": "lilac",
+      "file": "assets/lilac/cube.svg"
+    },
+    {
+      "name": "platform",
+      "palette": "lilac",
+      "file": "assets/lilac/platform.svg"
+    },
+    {
+      "name": "book",
+      "palette": "lilac",
+      "file": "assets/lilac/book.svg"
+    },
+    {
+      "name": "book-stack",
+      "palette": "lilac",
+      "file": "assets/lilac/book-stack.svg"
+    },
+    {
+      "name": "notebook",
+      "palette": "lilac",
+      "file": "assets/lilac/notebook.svg"
+    },
+    {
+      "name": "pencil",
+      "palette": "lilac",
+      "file": "assets/lilac/pencil.svg"
+    },
+    {
+      "name": "ruler",
+      "palette": "lilac",
+      "file": "assets/lilac/ruler.svg"
+    },
+    {
+      "name": "monitor",
+      "palette": "lilac",
+      "file": "assets/lilac/monitor.svg"
+    },
+    {
+      "name": "laptop",
+      "palette": "lilac",
+      "file": "assets/lilac/laptop.svg"
+    },
+    {
+      "name": "keyboard",
+      "palette": "lilac",
+      "file": "assets/lilac/keyboard.svg"
+    },
+    {
+      "name": "phone",
+      "palette": "lilac",
+      "file": "assets/lilac/phone.svg"
+    },
+    {
+      "name": "tablet",
+      "palette": "lilac",
+      "file": "assets/lilac/tablet.svg"
+    },
+    {
+      "name": "speaker",
+      "palette": "lilac",
+      "file": "assets/lilac/speaker.svg"
+    },
+    {
+      "name": "desk",
+      "palette": "lilac",
+      "file": "assets/lilac/desk.svg"
+    },
+    {
+      "name": "chair",
+      "palette": "lilac",
+      "file": "assets/lilac/chair.svg"
+    },
+    {
+      "name": "shelf",
+      "palette": "lilac",
+      "file": "assets/lilac/shelf.svg"
+    },
+    {
+      "name": "stairs",
+      "palette": "lilac",
+      "file": "assets/lilac/stairs.svg"
+    },
+    {
+      "name": "building",
+      "palette": "lilac",
+      "file": "assets/lilac/building.svg"
+    },
+    {
+      "name": "tower",
+      "palette": "lilac",
+      "file": "assets/lilac/tower.svg"
+    },
+    {
+      "name": "tree",
+      "palette": "lilac",
+      "file": "assets/lilac/tree.svg"
+    },
+    {
+      "name": "planter",
+      "palette": "lilac",
+      "file": "assets/lilac/planter.svg"
+    },
+    {
+      "name": "bridge",
+      "palette": "lilac",
+      "file": "assets/lilac/bridge.svg"
+    },
+    {
+      "name": "bar-chart",
+      "palette": "lilac",
+      "file": "assets/lilac/bar-chart.svg"
+    },
+    {
+      "name": "parcel",
+      "palette": "lilac",
+      "file": "assets/lilac/parcel.svg"
+    },
+    {
+      "name": "backpack",
+      "palette": "lilac",
+      "file": "assets/lilac/backpack.svg"
+    },
+    {
+      "name": "mug",
+      "palette": "lilac",
+      "file": "assets/lilac/mug.svg"
+    },
+    {
+      "name": "water-bottle",
+      "palette": "lilac",
+      "file": "assets/lilac/water-bottle.svg"
+    },
+    {
+      "name": "desk-lamp",
+      "palette": "lilac",
+      "file": "assets/lilac/desk-lamp.svg"
+    },
+    {
+      "name": "clock",
+      "palette": "lilac",
+      "file": "assets/lilac/clock.svg"
+    },
+    {
+      "name": "calendar",
+      "palette": "lilac",
+      "file": "assets/lilac/calendar.svg"
+    },
+    {
+      "name": "calculator",
+      "palette": "lilac",
+      "file": "assets/lilac/calculator.svg"
+    },
+    {
+      "name": "folder",
+      "palette": "lilac",
+      "file": "assets/lilac/folder.svg"
+    },
+    {
+      "name": "certificate",
+      "palette": "lilac",
+      "file": "assets/lilac/certificate.svg"
+    },
+    {
+      "name": "trophy",
+      "palette": "lilac",
+      "file": "assets/lilac/trophy.svg"
+    },
+    {
+      "name": "graduation-cap",
+      "palette": "lilac",
+      "file": "assets/lilac/graduation-cap.svg"
+    },
+    {
+      "name": "globe",
+      "palette": "lilac",
+      "file": "assets/lilac/globe.svg"
+    },
+    {
+      "name": "headphones",
+      "palette": "lilac",
+      "file": "assets/lilac/headphones.svg"
+    },
+    {
+      "name": "microphone",
+      "palette": "lilac",
+      "file": "assets/lilac/microphone.svg"
+    },
+    {
+      "name": "camera",
+      "palette": "lilac",
+      "file": "assets/lilac/camera.svg"
+    },
+    {
+      "name": "printer",
+      "palette": "lilac",
+      "file": "assets/lilac/printer.svg"
+    },
+    {
+      "name": "server-rack",
+      "palette": "lilac",
+      "file": "assets/lilac/server-rack.svg"
+    },
+    {
+      "name": "router",
+      "palette": "lilac",
+      "file": "assets/lilac/router.svg"
+    },
+    {
+      "name": "sofa",
+      "palette": "lilac",
+      "file": "assets/lilac/sofa.svg"
+    },
+    {
+      "name": "round-table",
+      "palette": "lilac",
+      "file": "assets/lilac/round-table.svg"
+    },
+    {
+      "name": "bench",
+      "palette": "lilac",
+      "file": "assets/lilac/bench.svg"
+    },
+    {
+      "name": "bus",
+      "palette": "lilac",
+      "file": "assets/lilac/bus.svg"
+    },
+    {
+      "name": "bicycle",
+      "palette": "lilac",
+      "file": "assets/lilac/bicycle.svg"
+    },
+    {
+      "name": "kiosk",
+      "palette": "lilac",
+      "file": "assets/lilac/kiosk.svg"
+    },
+    {
+      "name": "cube",
+      "palette": "ice",
+      "file": "assets/ice/cube.svg"
+    },
+    {
+      "name": "platform",
+      "palette": "ice",
+      "file": "assets/ice/platform.svg"
+    },
+    {
+      "name": "book",
+      "palette": "ice",
+      "file": "assets/ice/book.svg"
+    },
+    {
+      "name": "book-stack",
+      "palette": "ice",
+      "file": "assets/ice/book-stack.svg"
+    },
+    {
+      "name": "notebook",
+      "palette": "ice",
+      "file": "assets/ice/notebook.svg"
+    },
+    {
+      "name": "pencil",
+      "palette": "ice",
+      "file": "assets/ice/pencil.svg"
+    },
+    {
+      "name": "ruler",
+      "palette": "ice",
+      "file": "assets/ice/ruler.svg"
+    },
+    {
+      "name": "monitor",
+      "palette": "ice",
+      "file": "assets/ice/monitor.svg"
+    },
+    {
+      "name": "laptop",
+      "palette": "ice",
+      "file": "assets/ice/laptop.svg"
+    },
+    {
+      "name": "keyboard",
+      "palette": "ice",
+      "file": "assets/ice/keyboard.svg"
+    },
+    {
+      "name": "phone",
+      "palette": "ice",
+      "file": "assets/ice/phone.svg"
+    },
+    {
+      "name": "tablet",
+      "palette": "ice",
+      "file": "assets/ice/tablet.svg"
+    },
+    {
+      "name": "speaker",
+      "palette": "ice",
+      "file": "assets/ice/speaker.svg"
+    },
+    {
+      "name": "desk",
+      "palette": "ice",
+      "file": "assets/ice/desk.svg"
+    },
+    {
+      "name": "chair",
+      "palette": "ice",
+      "file": "assets/ice/chair.svg"
+    },
+    {
+      "name": "shelf",
+      "palette": "ice",
+      "file": "assets/ice/shelf.svg"
+    },
+    {
+      "name": "stairs",
+      "palette": "ice",
+      "file": "assets/ice/stairs.svg"
+    },
+    {
+      "name": "building",
+      "palette": "ice",
+      "file": "assets/ice/building.svg"
+    },
+    {
+      "name": "tower",
+      "palette": "ice",
+      "file": "assets/ice/tower.svg"
+    },
+    {
+      "name": "tree",
+      "palette": "ice",
+      "file": "assets/ice/tree.svg"
+    },
+    {
+      "name": "planter",
+      "palette": "ice",
+      "file": "assets/ice/planter.svg"
+    },
+    {
+      "name": "bridge",
+      "palette": "ice",
+      "file": "assets/ice/bridge.svg"
+    },
+    {
+      "name": "bar-chart",
+      "palette": "ice",
+      "file": "assets/ice/bar-chart.svg"
+    },
+    {
+      "name": "parcel",
+      "palette": "ice",
+      "file": "assets/ice/parcel.svg"
+    },
+    {
+      "name": "backpack",
+      "palette": "ice",
+      "file": "assets/ice/backpack.svg"
+    },
+    {
+      "name": "mug",
+      "palette": "ice",
+      "file": "assets/ice/mug.svg"
+    },
+    {
+      "name": "water-bottle",
+      "palette": "ice",
+      "file": "assets/ice/water-bottle.svg"
+    },
+    {
+      "name": "desk-lamp",
+      "palette": "ice",
+      "file": "assets/ice/desk-lamp.svg"
+    },
+    {
+      "name": "clock",
+      "palette": "ice",
+      "file": "assets/ice/clock.svg"
+    },
+    {
+      "name": "calendar",
+      "palette": "ice",
+      "file": "assets/ice/calendar.svg"
+    },
+    {
+      "name": "calculator",
+      "palette": "ice",
+      "file": "assets/ice/calculator.svg"
+    },
+    {
+      "name": "folder",
+      "palette": "ice",
+      "file": "assets/ice/folder.svg"
+    },
+    {
+      "name": "certificate",
+      "palette": "ice",
+      "file": "assets/ice/certificate.svg"
+    },
+    {
+      "name": "trophy",
+      "palette": "ice",
+      "file": "assets/ice/trophy.svg"
+    },
+    {
+      "name": "graduation-cap",
+      "palette": "ice",
+      "file": "assets/ice/graduation-cap.svg"
+    },
+    {
+      "name": "globe",
+      "palette": "ice",
+      "file": "assets/ice/globe.svg"
+    },
+    {
+      "name": "headphones",
+      "palette": "ice",
+      "file": "assets/ice/headphones.svg"
+    },
+    {
+      "name": "microphone",
+      "palette": "ice",
+      "file": "assets/ice/microphone.svg"
+    },
+    {
+      "name": "camera",
+      "palette": "ice",
+      "file": "assets/ice/camera.svg"
+    },
+    {
+      "name": "printer",
+      "palette": "ice",
+      "file": "assets/ice/printer.svg"
+    },
+    {
+      "name": "server-rack",
+      "palette": "ice",
+      "file": "assets/ice/server-rack.svg"
+    },
+    {
+      "name": "router",
+      "palette": "ice",
+      "file": "assets/ice/router.svg"
+    },
+    {
+      "name": "sofa",
+      "palette": "ice",
+      "file": "assets/ice/sofa.svg"
+    },
+    {
+      "name": "round-table",
+      "palette": "ice",
+      "file": "assets/ice/round-table.svg"
+    },
+    {
+      "name": "bench",
+      "palette": "ice",
+      "file": "assets/ice/bench.svg"
+    },
+    {
+      "name": "bus",
+      "palette": "ice",
+      "file": "assets/ice/bus.svg"
+    },
+    {
+      "name": "bicycle",
+      "palette": "ice",
+      "file": "assets/ice/bicycle.svg"
+    },
+    {
+      "name": "kiosk",
+      "palette": "ice",
+      "file": "assets/ice/kiosk.svg"
+    },
+    {
+      "name": "cube",
+      "palette": "slate",
+      "file": "assets/slate/cube.svg"
+    },
+    {
+      "name": "platform",
+      "palette": "slate",
+      "file": "assets/slate/platform.svg"
+    },
+    {
+      "name": "book",
+      "palette": "slate",
+      "file": "assets/slate/book.svg"
+    },
+    {
+      "name": "book-stack",
+      "palette": "slate",
+      "file": "assets/slate/book-stack.svg"
+    },
+    {
+      "name": "notebook",
+      "palette": "slate",
+      "file": "assets/slate/notebook.svg"
+    },
+    {
+      "name": "pencil",
+      "palette": "slate",
+      "file": "assets/slate/pencil.svg"
+    },
+    {
+      "name": "ruler",
+      "palette": "slate",
+      "file": "assets/slate/ruler.svg"
+    },
+    {
+      "name": "monitor",
+      "palette": "slate",
+      "file": "assets/slate/monitor.svg"
+    },
+    {
+      "name": "laptop",
+      "palette": "slate",
+      "file": "assets/slate/laptop.svg"
+    },
+    {
+      "name": "keyboard",
+      "palette": "slate",
+      "file": "assets/slate/keyboard.svg"
+    },
+    {
+      "name": "phone",
+      "palette": "slate",
+      "file": "assets/slate/phone.svg"
+    },
+    {
+      "name": "tablet",
+      "palette": "slate",
+      "file": "assets/slate/tablet.svg"
+    },
+    {
+      "name": "speaker",
+      "palette": "slate",
+      "file": "assets/slate/speaker.svg"
+    },
+    {
+      "name": "desk",
+      "palette": "slate",
+      "file": "assets/slate/desk.svg"
+    },
+    {
+      "name": "chair",
+      "palette": "slate",
+      "file": "assets/slate/chair.svg"
+    },
+    {
+      "name": "shelf",
+      "palette": "slate",
+      "file": "assets/slate/shelf.svg"
+    },
+    {
+      "name": "stairs",
+      "palette": "slate",
+      "file": "assets/slate/stairs.svg"
+    },
+    {
+      "name": "building",
+      "palette": "slate",
+      "file": "assets/slate/building.svg"
+    },
+    {
+      "name": "tower",
+      "palette": "slate",
+      "file": "assets/slate/tower.svg"
+    },
+    {
+      "name": "tree",
+      "palette": "slate",
+      "file": "assets/slate/tree.svg"
+    },
+    {
+      "name": "planter",
+      "palette": "slate",
+      "file": "assets/slate/planter.svg"
+    },
+    {
+      "name": "bridge",
+      "palette": "slate",
+      "file": "assets/slate/bridge.svg"
+    },
+    {
+      "name": "bar-chart",
+      "palette": "slate",
+      "file": "assets/slate/bar-chart.svg"
+    },
+    {
+      "name": "parcel",
+      "palette": "slate",
+      "file": "assets/slate/parcel.svg"
+    },
+    {
+      "name": "backpack",
+      "palette": "slate",
+      "file": "assets/slate/backpack.svg"
+    },
+    {
+      "name": "mug",
+      "palette": "slate",
+      "file": "assets/slate/mug.svg"
+    },
+    {
+      "name": "water-bottle",
+      "palette": "slate",
+      "file": "assets/slate/water-bottle.svg"
+    },
+    {
+      "name": "desk-lamp",
+      "palette": "slate",
+      "file": "assets/slate/desk-lamp.svg"
+    },
+    {
+      "name": "clock",
+      "palette": "slate",
+      "file": "assets/slate/clock.svg"
+    },
+    {
+      "name": "calendar",
+      "palette": "slate",
+      "file": "assets/slate/calendar.svg"
+    },
+    {
+      "name": "calculator",
+      "palette": "slate",
+      "file": "assets/slate/calculator.svg"
+    },
+    {
+      "name": "folder",
+      "palette": "slate",
+      "file": "assets/slate/folder.svg"
+    },
+    {
+      "name": "certificate",
+      "palette": "slate",
+      "file": "assets/slate/certificate.svg"
+    },
+    {
+      "name": "trophy",
+      "palette": "slate",
+      "file": "assets/slate/trophy.svg"
+    },
+    {
+      "name": "graduation-cap",
+      "palette": "slate",
+      "file": "assets/slate/graduation-cap.svg"
+    },
+    {
+      "name": "globe",
+      "palette": "slate",
+      "file": "assets/slate/globe.svg"
+    },
+    {
+      "name": "headphones",
+      "palette": "slate",
+      "file": "assets/slate/headphones.svg"
+    },
+    {
+      "name": "microphone",
+      "palette": "slate",
+      "file": "assets/slate/microphone.svg"
+    },
+    {
+      "name": "camera",
+      "palette": "slate",
+      "file": "assets/slate/camera.svg"
+    },
+    {
+      "name": "printer",
+      "palette": "slate",
+      "file": "assets/slate/printer.svg"
+    },
+    {
+      "name": "server-rack",
+      "palette": "slate",
+      "file": "assets/slate/server-rack.svg"
+    },
+    {
+      "name": "router",
+      "palette": "slate",
+      "file": "assets/slate/router.svg"
+    },
+    {
+      "name": "sofa",
+      "palette": "slate",
+      "file": "assets/slate/sofa.svg"
+    },
+    {
+      "name": "round-table",
+      "palette": "slate",
+      "file": "assets/slate/round-table.svg"
+    },
+    {
+      "name": "bench",
+      "palette": "slate",
+      "file": "assets/slate/bench.svg"
+    },
+    {
+      "name": "bus",
+      "palette": "slate",
+      "file": "assets/slate/bus.svg"
+    },
+    {
+      "name": "bicycle",
+      "palette": "slate",
+      "file": "assets/slate/bicycle.svg"
+    },
+    {
+      "name": "kiosk",
+      "palette": "slate",
+      "file": "assets/slate/kiosk.svg"
+    },
+    {
+      "name": "cube",
+      "palette": "clay",
+      "file": "assets/clay/cube.svg"
+    },
+    {
+      "name": "platform",
+      "palette": "clay",
+      "file": "assets/clay/platform.svg"
+    },
+    {
+      "name": "book",
+      "palette": "clay",
+      "file": "assets/clay/book.svg"
+    },
+    {
+      "name": "book-stack",
+      "palette": "clay",
+      "file": "assets/clay/book-stack.svg"
+    },
+    {
+      "name": "notebook",
+      "palette": "clay",
+      "file": "assets/clay/notebook.svg"
+    },
+    {
+      "name": "pencil",
+      "palette": "clay",
+      "file": "assets/clay/pencil.svg"
+    },
+    {
+      "name": "ruler",
+      "palette": "clay",
+      "file": "assets/clay/ruler.svg"
+    },
+    {
+      "name": "monitor",
+      "palette": "clay",
+      "file": "assets/clay/monitor.svg"
+    },
+    {
+      "name": "laptop",
+      "palette": "clay",
+      "file": "assets/clay/laptop.svg"
+    },
+    {
+      "name": "keyboard",
+      "palette": "clay",
+      "file": "assets/clay/keyboard.svg"
+    },
+    {
+      "name": "phone",
+      "palette": "clay",
+      "file": "assets/clay/phone.svg"
+    },
+    {
+      "name": "tablet",
+      "palette": "clay",
+      "file": "assets/clay/tablet.svg"
+    },
+    {
+      "name": "speaker",
+      "palette": "clay",
+      "file": "assets/clay/speaker.svg"
+    },
+    {
+      "name": "desk",
+      "palette": "clay",
+      "file": "assets/clay/desk.svg"
+    },
+    {
+      "name": "chair",
+      "palette": "clay",
+      "file": "assets/clay/chair.svg"
+    },
+    {
+      "name": "shelf",
+      "palette": "clay",
+      "file": "assets/clay/shelf.svg"
+    },
+    {
+      "name": "stairs",
+      "palette": "clay",
+      "file": "assets/clay/stairs.svg"
+    },
+    {
+      "name": "building",
+      "palette": "clay",
+      "file": "assets/clay/building.svg"
+    },
+    {
+      "name": "tower",
+      "palette": "clay",
+      "file": "assets/clay/tower.svg"
+    },
+    {
+      "name": "tree",
+      "palette": "clay",
+      "file": "assets/clay/tree.svg"
+    },
+    {
+      "name": "planter",
+      "palette": "clay",
+      "file": "assets/clay/planter.svg"
+    },
+    {
+      "name": "bridge",
+      "palette": "clay",
+      "file": "assets/clay/bridge.svg"
+    },
+    {
+      "name": "bar-chart",
+      "palette": "clay",
+      "file": "assets/clay/bar-chart.svg"
+    },
+    {
+      "name": "parcel",
+      "palette": "clay",
+      "file": "assets/clay/parcel.svg"
+    },
+    {
+      "name": "backpack",
+      "palette": "clay",
+      "file": "assets/clay/backpack.svg"
+    },
+    {
+      "name": "mug",
+      "palette": "clay",
+      "file": "assets/clay/mug.svg"
+    },
+    {
+      "name": "water-bottle",
+      "palette": "clay",
+      "file": "assets/clay/water-bottle.svg"
+    },
+    {
+      "name": "desk-lamp",
+      "palette": "clay",
+      "file": "assets/clay/desk-lamp.svg"
+    },
+    {
+      "name": "clock",
+      "palette": "clay",
+      "file": "assets/clay/clock.svg"
+    },
+    {
+      "name": "calendar",
+      "palette": "clay",
+      "file": "assets/clay/calendar.svg"
+    },
+    {
+      "name": "calculator",
+      "palette": "clay",
+      "file": "assets/clay/calculator.svg"
+    },
+    {
+      "name": "folder",
+      "palette": "clay",
+      "file": "assets/clay/folder.svg"
+    },
+    {
+      "name": "certificate",
+      "palette": "clay",
+      "file": "assets/clay/certificate.svg"
+    },
+    {
+      "name": "trophy",
+      "palette": "clay",
+      "file": "assets/clay/trophy.svg"
+    },
+    {
+      "name": "graduation-cap",
+      "palette": "clay",
+      "file": "assets/clay/graduation-cap.svg"
+    },
+    {
+      "name": "globe",
+      "palette": "clay",
+      "file": "assets/clay/globe.svg"
+    },
+    {
+      "name": "headphones",
+      "palette": "clay",
+      "file": "assets/clay/headphones.svg"
+    },
+    {
+      "name": "microphone",
+      "palette": "clay",
+      "file": "assets/clay/microphone.svg"
+    },
+    {
+      "name": "camera",
+      "palette": "clay",
+      "file": "assets/clay/camera.svg"
+    },
+    {
+      "name": "printer",
+      "palette": "clay",
+      "file": "assets/clay/printer.svg"
+    },
+    {
+      "name": "server-rack",
+      "palette": "clay",
+      "file": "assets/clay/server-rack.svg"
+    },
+    {
+      "name": "router",
+      "palette": "clay",
+      "file": "assets/clay/router.svg"
+    },
+    {
+      "name": "sofa",
+      "palette": "clay",
+      "file": "assets/clay/sofa.svg"
+    },
+    {
+      "name": "round-table",
+      "palette": "clay",
+      "file": "assets/clay/round-table.svg"
+    },
+    {
+      "name": "bench",
+      "palette": "clay",
+      "file": "assets/clay/bench.svg"
+    },
+    {
+      "name": "bus",
+      "palette": "clay",
+      "file": "assets/clay/bus.svg"
+    },
+    {
+      "name": "bicycle",
+      "palette": "clay",
+      "file": "assets/clay/bicycle.svg"
+    },
+    {
+      "name": "kiosk",
+      "palette": "clay",
+      "file": "assets/clay/kiosk.svg"
+    },
+    {
+      "name": "cube",
+      "palette": "blueprint",
+      "file": "assets/blueprint/cube.svg"
+    },
+    {
+      "name": "platform",
+      "palette": "blueprint",
+      "file": "assets/blueprint/platform.svg"
+    },
+    {
+      "name": "book",
+      "palette": "blueprint",
+      "file": "assets/blueprint/book.svg"
+    },
+    {
+      "name": "book-stack",
+      "palette": "blueprint",
+      "file": "assets/blueprint/book-stack.svg"
+    },
+    {
+      "name": "notebook",
+      "palette": "blueprint",
+      "file": "assets/blueprint/notebook.svg"
+    },
+    {
+      "name": "pencil",
+      "palette": "blueprint",
+      "file": "assets/blueprint/pencil.svg"
+    },
+    {
+      "name": "ruler",
+      "palette": "blueprint",
+      "file": "assets/blueprint/ruler.svg"
+    },
+    {
+      "name": "monitor",
+      "palette": "blueprint",
+      "file": "assets/blueprint/monitor.svg"
+    },
+    {
+      "name": "laptop",
+      "palette": "blueprint",
+      "file": "assets/blueprint/laptop.svg"
+    },
+    {
+      "name": "keyboard",
+      "palette": "blueprint",
+      "file": "assets/blueprint/keyboard.svg"
+    },
+    {
+      "name": "phone",
+      "palette": "blueprint",
+      "file": "assets/blueprint/phone.svg"
+    },
+    {
+      "name": "tablet",
+      "palette": "blueprint",
+      "file": "assets/blueprint/tablet.svg"
+    },
+    {
+      "name": "speaker",
+      "palette": "blueprint",
+      "file": "assets/blueprint/speaker.svg"
+    },
+    {
+      "name": "desk",
+      "palette": "blueprint",
+      "file": "assets/blueprint/desk.svg"
+    },
+    {
+      "name": "chair",
+      "palette": "blueprint",
+      "file": "assets/blueprint/chair.svg"
+    },
+    {
+      "name": "shelf",
+      "palette": "blueprint",
+      "file": "assets/blueprint/shelf.svg"
+    },
+    {
+      "name": "stairs",
+      "palette": "blueprint",
+      "file": "assets/blueprint/stairs.svg"
+    },
+    {
+      "name": "building",
+      "palette": "blueprint",
+      "file": "assets/blueprint/building.svg"
+    },
+    {
+      "name": "tower",
+      "palette": "blueprint",
+      "file": "assets/blueprint/tower.svg"
+    },
+    {
+      "name": "tree",
+      "palette": "blueprint",
+      "file": "assets/blueprint/tree.svg"
+    },
+    {
+      "name": "planter",
+      "palette": "blueprint",
+      "file": "assets/blueprint/planter.svg"
+    },
+    {
+      "name": "bridge",
+      "palette": "blueprint",
+      "file": "assets/blueprint/bridge.svg"
+    },
+    {
+      "name": "bar-chart",
+      "palette": "blueprint",
+      "file": "assets/blueprint/bar-chart.svg"
+    },
+    {
+      "name": "parcel",
+      "palette": "blueprint",
+      "file": "assets/blueprint/parcel.svg"
+    },
+    {
+      "name": "backpack",
+      "palette": "blueprint",
+      "file": "assets/blueprint/backpack.svg"
+    },
+    {
+      "name": "mug",
+      "palette": "blueprint",
+      "file": "assets/blueprint/mug.svg"
+    },
+    {
+      "name": "water-bottle",
+      "palette": "blueprint",
+      "file": "assets/blueprint/water-bottle.svg"
+    },
+    {
+      "name": "desk-lamp",
+      "palette": "blueprint",
+      "file": "assets/blueprint/desk-lamp.svg"
+    },
+    {
+      "name": "clock",
+      "palette": "blueprint",
+      "file": "assets/blueprint/clock.svg"
+    },
+    {
+      "name": "calendar",
+      "palette": "blueprint",
+      "file": "assets/blueprint/calendar.svg"
+    },
+    {
+      "name": "calculator",
+      "palette": "blueprint",
+      "file": "assets/blueprint/calculator.svg"
+    },
+    {
+      "name": "folder",
+      "palette": "blueprint",
+      "file": "assets/blueprint/folder.svg"
+    },
+    {
+      "name": "certificate",
+      "palette": "blueprint",
+      "file": "assets/blueprint/certificate.svg"
+    },
+    {
+      "name": "trophy",
+      "palette": "blueprint",
+      "file": "assets/blueprint/trophy.svg"
+    },
+    {
+      "name": "graduation-cap",
+      "palette": "blueprint",
+      "file": "assets/blueprint/graduation-cap.svg"
+    },
+    {
+      "name": "globe",
+      "palette": "blueprint",
+      "file": "assets/blueprint/globe.svg"
+    },
+    {
+      "name": "headphones",
+      "palette": "blueprint",
+      "file": "assets/blueprint/headphones.svg"
+    },
+    {
+      "name": "microphone",
+      "palette": "blueprint",
+      "file": "assets/blueprint/microphone.svg"
+    },
+    {
+      "name": "camera",
+      "palette": "blueprint",
+      "file": "assets/blueprint/camera.svg"
+    },
+    {
+      "name": "printer",
+      "palette": "blueprint",
+      "file": "assets/blueprint/printer.svg"
+    },
+    {
+      "name": "server-rack",
+      "palette": "blueprint",
+      "file": "assets/blueprint/server-rack.svg"
+    },
+    {
+      "name": "router",
+      "palette": "blueprint",
+      "file": "assets/blueprint/router.svg"
+    },
+    {
+      "name": "sofa",
+      "palette": "blueprint",
+      "file": "assets/blueprint/sofa.svg"
+    },
+    {
+      "name": "round-table",
+      "palette": "blueprint",
+      "file": "assets/blueprint/round-table.svg"
+    },
+    {
+      "name": "bench",
+      "palette": "blueprint",
+      "file": "assets/blueprint/bench.svg"
+    },
+    {
+      "name": "bus",
+      "palette": "blueprint",
+      "file": "assets/blueprint/bus.svg"
+    },
+    {
+      "name": "bicycle",
+      "palette": "blueprint",
+      "file": "assets/blueprint/bicycle.svg"
+    },
+    {
+      "name": "kiosk",
+      "palette": "blueprint",
+      "file": "assets/blueprint/kiosk.svg"
+    },
+    {
+      "name": "cube",
+      "palette": "midnight",
+      "file": "assets/midnight/cube.svg"
+    },
+    {
+      "name": "platform",
+      "palette": "midnight",
+      "file": "assets/midnight/platform.svg"
+    },
+    {
+      "name": "book",
+      "palette": "midnight",
+      "file": "assets/midnight/book.svg"
+    },
+    {
+      "name": "book-stack",
+      "palette": "midnight",
+      "file": "assets/midnight/book-stack.svg"
+    },
+    {
+      "name": "notebook",
+      "palette": "midnight",
+      "file": "assets/midnight/notebook.svg"
+    },
+    {
+      "name": "pencil",
+      "palette": "midnight",
+      "file": "assets/midnight/pencil.svg"
+    },
+    {
+      "name": "ruler",
+      "palette": "midnight",
+      "file": "assets/midnight/ruler.svg"
+    },
+    {
+      "name": "monitor",
+      "palette": "midnight",
+      "file": "assets/midnight/monitor.svg"
+    },
+    {
+      "name": "laptop",
+      "palette": "midnight",
+      "file": "assets/midnight/laptop.svg"
+    },
+    {
+      "name": "keyboard",
+      "palette": "midnight",
+      "file": "assets/midnight/keyboard.svg"
+    },
+    {
+      "name": "phone",
+      "palette": "midnight",
+      "file": "assets/midnight/phone.svg"
+    },
+    {
+      "name": "tablet",
+      "palette": "midnight",
+      "file": "assets/midnight/tablet.svg"
+    },
+    {
+      "name": "speaker",
+      "palette": "midnight",
+      "file": "assets/midnight/speaker.svg"
+    },
+    {
+      "name": "desk",
+      "palette": "midnight",
+      "file": "assets/midnight/desk.svg"
+    },
+    {
+      "name": "chair",
+      "palette": "midnight",
+      "file": "assets/midnight/chair.svg"
+    },
+    {
+      "name": "shelf",
+      "palette": "midnight",
+      "file": "assets/midnight/shelf.svg"
+    },
+    {
+      "name": "stairs",
+      "palette": "midnight",
+      "file": "assets/midnight/stairs.svg"
+    },
+    {
+      "name": "building",
+      "palette": "midnight",
+      "file": "assets/midnight/building.svg"
+    },
+    {
+      "name": "tower",
+      "palette": "midnight",
+      "file": "assets/midnight/tower.svg"
+    },
+    {
+      "name": "tree",
+      "palette": "midnight",
+      "file": "assets/midnight/tree.svg"
+    },
+    {
+      "name": "planter",
+      "palette": "midnight",
+      "file": "assets/midnight/planter.svg"
+    },
+    {
+      "name": "bridge",
+      "palette": "midnight",
+      "file": "assets/midnight/bridge.svg"
+    },
+    {
+      "name": "bar-chart",
+      "palette": "midnight",
+      "file": "assets/midnight/bar-chart.svg"
+    },
+    {
+      "name": "parcel",
+      "palette": "midnight",
+      "file": "assets/midnight/parcel.svg"
+    },
+    {
+      "name": "backpack",
+      "palette": "midnight",
+      "file": "assets/midnight/backpack.svg"
+    },
+    {
+      "name": "mug",
+      "palette": "midnight",
+      "file": "assets/midnight/mug.svg"
+    },
+    {
+      "name": "water-bottle",
+      "palette": "midnight",
+      "file": "assets/midnight/water-bottle.svg"
+    },
+    {
+      "name": "desk-lamp",
+      "palette": "midnight",
+      "file": "assets/midnight/desk-lamp.svg"
+    },
+    {
+      "name": "clock",
+      "palette": "midnight",
+      "file": "assets/midnight/clock.svg"
+    },
+    {
+      "name": "calendar",
+      "palette": "midnight",
+      "file": "assets/midnight/calendar.svg"
+    },
+    {
+      "name": "calculator",
+      "palette": "midnight",
+      "file": "assets/midnight/calculator.svg"
+    },
+    {
+      "name": "folder",
+      "palette": "midnight",
+      "file": "assets/midnight/folder.svg"
+    },
+    {
+      "name": "certificate",
+      "palette": "midnight",
+      "file": "assets/midnight/certificate.svg"
+    },
+    {
+      "name": "trophy",
+      "palette": "midnight",
+      "file": "assets/midnight/trophy.svg"
+    },
+    {
+      "name": "graduation-cap",
+      "palette": "midnight",
+      "file": "assets/midnight/graduation-cap.svg"
+    },
+    {
+      "name": "globe",
+      "palette": "midnight",
+      "file": "assets/midnight/globe.svg"
+    },
+    {
+      "name": "headphones",
+      "palette": "midnight",
+      "file": "assets/midnight/headphones.svg"
+    },
+    {
+      "name": "microphone",
+      "palette": "midnight",
+      "file": "assets/midnight/microphone.svg"
+    },
+    {
+      "name": "camera",
+      "palette": "midnight",
+      "file": "assets/midnight/camera.svg"
+    },
+    {
+      "name": "printer",
+      "palette": "midnight",
+      "file": "assets/midnight/printer.svg"
+    },
+    {
+      "name": "server-rack",
+      "palette": "midnight",
+      "file": "assets/midnight/server-rack.svg"
+    },
+    {
+      "name": "router",
+      "palette": "midnight",
+      "file": "assets/midnight/router.svg"
+    },
+    {
+      "name": "sofa",
+      "palette": "midnight",
+      "file": "assets/midnight/sofa.svg"
+    },
+    {
+      "name": "round-table",
+      "palette": "midnight",
+      "file": "assets/midnight/round-table.svg"
+    },
+    {
+      "name": "bench",
+      "palette": "midnight",
+      "file": "assets/midnight/bench.svg"
+    },
+    {
+      "name": "bus",
+      "palette": "midnight",
+      "file": "assets/midnight/bus.svg"
+    },
+    {
+      "name": "bicycle",
+      "palette": "midnight",
+      "file": "assets/midnight/bicycle.svg"
+    },
+    {
+      "name": "kiosk",
+      "palette": "midnight",
+      "file": "assets/midnight/kiosk.svg"
+    },
+    {
+      "name": "cube",
+      "palette": "deep-teal",
+      "file": "assets/deep-teal/cube.svg"
+    },
+    {
+      "name": "platform",
+      "palette": "deep-teal",
+      "file": "assets/deep-teal/platform.svg"
+    },
+    {
+      "name": "book",
+      "palette": "deep-teal",
+      "file": "assets/deep-teal/book.svg"
+    },
+    {
+      "name": "book-stack",
+      "palette": "deep-teal",
+      "file": "assets/deep-teal/book-stack.svg"
+    },
+    {
+      "name": "notebook",
+      "palette": "deep-teal",
+      "file": "assets/deep-teal/notebook.svg"
+    },
+    {
+      "name": "pencil",
+      "palette": "deep-teal",
+      "file": "assets/deep-teal/pencil.svg"
+    },
+    {
+      "name": "ruler",
+      "palette": "deep-teal",
+      "file": "assets/deep-teal/ruler.svg"
+    },
+    {
+      "name": "monitor",
+      "palette": "deep-teal",
+      "file": "assets/deep-teal/monitor.svg"
+    },
+    {
+      "name": "laptop",
+      "palette": "deep-teal",
+      "file": "assets/deep-teal/laptop.svg"
+    },
+    {
+      "name": "keyboard",
+      "palette": "deep-teal",
+      "file": "assets/deep-teal/keyboard.svg"
+    },
+    {
+      "name": "phone",
+      "palette": "deep-teal",
+      "file": "assets/deep-teal/phone.svg"
+    },
+    {
+      "name": "tablet",
+      "palette": "deep-teal",
+      "file": "assets/deep-teal/tablet.svg"
+    },
+    {
+      "name": "speaker",
+      "palette": "deep-teal",
+      "file": "assets/deep-teal/speaker.svg"
+    },
+    {
+      "name": "desk",
+      "palette": "deep-teal",
+      "file": "assets/deep-teal/desk.svg"
+    },
+    {
+      "name": "chair",
+      "palette": "deep-teal",
+      "file": "assets/deep-teal/chair.svg"
+    },
+    {
+      "name": "shelf",
+      "palette": "deep-teal",
+      "file": "assets/deep-teal/shelf.svg"
+    },
+    {
+      "name": "stairs",
+      "palette": "deep-teal",
+      "file": "assets/deep-teal/stairs.svg"
+    },
+    {
+      "name": "building",
+      "palette": "deep-teal",
+      "file": "assets/deep-teal/building.svg"
+    },
+    {
+      "name": "tower",
+      "palette": "deep-teal",
+      "file": "assets/deep-teal/tower.svg"
+    },
+    {
+      "name": "tree",
+      "palette": "deep-teal",
+      "file": "assets/deep-teal/tree.svg"
+    },
+    {
+      "name": "planter",
+      "palette": "deep-teal",
+      "file": "assets/deep-teal/planter.svg"
+    },
+    {
+      "name": "bridge",
+      "palette": "deep-teal",
+      "file": "assets/deep-teal/bridge.svg"
+    },
+    {
+      "name": "bar-chart",
+      "palette": "deep-teal",
+      "file": "assets/deep-teal/bar-chart.svg"
+    },
+    {
+      "name": "parcel",
+      "palette": "deep-teal",
+      "file": "assets/deep-teal/parcel.svg"
+    },
+    {
+      "name": "backpack",
+      "palette": "deep-teal",
+      "file": "assets/deep-teal/backpack.svg"
+    },
+    {
+      "name": "mug",
+      "palette": "deep-teal",
+      "file": "assets/deep-teal/mug.svg"
+    },
+    {
+      "name": "water-bottle",
+      "palette": "deep-teal",
+      "file": "assets/deep-teal/water-bottle.svg"
+    },
+    {
+      "name": "desk-lamp",
+      "palette": "deep-teal",
+      "file": "assets/deep-teal/desk-lamp.svg"
+    },
+    {
+      "name": "clock",
+      "palette": "deep-teal",
+      "file": "assets/deep-teal/clock.svg"
+    },
+    {
+      "name": "calendar",
+      "palette": "deep-teal",
+      "file": "assets/deep-teal/calendar.svg"
+    },
+    {
+      "name": "calculator",
+      "palette": "deep-teal",
+      "file": "assets/deep-teal/calculator.svg"
+    },
+    {
+      "name": "folder",
+      "palette": "deep-teal",
+      "file": "assets/deep-teal/folder.svg"
+    },
+    {
+      "name": "certificate",
+      "palette": "deep-teal",
+      "file": "assets/deep-teal/certificate.svg"
+    },
+    {
+      "name": "trophy",
+      "palette": "deep-teal",
+      "file": "assets/deep-teal/trophy.svg"
+    },
+    {
+      "name": "graduation-cap",
+      "palette": "deep-teal",
+      "file": "assets/deep-teal/graduation-cap.svg"
+    },
+    {
+      "name": "globe",
+      "palette": "deep-teal",
+      "file": "assets/deep-teal/globe.svg"
+    },
+    {
+      "name": "headphones",
+      "palette": "deep-teal",
+      "file": "assets/deep-teal/headphones.svg"
+    },
+    {
+      "name": "microphone",
+      "palette": "deep-teal",
+      "file": "assets/deep-teal/microphone.svg"
+    },
+    {
+      "name": "camera",
+      "palette": "deep-teal",
+      "file": "assets/deep-teal/camera.svg"
+    },
+    {
+      "name": "printer",
+      "palette": "deep-teal",
+      "file": "assets/deep-teal/printer.svg"
+    },
+    {
+      "name": "server-rack",
+      "palette": "deep-teal",
+      "file": "assets/deep-teal/server-rack.svg"
+    },
+    {
+      "name": "router",
+      "palette": "deep-teal",
+      "file": "assets/deep-teal/router.svg"
+    },
+    {
+      "name": "sofa",
+      "palette": "deep-teal",
+      "file": "assets/deep-teal/sofa.svg"
+    },
+    {
+      "name": "round-table",
+      "palette": "deep-teal",
+      "file": "assets/deep-teal/round-table.svg"
+    },
+    {
+      "name": "bench",
+      "palette": "deep-teal",
+      "file": "assets/deep-teal/bench.svg"
+    },
+    {
+      "name": "bus",
+      "palette": "deep-teal",
+      "file": "assets/deep-teal/bus.svg"
+    },
+    {
+      "name": "bicycle",
+      "palette": "deep-teal",
+      "file": "assets/deep-teal/bicycle.svg"
+    },
+    {
+      "name": "kiosk",
+      "palette": "deep-teal",
+      "file": "assets/deep-teal/kiosk.svg"
+    },
+    {
+      "name": "cube",
+      "palette": "graphite",
+      "file": "assets/graphite/cube.svg"
+    },
+    {
+      "name": "platform",
+      "palette": "graphite",
+      "file": "assets/graphite/platform.svg"
+    },
+    {
+      "name": "book",
+      "palette": "graphite",
+      "file": "assets/graphite/book.svg"
+    },
+    {
+      "name": "book-stack",
+      "palette": "graphite",
+      "file": "assets/graphite/book-stack.svg"
+    },
+    {
+      "name": "notebook",
+      "palette": "graphite",
+      "file": "assets/graphite/notebook.svg"
+    },
+    {
+      "name": "pencil",
+      "palette": "graphite",
+      "file": "assets/graphite/pencil.svg"
+    },
+    {
+      "name": "ruler",
+      "palette": "graphite",
+      "file": "assets/graphite/ruler.svg"
+    },
+    {
+      "name": "monitor",
+      "palette": "graphite",
+      "file": "assets/graphite/monitor.svg"
+    },
+    {
+      "name": "laptop",
+      "palette": "graphite",
+      "file": "assets/graphite/laptop.svg"
+    },
+    {
+      "name": "keyboard",
+      "palette": "graphite",
+      "file": "assets/graphite/keyboard.svg"
+    },
+    {
+      "name": "phone",
+      "palette": "graphite",
+      "file": "assets/graphite/phone.svg"
+    },
+    {
+      "name": "tablet",
+      "palette": "graphite",
+      "file": "assets/graphite/tablet.svg"
+    },
+    {
+      "name": "speaker",
+      "palette": "graphite",
+      "file": "assets/graphite/speaker.svg"
+    },
+    {
+      "name": "desk",
+      "palette": "graphite",
+      "file": "assets/graphite/desk.svg"
+    },
+    {
+      "name": "chair",
+      "palette": "graphite",
+      "file": "assets/graphite/chair.svg"
+    },
+    {
+      "name": "shelf",
+      "palette": "graphite",
+      "file": "assets/graphite/shelf.svg"
+    },
+    {
+      "name": "stairs",
+      "palette": "graphite",
+      "file": "assets/graphite/stairs.svg"
+    },
+    {
+      "name": "building",
+      "palette": "graphite",
+      "file": "assets/graphite/building.svg"
+    },
+    {
+      "name": "tower",
+      "palette": "graphite",
+      "file": "assets/graphite/tower.svg"
+    },
+    {
+      "name": "tree",
+      "palette": "graphite",
+      "file": "assets/graphite/tree.svg"
+    },
+    {
+      "name": "planter",
+      "palette": "graphite",
+      "file": "assets/graphite/planter.svg"
+    },
+    {
+      "name": "bridge",
+      "palette": "graphite",
+      "file": "assets/graphite/bridge.svg"
+    },
+    {
+      "name": "bar-chart",
+      "palette": "graphite",
+      "file": "assets/graphite/bar-chart.svg"
+    },
+    {
+      "name": "parcel",
+      "palette": "graphite",
+      "file": "assets/graphite/parcel.svg"
+    },
+    {
+      "name": "backpack",
+      "palette": "graphite",
+      "file": "assets/graphite/backpack.svg"
+    },
+    {
+      "name": "mug",
+      "palette": "graphite",
+      "file": "assets/graphite/mug.svg"
+    },
+    {
+      "name": "water-bottle",
+      "palette": "graphite",
+      "file": "assets/graphite/water-bottle.svg"
+    },
+    {
+      "name": "desk-lamp",
+      "palette": "graphite",
+      "file": "assets/graphite/desk-lamp.svg"
+    },
+    {
+      "name": "clock",
+      "palette": "graphite",
+      "file": "assets/graphite/clock.svg"
+    },
+    {
+      "name": "calendar",
+      "palette": "graphite",
+      "file": "assets/graphite/calendar.svg"
+    },
+    {
+      "name": "calculator",
+      "palette": "graphite",
+      "file": "assets/graphite/calculator.svg"
+    },
+    {
+      "name": "folder",
+      "palette": "graphite",
+      "file": "assets/graphite/folder.svg"
+    },
+    {
+      "name": "certificate",
+      "palette": "graphite",
+      "file": "assets/graphite/certificate.svg"
+    },
+    {
+      "name": "trophy",
+      "palette": "graphite",
+      "file": "assets/graphite/trophy.svg"
+    },
+    {
+      "name": "graduation-cap",
+      "palette": "graphite",
+      "file": "assets/graphite/graduation-cap.svg"
+    },
+    {
+      "name": "globe",
+      "palette": "graphite",
+      "file": "assets/graphite/globe.svg"
+    },
+    {
+      "name": "headphones",
+      "palette": "graphite",
+      "file": "assets/graphite/headphones.svg"
+    },
+    {
+      "name": "microphone",
+      "palette": "graphite",
+      "file": "assets/graphite/microphone.svg"
+    },
+    {
+      "name": "camera",
+      "palette": "graphite",
+      "file": "assets/graphite/camera.svg"
+    },
+    {
+      "name": "printer",
+      "palette": "graphite",
+      "file": "assets/graphite/printer.svg"
+    },
+    {
+      "name": "server-rack",
+      "palette": "graphite",
+      "file": "assets/graphite/server-rack.svg"
+    },
+    {
+      "name": "router",
+      "palette": "graphite",
+      "file": "assets/graphite/router.svg"
+    },
+    {
+      "name": "sofa",
+      "palette": "graphite",
+      "file": "assets/graphite/sofa.svg"
+    },
+    {
+      "name": "round-table",
+      "palette": "graphite",
+      "file": "assets/graphite/round-table.svg"
+    },
+    {
+      "name": "bench",
+      "palette": "graphite",
+      "file": "assets/graphite/bench.svg"
+    },
+    {
+      "name": "bus",
+      "palette": "graphite",
+      "file": "assets/graphite/bus.svg"
+    },
+    {
+      "name": "bicycle",
+      "palette": "graphite",
+      "file": "assets/graphite/bicycle.svg"
+    },
+    {
+      "name": "kiosk",
+      "palette": "graphite",
+      "file": "assets/graphite/kiosk.svg"
+    }
+  ],
+  "compositions": [
+    {
+      "style": "ocean-desk",
+      "palette": "ocean",
+      "file": "compositions/ocean/ocean-desk.svg"
+    },
+    {
+      "style": "pastel-room",
+      "palette": "ocean",
+      "file": "compositions/ocean/pastel-room.svg"
+    },
+    {
+      "style": "campus",
+      "palette": "ocean",
+      "file": "compositions/ocean/campus.svg"
+    },
+    {
+      "style": "blueprint",
+      "palette": "ocean",
+      "file": "compositions/ocean/blueprint.svg"
+    },
+    {
+      "style": "night-lab",
+      "palette": "ocean",
+      "file": "compositions/ocean/night-lab.svg"
+    },
+    {
+      "style": "exploded",
+      "palette": "ocean",
+      "file": "compositions/ocean/exploded.svg"
+    },
+    {
+      "style": "reading-corner",
+      "name": "Reading Corner",
+      "palette": "ocean",
+      "file": "compositions/ocean/reading-corner.svg",
+      "batch": 2
+    },
+    {
+      "style": "study-cafe",
+      "name": "Study Café",
+      "palette": "ocean",
+      "file": "compositions/ocean/study-cafe.svg",
+      "batch": 2
+    },
+    {
+      "style": "creator-studio",
+      "name": "Creator Studio",
+      "palette": "ocean",
+      "file": "compositions/ocean/creator-studio.svg",
+      "batch": 2
+    },
+    {
+      "style": "digital-lab",
+      "name": "Digital Lab",
+      "palette": "ocean",
+      "file": "compositions/ocean/digital-lab.svg",
+      "batch": 2
+    },
+    {
+      "style": "campus-stop",
+      "name": "Campus Stop",
+      "palette": "ocean",
+      "file": "compositions/ocean/campus-stop.svg",
+      "batch": 2
+    },
+    {
+      "style": "achievement-island",
+      "name": "Achievement Island",
+      "palette": "ocean",
+      "file": "compositions/ocean/achievement-island.svg",
+      "batch": 2
+    },
+    {
+      "style": "ocean-desk",
+      "palette": "cobalt",
+      "file": "compositions/cobalt/ocean-desk.svg"
+    },
+    {
+      "style": "pastel-room",
+      "palette": "cobalt",
+      "file": "compositions/cobalt/pastel-room.svg"
+    },
+    {
+      "style": "campus",
+      "palette": "cobalt",
+      "file": "compositions/cobalt/campus.svg"
+    },
+    {
+      "style": "blueprint",
+      "palette": "cobalt",
+      "file": "compositions/cobalt/blueprint.svg"
+    },
+    {
+      "style": "night-lab",
+      "palette": "cobalt",
+      "file": "compositions/cobalt/night-lab.svg"
+    },
+    {
+      "style": "exploded",
+      "palette": "cobalt",
+      "file": "compositions/cobalt/exploded.svg"
+    },
+    {
+      "style": "reading-corner",
+      "name": "Reading Corner",
+      "palette": "cobalt",
+      "file": "compositions/cobalt/reading-corner.svg",
+      "batch": 2
+    },
+    {
+      "style": "study-cafe",
+      "name": "Study Café",
+      "palette": "cobalt",
+      "file": "compositions/cobalt/study-cafe.svg",
+      "batch": 2
+    },
+    {
+      "style": "creator-studio",
+      "name": "Creator Studio",
+      "palette": "cobalt",
+      "file": "compositions/cobalt/creator-studio.svg",
+      "batch": 2
+    },
+    {
+      "style": "digital-lab",
+      "name": "Digital Lab",
+      "palette": "cobalt",
+      "file": "compositions/cobalt/digital-lab.svg",
+      "batch": 2
+    },
+    {
+      "style": "campus-stop",
+      "name": "Campus Stop",
+      "palette": "cobalt",
+      "file": "compositions/cobalt/campus-stop.svg",
+      "batch": 2
+    },
+    {
+      "style": "achievement-island",
+      "name": "Achievement Island",
+      "palette": "cobalt",
+      "file": "compositions/cobalt/achievement-island.svg",
+      "batch": 2
+    },
+    {
+      "style": "ocean-desk",
+      "palette": "sage",
+      "file": "compositions/sage/ocean-desk.svg"
+    },
+    {
+      "style": "pastel-room",
+      "palette": "sage",
+      "file": "compositions/sage/pastel-room.svg"
+    },
+    {
+      "style": "campus",
+      "palette": "sage",
+      "file": "compositions/sage/campus.svg"
+    },
+    {
+      "style": "blueprint",
+      "palette": "sage",
+      "file": "compositions/sage/blueprint.svg"
+    },
+    {
+      "style": "night-lab",
+      "palette": "sage",
+      "file": "compositions/sage/night-lab.svg"
+    },
+    {
+      "style": "exploded",
+      "palette": "sage",
+      "file": "compositions/sage/exploded.svg"
+    },
+    {
+      "style": "reading-corner",
+      "name": "Reading Corner",
+      "palette": "sage",
+      "file": "compositions/sage/reading-corner.svg",
+      "batch": 2
+    },
+    {
+      "style": "study-cafe",
+      "name": "Study Café",
+      "palette": "sage",
+      "file": "compositions/sage/study-cafe.svg",
+      "batch": 2
+    },
+    {
+      "style": "creator-studio",
+      "name": "Creator Studio",
+      "palette": "sage",
+      "file": "compositions/sage/creator-studio.svg",
+      "batch": 2
+    },
+    {
+      "style": "digital-lab",
+      "name": "Digital Lab",
+      "palette": "sage",
+      "file": "compositions/sage/digital-lab.svg",
+      "batch": 2
+    },
+    {
+      "style": "campus-stop",
+      "name": "Campus Stop",
+      "palette": "sage",
+      "file": "compositions/sage/campus-stop.svg",
+      "batch": 2
+    },
+    {
+      "style": "achievement-island",
+      "name": "Achievement Island",
+      "palette": "sage",
+      "file": "compositions/sage/achievement-island.svg",
+      "batch": 2
+    },
+    {
+      "style": "ocean-desk",
+      "palette": "sand",
+      "file": "compositions/sand/ocean-desk.svg"
+    },
+    {
+      "style": "pastel-room",
+      "palette": "sand",
+      "file": "compositions/sand/pastel-room.svg"
+    },
+    {
+      "style": "campus",
+      "palette": "sand",
+      "file": "compositions/sand/campus.svg"
+    },
+    {
+      "style": "blueprint",
+      "palette": "sand",
+      "file": "compositions/sand/blueprint.svg"
+    },
+    {
+      "style": "night-lab",
+      "palette": "sand",
+      "file": "compositions/sand/night-lab.svg"
+    },
+    {
+      "style": "exploded",
+      "palette": "sand",
+      "file": "compositions/sand/exploded.svg"
+    },
+    {
+      "style": "reading-corner",
+      "name": "Reading Corner",
+      "palette": "sand",
+      "file": "compositions/sand/reading-corner.svg",
+      "batch": 2
+    },
+    {
+      "style": "study-cafe",
+      "name": "Study Café",
+      "palette": "sand",
+      "file": "compositions/sand/study-cafe.svg",
+      "batch": 2
+    },
+    {
+      "style": "creator-studio",
+      "name": "Creator Studio",
+      "palette": "sand",
+      "file": "compositions/sand/creator-studio.svg",
+      "batch": 2
+    },
+    {
+      "style": "digital-lab",
+      "name": "Digital Lab",
+      "palette": "sand",
+      "file": "compositions/sand/digital-lab.svg",
+      "batch": 2
+    },
+    {
+      "style": "campus-stop",
+      "name": "Campus Stop",
+      "palette": "sand",
+      "file": "compositions/sand/campus-stop.svg",
+      "batch": 2
+    },
+    {
+      "style": "achievement-island",
+      "name": "Achievement Island",
+      "palette": "sand",
+      "file": "compositions/sand/achievement-island.svg",
+      "batch": 2
+    },
+    {
+      "style": "ocean-desk",
+      "palette": "lilac",
+      "file": "compositions/lilac/ocean-desk.svg"
+    },
+    {
+      "style": "pastel-room",
+      "palette": "lilac",
+      "file": "compositions/lilac/pastel-room.svg"
+    },
+    {
+      "style": "campus",
+      "palette": "lilac",
+      "file": "compositions/lilac/campus.svg"
+    },
+    {
+      "style": "blueprint",
+      "palette": "lilac",
+      "file": "compositions/lilac/blueprint.svg"
+    },
+    {
+      "style": "night-lab",
+      "palette": "lilac",
+      "file": "compositions/lilac/night-lab.svg"
+    },
+    {
+      "style": "exploded",
+      "palette": "lilac",
+      "file": "compositions/lilac/exploded.svg"
+    },
+    {
+      "style": "reading-corner",
+      "name": "Reading Corner",
+      "palette": "lilac",
+      "file": "compositions/lilac/reading-corner.svg",
+      "batch": 2
+    },
+    {
+      "style": "study-cafe",
+      "name": "Study Café",
+      "palette": "lilac",
+      "file": "compositions/lilac/study-cafe.svg",
+      "batch": 2
+    },
+    {
+      "style": "creator-studio",
+      "name": "Creator Studio",
+      "palette": "lilac",
+      "file": "compositions/lilac/creator-studio.svg",
+      "batch": 2
+    },
+    {
+      "style": "digital-lab",
+      "name": "Digital Lab",
+      "palette": "lilac",
+      "file": "compositions/lilac/digital-lab.svg",
+      "batch": 2
+    },
+    {
+      "style": "campus-stop",
+      "name": "Campus Stop",
+      "palette": "lilac",
+      "file": "compositions/lilac/campus-stop.svg",
+      "batch": 2
+    },
+    {
+      "style": "achievement-island",
+      "name": "Achievement Island",
+      "palette": "lilac",
+      "file": "compositions/lilac/achievement-island.svg",
+      "batch": 2
+    },
+    {
+      "style": "ocean-desk",
+      "palette": "ice",
+      "file": "compositions/ice/ocean-desk.svg"
+    },
+    {
+      "style": "pastel-room",
+      "palette": "ice",
+      "file": "compositions/ice/pastel-room.svg"
+    },
+    {
+      "style": "campus",
+      "palette": "ice",
+      "file": "compositions/ice/campus.svg"
+    },
+    {
+      "style": "blueprint",
+      "palette": "ice",
+      "file": "compositions/ice/blueprint.svg"
+    },
+    {
+      "style": "night-lab",
+      "palette": "ice",
+      "file": "compositions/ice/night-lab.svg"
+    },
+    {
+      "style": "exploded",
+      "palette": "ice",
+      "file": "compositions/ice/exploded.svg"
+    },
+    {
+      "style": "reading-corner",
+      "name": "Reading Corner",
+      "palette": "ice",
+      "file": "compositions/ice/reading-corner.svg",
+      "batch": 2
+    },
+    {
+      "style": "study-cafe",
+      "name": "Study Café",
+      "palette": "ice",
+      "file": "compositions/ice/study-cafe.svg",
+      "batch": 2
+    },
+    {
+      "style": "creator-studio",
+      "name": "Creator Studio",
+      "palette": "ice",
+      "file": "compositions/ice/creator-studio.svg",
+      "batch": 2
+    },
+    {
+      "style": "digital-lab",
+      "name": "Digital Lab",
+      "palette": "ice",
+      "file": "compositions/ice/digital-lab.svg",
+      "batch": 2
+    },
+    {
+      "style": "campus-stop",
+      "name": "Campus Stop",
+      "palette": "ice",
+      "file": "compositions/ice/campus-stop.svg",
+      "batch": 2
+    },
+    {
+      "style": "achievement-island",
+      "name": "Achievement Island",
+      "palette": "ice",
+      "file": "compositions/ice/achievement-island.svg",
+      "batch": 2
+    },
+    {
+      "style": "ocean-desk",
+      "palette": "slate",
+      "file": "compositions/slate/ocean-desk.svg"
+    },
+    {
+      "style": "pastel-room",
+      "palette": "slate",
+      "file": "compositions/slate/pastel-room.svg"
+    },
+    {
+      "style": "campus",
+      "palette": "slate",
+      "file": "compositions/slate/campus.svg"
+    },
+    {
+      "style": "blueprint",
+      "palette": "slate",
+      "file": "compositions/slate/blueprint.svg"
+    },
+    {
+      "style": "night-lab",
+      "palette": "slate",
+      "file": "compositions/slate/night-lab.svg"
+    },
+    {
+      "style": "exploded",
+      "palette": "slate",
+      "file": "compositions/slate/exploded.svg"
+    },
+    {
+      "style": "reading-corner",
+      "name": "Reading Corner",
+      "palette": "slate",
+      "file": "compositions/slate/reading-corner.svg",
+      "batch": 2
+    },
+    {
+      "style": "study-cafe",
+      "name": "Study Café",
+      "palette": "slate",
+      "file": "compositions/slate/study-cafe.svg",
+      "batch": 2
+    },
+    {
+      "style": "creator-studio",
+      "name": "Creator Studio",
+      "palette": "slate",
+      "file": "compositions/slate/creator-studio.svg",
+      "batch": 2
+    },
+    {
+      "style": "digital-lab",
+      "name": "Digital Lab",
+      "palette": "slate",
+      "file": "compositions/slate/digital-lab.svg",
+      "batch": 2
+    },
+    {
+      "style": "campus-stop",
+      "name": "Campus Stop",
+      "palette": "slate",
+      "file": "compositions/slate/campus-stop.svg",
+      "batch": 2
+    },
+    {
+      "style": "achievement-island",
+      "name": "Achievement Island",
+      "palette": "slate",
+      "file": "compositions/slate/achievement-island.svg",
+      "batch": 2
+    },
+    {
+      "style": "ocean-desk",
+      "palette": "clay",
+      "file": "compositions/clay/ocean-desk.svg"
+    },
+    {
+      "style": "pastel-room",
+      "palette": "clay",
+      "file": "compositions/clay/pastel-room.svg"
+    },
+    {
+      "style": "campus",
+      "palette": "clay",
+      "file": "compositions/clay/campus.svg"
+    },
+    {
+      "style": "blueprint",
+      "palette": "clay",
+      "file": "compositions/clay/blueprint.svg"
+    },
+    {
+      "style": "night-lab",
+      "palette": "clay",
+      "file": "compositions/clay/night-lab.svg"
+    },
+    {
+      "style": "exploded",
+      "palette": "clay",
+      "file": "compositions/clay/exploded.svg"
+    },
+    {
+      "style": "reading-corner",
+      "name": "Reading Corner",
+      "palette": "clay",
+      "file": "compositions/clay/reading-corner.svg",
+      "batch": 2
+    },
+    {
+      "style": "study-cafe",
+      "name": "Study Café",
+      "palette": "clay",
+      "file": "compositions/clay/study-cafe.svg",
+      "batch": 2
+    },
+    {
+      "style": "creator-studio",
+      "name": "Creator Studio",
+      "palette": "clay",
+      "file": "compositions/clay/creator-studio.svg",
+      "batch": 2
+    },
+    {
+      "style": "digital-lab",
+      "name": "Digital Lab",
+      "palette": "clay",
+      "file": "compositions/clay/digital-lab.svg",
+      "batch": 2
+    },
+    {
+      "style": "campus-stop",
+      "name": "Campus Stop",
+      "palette": "clay",
+      "file": "compositions/clay/campus-stop.svg",
+      "batch": 2
+    },
+    {
+      "style": "achievement-island",
+      "name": "Achievement Island",
+      "palette": "clay",
+      "file": "compositions/clay/achievement-island.svg",
+      "batch": 2
+    },
+    {
+      "style": "ocean-desk",
+      "palette": "blueprint",
+      "file": "compositions/blueprint/ocean-desk.svg"
+    },
+    {
+      "style": "pastel-room",
+      "palette": "blueprint",
+      "file": "compositions/blueprint/pastel-room.svg"
+    },
+    {
+      "style": "campus",
+      "palette": "blueprint",
+      "file": "compositions/blueprint/campus.svg"
+    },
+    {
+      "style": "blueprint",
+      "palette": "blueprint",
+      "file": "compositions/blueprint/blueprint.svg"
+    },
+    {
+      "style": "night-lab",
+      "palette": "blueprint",
+      "file": "compositions/blueprint/night-lab.svg"
+    },
+    {
+      "style": "exploded",
+      "palette": "blueprint",
+      "file": "compositions/blueprint/exploded.svg"
+    },
+    {
+      "style": "reading-corner",
+      "name": "Reading Corner",
+      "palette": "blueprint",
+      "file": "compositions/blueprint/reading-corner.svg",
+      "batch": 2
+    },
+    {
+      "style": "study-cafe",
+      "name": "Study Café",
+      "palette": "blueprint",
+      "file": "compositions/blueprint/study-cafe.svg",
+      "batch": 2
+    },
+    {
+      "style": "creator-studio",
+      "name": "Creator Studio",
+      "palette": "blueprint",
+      "file": "compositions/blueprint/creator-studio.svg",
+      "batch": 2
+    },
+    {
+      "style": "digital-lab",
+      "name": "Digital Lab",
+      "palette": "blueprint",
+      "file": "compositions/blueprint/digital-lab.svg",
+      "batch": 2
+    },
+    {
+      "style": "campus-stop",
+      "name": "Campus Stop",
+      "palette": "blueprint",
+      "file": "compositions/blueprint/campus-stop.svg",
+      "batch": 2
+    },
+    {
+      "style": "achievement-island",
+      "name": "Achievement Island",
+      "palette": "blueprint",
+      "file": "compositions/blueprint/achievement-island.svg",
+      "batch": 2
+    },
+    {
+      "style": "ocean-desk",
+      "palette": "midnight",
+      "file": "compositions/midnight/ocean-desk.svg"
+    },
+    {
+      "style": "pastel-room",
+      "palette": "midnight",
+      "file": "compositions/midnight/pastel-room.svg"
+    },
+    {
+      "style": "campus",
+      "palette": "midnight",
+      "file": "compositions/midnight/campus.svg"
+    },
+    {
+      "style": "blueprint",
+      "palette": "midnight",
+      "file": "compositions/midnight/blueprint.svg"
+    },
+    {
+      "style": "night-lab",
+      "palette": "midnight",
+      "file": "compositions/midnight/night-lab.svg"
+    },
+    {
+      "style": "exploded",
+      "palette": "midnight",
+      "file": "compositions/midnight/exploded.svg"
+    },
+    {
+      "style": "reading-corner",
+      "name": "Reading Corner",
+      "palette": "midnight",
+      "file": "compositions/midnight/reading-corner.svg",
+      "batch": 2
+    },
+    {
+      "style": "study-cafe",
+      "name": "Study Café",
+      "palette": "midnight",
+      "file": "compositions/midnight/study-cafe.svg",
+      "batch": 2
+    },
+    {
+      "style": "creator-studio",
+      "name": "Creator Studio",
+      "palette": "midnight",
+      "file": "compositions/midnight/creator-studio.svg",
+      "batch": 2
+    },
+    {
+      "style": "digital-lab",
+      "name": "Digital Lab",
+      "palette": "midnight",
+      "file": "compositions/midnight/digital-lab.svg",
+      "batch": 2
+    },
+    {
+      "style": "campus-stop",
+      "name": "Campus Stop",
+      "palette": "midnight",
+      "file": "compositions/midnight/campus-stop.svg",
+      "batch": 2
+    },
+    {
+      "style": "achievement-island",
+      "name": "Achievement Island",
+      "palette": "midnight",
+      "file": "compositions/midnight/achievement-island.svg",
+      "batch": 2
+    },
+    {
+      "style": "ocean-desk",
+      "palette": "deep-teal",
+      "file": "compositions/deep-teal/ocean-desk.svg"
+    },
+    {
+      "style": "pastel-room",
+      "palette": "deep-teal",
+      "file": "compositions/deep-teal/pastel-room.svg"
+    },
+    {
+      "style": "campus",
+      "palette": "deep-teal",
+      "file": "compositions/deep-teal/campus.svg"
+    },
+    {
+      "style": "blueprint",
+      "palette": "deep-teal",
+      "file": "compositions/deep-teal/blueprint.svg"
+    },
+    {
+      "style": "night-lab",
+      "palette": "deep-teal",
+      "file": "compositions/deep-teal/night-lab.svg"
+    },
+    {
+      "style": "exploded",
+      "palette": "deep-teal",
+      "file": "compositions/deep-teal/exploded.svg"
+    },
+    {
+      "style": "reading-corner",
+      "name": "Reading Corner",
+      "palette": "deep-teal",
+      "file": "compositions/deep-teal/reading-corner.svg",
+      "batch": 2
+    },
+    {
+      "style": "study-cafe",
+      "name": "Study Café",
+      "palette": "deep-teal",
+      "file": "compositions/deep-teal/study-cafe.svg",
+      "batch": 2
+    },
+    {
+      "style": "creator-studio",
+      "name": "Creator Studio",
+      "palette": "deep-teal",
+      "file": "compositions/deep-teal/creator-studio.svg",
+      "batch": 2
+    },
+    {
+      "style": "digital-lab",
+      "name": "Digital Lab",
+      "palette": "deep-teal",
+      "file": "compositions/deep-teal/digital-lab.svg",
+      "batch": 2
+    },
+    {
+      "style": "campus-stop",
+      "name": "Campus Stop",
+      "palette": "deep-teal",
+      "file": "compositions/deep-teal/campus-stop.svg",
+      "batch": 2
+    },
+    {
+      "style": "achievement-island",
+      "name": "Achievement Island",
+      "palette": "deep-teal",
+      "file": "compositions/deep-teal/achievement-island.svg",
+      "batch": 2
+    },
+    {
+      "style": "ocean-desk",
+      "palette": "graphite",
+      "file": "compositions/graphite/ocean-desk.svg"
+    },
+    {
+      "style": "pastel-room",
+      "palette": "graphite",
+      "file": "compositions/graphite/pastel-room.svg"
+    },
+    {
+      "style": "campus",
+      "palette": "graphite",
+      "file": "compositions/graphite/campus.svg"
+    },
+    {
+      "style": "blueprint",
+      "palette": "graphite",
+      "file": "compositions/graphite/blueprint.svg"
+    },
+    {
+      "style": "night-lab",
+      "palette": "graphite",
+      "file": "compositions/graphite/night-lab.svg"
+    },
+    {
+      "style": "exploded",
+      "palette": "graphite",
+      "file": "compositions/graphite/exploded.svg"
+    },
+    {
+      "style": "reading-corner",
+      "name": "Reading Corner",
+      "palette": "graphite",
+      "file": "compositions/graphite/reading-corner.svg",
+      "batch": 2
+    },
+    {
+      "style": "study-cafe",
+      "name": "Study Café",
+      "palette": "graphite",
+      "file": "compositions/graphite/study-cafe.svg",
+      "batch": 2
+    },
+    {
+      "style": "creator-studio",
+      "name": "Creator Studio",
+      "palette": "graphite",
+      "file": "compositions/graphite/creator-studio.svg",
+      "batch": 2
+    },
+    {
+      "style": "digital-lab",
+      "name": "Digital Lab",
+      "palette": "graphite",
+      "file": "compositions/graphite/digital-lab.svg",
+      "batch": 2
+    },
+    {
+      "style": "campus-stop",
+      "name": "Campus Stop",
+      "palette": "graphite",
+      "file": "compositions/graphite/campus-stop.svg",
+      "batch": 2
+    },
+    {
+      "style": "achievement-island",
+      "name": "Achievement Island",
+      "palette": "graphite",
+      "file": "compositions/graphite/achievement-island.svg",
+      "batch": 2
+    }
+  ],
+  "templates": [
+    {
+      "style": "ocean-desk",
+      "kind": "hook",
+      "file": "templates/ocean-desk-hook.svg"
+    },
+    {
+      "style": "ocean-desk",
+      "kind": "lesson",
+      "file": "templates/ocean-desk-lesson.svg"
+    },
+    {
+      "style": "ocean-desk",
+      "kind": "quiz",
+      "file": "templates/ocean-desk-quiz.svg"
+    },
+    {
+      "style": "pastel-room",
+      "kind": "hook",
+      "file": "templates/pastel-room-hook.svg"
+    },
+    {
+      "style": "pastel-room",
+      "kind": "lesson",
+      "file": "templates/pastel-room-lesson.svg"
+    },
+    {
+      "style": "pastel-room",
+      "kind": "quiz",
+      "file": "templates/pastel-room-quiz.svg"
+    },
+    {
+      "style": "campus",
+      "kind": "hook",
+      "file": "templates/campus-hook.svg"
+    },
+    {
+      "style": "campus",
+      "kind": "lesson",
+      "file": "templates/campus-lesson.svg"
+    },
+    {
+      "style": "campus",
+      "kind": "quiz",
+      "file": "templates/campus-quiz.svg"
+    },
+    {
+      "style": "blueprint",
+      "kind": "hook",
+      "file": "templates/blueprint-hook.svg"
+    },
+    {
+      "style": "blueprint",
+      "kind": "lesson",
+      "file": "templates/blueprint-lesson.svg"
+    },
+    {
+      "style": "blueprint",
+      "kind": "quiz",
+      "file": "templates/blueprint-quiz.svg"
+    },
+    {
+      "style": "night-lab",
+      "kind": "hook",
+      "file": "templates/night-lab-hook.svg"
+    },
+    {
+      "style": "night-lab",
+      "kind": "lesson",
+      "file": "templates/night-lab-lesson.svg"
+    },
+    {
+      "style": "night-lab",
+      "kind": "quiz",
+      "file": "templates/night-lab-quiz.svg"
+    },
+    {
+      "style": "exploded",
+      "kind": "hook",
+      "file": "templates/exploded-hook.svg"
+    },
+    {
+      "style": "exploded",
+      "kind": "lesson",
+      "file": "templates/exploded-lesson.svg"
+    },
+    {
+      "style": "exploded",
+      "kind": "quiz",
+      "file": "templates/exploded-quiz.svg"
+    }
+  ],
+  "canvas": [
+    1080,
+    1920
+  ],
+  "contentArea": {
+    "left": 80,
+    "right": 1000,
+    "top": 180,
+    "bottom": 1720
+  },
+  "notes": "Standalone toolkit; not installed into the video engine. All artwork original vector geometry. Delivery text is outlined; editable copies embed licensed fonts."
+}
